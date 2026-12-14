@@ -101,7 +101,22 @@
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
 <script>
+// Sem WebGL (navegador antigo, aceleração de hardware desligada, máquina virtual) o 3D não abre: avisa em vez de travar.
+(function () {
+  const c = document.createElement("canvas");
+  if (!(c.getContext("webgl2") || c.getContext("webgl"))) {
+    window.__semWebGL = true;
+    window.__pronto = true;
+    const v = document.getElementById("vazio");
+    v.style.display = "grid";
+    v.innerHTML = "<div><b>Este navegador não abriu o 3D (WebGL indisponível).</b><br>Use o Chrome ou o Edge atualizados e confira se a aceleração de hardware está ligada em Configurações → Sistema.</div>";
+    document.getElementById("status").textContent = "WebGL indisponível";
+  }
+})();
+</script>
+<script>
 "use strict";
+if (window.__semWebGL) throw new Error("WebGL indisponível");
 // ------------------------------------------------------------------ configuração
 const params = new URLSearchParams(location.search);
 const DADOS = (params.get("dados") || window.COMPAT_DADOS || "dados/").replace(/\/?$/, "/");
