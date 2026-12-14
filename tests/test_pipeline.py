@@ -134,3 +134,71 @@ def test_comparar_concreto_com_tabela():
     assert linhas[1]["por_torre"] == pytest.approx(20.0) and "+0%" in linhas[1]["item"]
     assert linhas[0]["por_torre"] == pytest.approx(20.0)
     assert "-20%" in linhas[0]["item"]
+
+
+def test_tubo_chegando_na_face_nao_e_embutido():
+    parede = _caixa(-0.05, -3, 0, 0.05, 3, 2.6, "parede")
+    encosta = _tubo([-1, 0, 1], [0.02, 0, 1], nome="encosta")  # entra 7 cm e termina na parede
+    entra = _tubo([-1, 1, 1], [0.0, 1, 1], nome="entra")       # 5 cm
+    res = regras.segmentos_x_solidos([encosta, entra], [parede], "Hidrossanitária", "parede")
+    assert res == []
+
+
+def _itf(regra, ponto, tipos=("AF Ø25", "parede"), grav="média", disc=("Hidrossanitária", "Estrutura"), el="x"):
+    return regras.Interferencia(regra=regra, disciplinas=list(disc), gravidade=grav, ponto=list(ponto),
+                                pavimento="", descricao="d.", sugestao="s", elementos=[el], tipos=list(tipos))
+
+
+def test_agrupar_por_distancia_e_par_em_qualquer_ordem():
+    itens = [
+        _itf("cruzamento", [0, 0, 3.0], tipos=["AF Ø25", "ELE Ø25"], disc=("Elétrica", "Hidrossanitária"), el="a"),
+        _itf("cruzamento", [0.3, 0, 5.7], tipos=["ELE Ø25", "AF Ø25"], disc=("Hidrossanitária", "Elétrica"), el="b"),
+        _itf("cruzamento", [0.7, 0, 0.5], tipos=["AF Ø25", "ELE Ø25"], disc=("Elétrica", "Hidrossanitária"), el="c"),  # encadeia
+        _itf("cruzamento", [3.0, 0, 3.0], tipos=["AF Ø25", "ELE Ø25"], disc=("Elétrica", "Hidrossanitária"), el="d"),  # longe
+        _itf("cruzamento", [0, 0, 3.0], tipos=["AF Ø50", "ELE Ø25"], disc=("Elétrica", "Hidrossanitária"), el="e"),  # outro tipo
+    ]
+    res = regras.agrupar_repetidos(itens, PAVS)
+    assert len(res) == 3
+    g = next(r for r in res if "a" in r.elementos)
+    assert set(g.elementos) == {"a", "b", "c"} and "Repete em 3 pavimentos" in g.descricao and g.pavimento == "Térreo"
+
+
+def test_enterrado_vira_baixa_menos_furacao():
+    itens = [_itf("cruzamento", [0, 0, -0.5], grav="alta", el="a"),
+             _itf("furo_laje", [5, 0, -0.5], grav="alta", el="b")]
+    res = {r.elementos[0]: r for r in regras.agrupar_repetidos(itens, PAVS)}
+    assert res["a"].gravidade == "baixa" and "enterrado" in res["a"].pavimento
+    assert res["b"].gravidade == "alta"
+
+
+def test_gravidade_cruzamento_na_laje():
+    laje = _caixa(-3, -3, 2.70, 3, 3, 2.80, "laje")
+    a = _tubo([-2, 0, 2.75], [2, 0, 2.75], d=25, nome="a")
+    b = _tubo([0, -2, 2.75], [0, 2, 2.75], d=25, nome="b")
+    c = _tubo([1, -2, 2.75], [1, 2, 2.75], d=50, nome="c")
+    d = _tubo([-1, -2, 2.75], [-1, 2, 2.75], d=80, nome="d")
+    res = regras.cruzamentos_na_laje([a, b, c, d], [laje], espessura=0.10, cobrimento=0.015)
+    grav = {tuple(sorted(r.elementos[:2])): r.gravidade for r in res}
+    assert grav[("a", "b")] == "baixa"   # 50 mm <= 70 mm
+    assert grav[("a", "c")] == "média"   # 75 mm: cabe na laje, sem cobrimento
+    assert grav[("a", "d")] == "alta"    # 105 mm: passa da espessura
+
+
+def test_apontamento_mantem_id_quando_guid_muda_e_nao_detectado():
+    from pipeline import apontamentos as ap
+    centro = (0.0, 0.0)
+    v1 = [_itf("cruzamento", [1, 1, 3], tipos=["AF Ø25", "ELE Ø25"], el="guid-velho"),
+          _itf("furo_laje", [4, 4, 2.75], tipos=["ESG Ø100", "laje"], el="f1")]
+    a1 = ap.montar(v1, centro, None, [], pavimentos=PAVS)
+    assert {a["id"]: a["tipo"] for a in a1} == {"A001": "conflito", "A002": "passagem"}
+    a1[0]["situacao"], a1[0]["observacao"] = "em análise", "com o projetista"
+    # reexportação: GUID novo, ponto 20 cm ao lado; o furo sumiu
+    v2 = [_itf("cruzamento", [1.2, 1, 3], tipos=["ELE Ø25", "AF Ø25"], el="guid-novo")]
+    a2 = {a["id"]: a for a in ap.montar(v2, centro, None, a1, pavimentos=PAVS)}
+    assert set(a2) == {"A001", "A002"}
+    assert a2["A001"]["situacao"] == "em análise" and a2["A001"]["elementos"] == ["guid-novo"]
+    assert a2["A002"]["situacao"] == ap.NAO_DETECTADO
+    # voltou a aparecer: reabre com o mesmo número
+    a3 = {a["id"]: a for a in ap.montar(v1, centro, None, list(a2.values()), pavimentos=PAVS)}
+    assert a3["A002"]["situacao"] == "aberto" and "Detectado de novo" in a3["A002"]["observacao"]
+    assert len(a3) == 2

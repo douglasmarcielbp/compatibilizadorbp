@@ -216,7 +216,8 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         ele_laje = regras.segmentos_x_solidos(segs_ele, lajes, "Elétrica", "laje", emb_min)
         interf += [i for i in ele_laje if i.regra == "furo_laje"]
         metros_ele_laje = sum(i.valor or 0 for i in ele_laje if i.regra == "embutido_laje")
-        interf += regras.cruzamentos_na_laje(segs_ele, lajes)
+        interf += regras.cruzamentos_na_laje(segs_ele, lajes, emp.config.get("estrutura", {}).get("espessura_laje", 0.10),
+                                             emp.tolerancia("cobrimento_eletroduto_laje", 0.015))
     if paredes and segs_cli:
         _log("Regras: climatização × concreto")
         interf += regras.segmentos_x_solidos(segs_cli, paredes, "Climatização", "parede", emb_min)

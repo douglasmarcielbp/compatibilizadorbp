@@ -31,7 +31,7 @@ const telas = {
       ${p.resumo.exemplo ? `<div class="aviso">Os dados exibidos são de <b>exemplo</b> (bloco tipo sintético). Envie os arquivos dos projetistas em Arquivos e processe.</div>` : ""}
       <div class="cartoes">
         <div class="cartao"><div class="r">Torres</div><div class="n">${p.empreendimento.num_torres ?? p.torres.length}</div><div class="sub">${p.empreendimento.pavimentos?.length ?? 0} níveis · piso a piso ${fmt(p.empreendimento.piso_a_piso)} m</div></div>
-        <div class="cartao"><div class="r">Apontamentos abertos</div><div class="n">${s["aberto"] || 0}</div><div class="sub">${s["em análise"] || 0} em análise · ${s["resolvido"] || 0} resolvidos</div></div>
+        <div class="cartao"><div class="r">Apontamentos abertos</div><div class="n">${s["aberto"] || 0}</div><div class="sub">${s["em análise"] || 0} em análise · ${s["não detectado"] || 0} não detectados · ${s["resolvido"] || 0} resolvidos</div></div>
         <div class="cartao"><div class="r">Arquivos</div><div class="n">${p.arquivos}</div><div class="sub">Processamento: ${esc(p.processamento.situacao)}</div></div>
         <div class="cartao"><div class="r">Documentos com alerta</div><div class="n">${p.documentos_alerta.length}</div><div class="sub">vencidos ou a vencer</div></div>
       </div>
@@ -107,24 +107,26 @@ const telas = {
         <input id="fT" placeholder="Buscar (id, descrição, pavimento)" style="flex:1;min-width:220px">
         <select id="fG"><option value="">Todas as gravidades</option>${regras.gravidades.map((g) => `<option>${g}</option>`).join("")}</select>
         <select id="fS"><option value="">Todas as situações</option>${regras.situacoes.map((g) => `<option>${g}</option>`).join("")}</select>
+        <select id="fTipo"><option value="conflito">Conflitos</option><option value="passagem">Furação/passagens</option><option value="">Conflitos e passagens</option></select>
         <select id="fD"><option value="">Todas as disciplinas</option>${[...new Set(lista.flatMap((a) => a.disciplinas))].map((d) => `<option>${esc(d)}</option>`).join("")}</select>
         <button class="sec" id="btNovo">Novo apontamento</button>
       </div>
       <div id="tab"></div>`;
     const desenhar = () => {
-      const t = $("#fT").value.toLowerCase(), g = $("#fG").value, s = $("#fS").value, d = $("#fD").value;
+      const t = $("#fT").value.toLowerCase(), g = $("#fG").value, s = $("#fS").value, d = $("#fD").value, tp = $("#fTipo").value;
       const f = lista.filter((a) => (!g || a.gravidade === g) && (!s || a.situacao === s) && (!d || a.disciplinas.includes(d)) &&
+        (!tp || (a.tipo || "conflito") === tp) &&
         (!t || `${a.id} ${a.descricao} ${a.pavimento}`.toLowerCase().includes(t)));
       $("#tab").innerHTML = `<p class="sub">${f.length} de ${lista.length}</p><table>
         <tr><th>Nº</th><th>Disciplinas</th><th>Gravidade</th><th>Localização</th><th>Descrição e sugestão</th><th>Situação</th></tr>
         ${f.map((a) => `<tr>
-          <td><a href="/viewer/index.html?dados=/saida/&apontamentos=/api/apontamentos&apontamento=${a.id}" target="_blank" style="font-family:'IBM Plex Mono';font-weight:600;color:var(--azul)">${a.id}</a></td>
+          <td><a href="/viewer/index.html?dados=/saida/&apontamentos=/api/apontamentos&apontamento=${encodeURIComponent(a.id)}" target="_blank" style="font-family:'IBM Plex Mono';font-weight:600;color:var(--azul)">${esc(a.id)}</a></td>
           <td>${a.disciplinas.map(esc).join(" × ")}</td>
-          <td><span class="tag g-${a.gravidade}">${a.gravidade}</span></td>
+          <td><span class="tag g-${esc(a.gravidade)}">${esc(a.gravidade)}</span>${a.tipo === "passagem" ? '<div class="sub">passagem</div>' : ""}</td>
           <td>${esc(a.pavimento)}<div class="sub">${a.E != null ? `E ${fmt(a.E, 3)}<br>N ${fmt(a.N, 3)}<br>cota ${fmt(a.cota, 3)}` : ""}</div></td>
           <td>${esc(a.descricao)}<div class="sub">${esc(a.sugestao)}</div>
-            <input data-obs="${a.id}" value="${esc(a.observacao || "")}" placeholder="Observação" style="width:100%;margin-top:6px"></td>
-          <td><select data-sit="${a.id}">${regras.situacoes.map((x) => `<option ${x === a.situacao ? "selected" : ""}>${x}</option>`).join("")}</select></td>
+            <input data-obs="${esc(a.id)}" value="${esc(a.observacao || "")}" placeholder="Observação" style="width:100%;margin-top:6px"></td>
+          <td><select data-sit="${esc(a.id)}">${regras.situacoes.map((x) => `<option ${x === a.situacao ? "selected" : ""}>${x}</option>`).join("")}</select></td>
         </tr>`).join("")}</table>`;
       conteudo.querySelectorAll("[data-sit]").forEach((el) => (el.onchange = async () => {
         const a = await api(`/api/apontamentos/${el.dataset.sit}`, { method: "PATCH", json: { situacao: el.value } });
@@ -132,7 +134,7 @@ const telas = {
       }));
       conteudo.querySelectorAll("[data-obs]").forEach((el) => (el.onchange = () => api(`/api/apontamentos/${el.dataset.obs}`, { method: "PATCH", json: { observacao: el.value } })));
     };
-    ["#fT", "#fG", "#fS", "#fD"].forEach((s) => ($(s).oninput = desenhar));
+    ["#fT", "#fG", "#fS", "#fD", "#fTipo"].forEach((s) => ($(s).oninput = desenhar));
     $("#btNovo").onclick = async () => {
       const descricao = prompt("Descrição do apontamento:");
       if (!descricao) return;

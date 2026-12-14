@@ -11,7 +11,7 @@
   ],
   "revisao": "(?:^|[_\\-\\s])R(\\d{2})(?:[_\\-\\s.]|$)|(?:^|[_\\-\\s])REV[_\\-\\s]?(\\d+)|_(\\d{2})\\.[a-z]+$",
   "gravidades": ["baixa", "média", "alta", "crítica"],
-  "situacoes": ["aberto", "em análise", "resolvido"],
+  "situacoes": ["aberto", "em análise", "não detectado", "resolvido"],
   "tipos_documento": ["Alvará", "Sondagem SPT", "Licença ambiental", "Aprovação", "ART", "Habite-se"],
   "aviso_vencimento_dias": 30
 }

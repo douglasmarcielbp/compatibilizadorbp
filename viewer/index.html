@@ -89,7 +89,8 @@
       <div id="filtros">
         <input id="fTexto" placeholder="Buscar…">
         <select id="fGrav"><option value="">Gravidade</option><option>baixa</option><option>média</option><option>alta</option><option>crítica</option></select>
-        <select id="fSit"><option value="">Situação</option><option>aberto</option><option>em análise</option><option>resolvido</option></select>
+        <select id="fSit"><option value="">Situação</option><option>aberto</option><option>em análise</option><option>não detectado</option><option>resolvido</option></select>
+        <select id="fTipo"><option value="conflito">Conflitos</option><option value="passagem">Furação/passagens</option><option value="">Conflitos e passagens</option></select>
       </div>
       <label style="font-size:12px;display:flex;gap:5px;margin-top:6px;color:var(--sub)"><input type="checkbox" id="fAba" checked> só desta aba</label>
     </div>
@@ -132,6 +133,7 @@ const ABAS = [
   { id:"quantitativos", nome:"Quantitativos" },
 ];
 const COR_GRAV = { "baixa":"#2d9cdb", "média":"#c9a227", "alta":"#eb5757", "crítica":"#9b1c1c" };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const fmt = (n, d=2) => Number(n).toLocaleString("pt-BR", { minimumFractionDigits:d, maximumFractionDigits:d });
 
 // ------------------------------------------------------------------ cena
@@ -285,7 +287,7 @@ function montarCategorias() {
   for (const [cat, cor] of categoriasDaAba(estado.aba)) {
     if (!(cat in estado.visiveisCat)) estado.visiveisCat[cat] = true;
     const l = document.createElement("label");
-    l.innerHTML = `<input type="checkbox" ${estado.visiveisCat[cat] ? "checked" : ""}><span class="cor" style="background:${cor}"></span>${cat}`;
+    l.innerHTML = `<input type="checkbox" ${estado.visiveisCat[cat] ? "checked" : ""}><span class="cor" style="background:${cor}"></span>${esc(cat)}`;
     l.querySelector("input").onchange = (e) => { estado.visiveisCat[cat] = e.target.checked; aplicarVisibilidade(); };
     box.appendChild(l);
   }
@@ -340,7 +342,7 @@ function trocarAba(id) {
   if (id === "estrutura" && !grupos.estrutura && grupos.arquitetura) aviso.innerHTML = `<div class="aviso">Paredes e lajes vindas do IFC de arquitetura.</div>`;
   if (id === "estrutura" && grupos.estrutura && fonteEst) aviso.innerHTML = `<div class="aviso">Paredes e lajes das plantas de fôrma (DWG). Vergas e peitoris completados com as alturas das esquadrias da arquitetura.</div>`;
   if (id === "arquitetura" && !grupos.arquitetura && grupos.estrutura) aviso.innerHTML = `<div class="aviso">Sem IFC de arquitetura: o bloco é mostrado pela estrutura de concreto (plantas de fôrma).</div>`;
-  if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${estado.implantacao.aviso}</div>`;
+  if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${esc(estado.implantacao.aviso)}</div>`;
   vazio.style.display = semDados ? "grid" : "none";
   vazio.innerHTML = semDados ? `<div><b>Sem dados processados para ${ABAS.find(a=>a.id===id).nome}.</b><br>Envie os arquivos do projetista em Arquivos e rode o processamento.</div>` : "";
   document.getElementById("btPortas").style.display = id === "arquitetura" ? "" : "none";
@@ -355,7 +357,7 @@ function trocarAba(id) {
 const selPav = document.getElementById("selPav");
 function montarPavimentos() {
   selPav.innerHTML = `<option value="-1">Todos os pavimentos</option>` +
-    estado.pavimentos.map((p, i) => `<option value="${i}">${p.nome} (+${fmt(p.elevacao)})</option>`).join("");
+    estado.pavimentos.map((p, i) => `<option value="${i}">${esc(p.nome)} (+${fmt(p.elevacao)})</option>`).join("");
 }
 selPav.onchange = () => { estado.pav = +selPav.value; aplicarVisibilidade(); };
 const btCorte = document.getElementById("btCorte");
@@ -437,7 +439,7 @@ function desenharEtiquetas() {
 }
 function addEtiqueta(pos, texto, cor) {
   const d = document.createElement("div"); d.className = "etiqueta";
-  d.innerHTML = `<span class="b" style="background:${cor}"></span>${texto}`;
+  d.innerHTML = `<span class="b" style="background:${esc(cor)}"></span>${esc(texto)}`;
   etiquetasEl.appendChild(d); etiquetas.push({ pos, d });
 }
 function atualizarEtiquetas() {
@@ -453,19 +455,21 @@ function atualizarEtiquetas() {
 // ------------------------------------------------------------------ apontamentos
 const marcador = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 12), new THREE.MeshBasicMaterial({ color:"#eb5757", depthTest:false, transparent:true, opacity:.9 }));
 marcador.renderOrder = 999; marcador.visible = false; cena.add(marcador);
-["fTexto","fGrav","fSit","fAba"].forEach(id => document.getElementById(id).addEventListener("input", listarApontamentos));
+["fTexto","fGrav","fSit","fAba","fTipo"].forEach(id => document.getElementById(id).addEventListener("input", listarApontamentos));
 function listarApontamentos() {
   const t = document.getElementById("fTexto").value.toLowerCase(), g = document.getElementById("fGrav").value,
-        s = document.getElementById("fSit").value, so = document.getElementById("fAba").checked;
+        s = document.getElementById("fSit").value, so = document.getElementById("fAba").checked,
+        tp = document.getElementById("fTipo").value;
   const lista = estado.apontamentos.filter(a => (!g || a.gravidade === g) && (!s || a.situacao === s) &&
+    (!tp || (a.tipo || "conflito") === tp) &&
     (!so || estado.aba === "quantitativos" || a.aba === estado.aba || (estado.aba === "estrutura" && /parede|laje/.test(a.regra))) &&
     (!t || (a.id + " " + a.descricao + " " + a.pavimento + " " + a.disciplinas.join(" ")).toLowerCase().includes(t)));
   document.getElementById("contApt").textContent = `(${lista.length})`;
   document.getElementById("lista").innerHTML = lista.map(a => `
     <div class="apt" data-id="${a.id}">
-      <div class="topo"><span class="id">${a.id}</span><span class="tag g-${a.gravidade}">${a.gravidade}</span></div>
-      <div class="desc">${a.descricao}</div>
-      <div class="meta">${a.disciplinas.join(" × ")} · ${a.pavimento} · <span class="s-${a.situacao.replace(" ", ".")}">${a.situacao}</span></div>
+      <div class="topo"><span class="id">${esc(a.id)}</span><span class="tag g-${esc(a.gravidade)}">${esc(a.gravidade)}${a.tipo === "passagem" ? " · passagem" : ""}</span></div>
+      <div class="desc">${esc(a.descricao)}</div>
+      <div class="meta">${a.disciplinas.map(esc).join(" × ")} · ${esc(a.pavimento)} · <span class="s-${esc(a.situacao).replace(" ", ".")}">${esc(a.situacao)}</span></div>
       <div class="meta">${a.E != null ? `E ${fmt(a.E,3)} · N ${fmt(a.N,3)} · cota ${fmt(a.cota,3)}` : ""}</div>
     </div>`).join("") || `<div class="apt" style="cursor:default;color:var(--sub)">Nenhum apontamento.</div>`;
   document.querySelectorAll(".apt[data-id]").forEach(d => d.onclick = () => irPara(estado.apontamentos.find(a => a.id === d.dataset.id)));
@@ -495,7 +499,7 @@ function mostrarQuantitativos() {
     Object.entries(q.disciplinas).map(([d, linhas]) => `
       <h3>${nomes[d] || d} <a class="btn" style="font-size:12px;margin-left:8px" href="${DADOS}Quantitativos_${arq[d] || d}_QD24.xlsx" download>Baixar xlsx</a></h3>
       <table><tr><th>Grupo</th><th>Item</th><th>Un.</th><th style="text-align:right">Por torre</th><th style="text-align:right">${q.num_torres} torres</th></tr>
-      ${linhas.map(l => `<tr><td>${l.grupo}</td><td>${l.item}</td><td>${l.unidade}</td><td class="num">${fmt(l.por_torre, l.unidade === "un" ? 0 : 2)}</td><td class="num">${fmt(l.por_torre * q.num_torres, l.unidade === "un" ? 0 : 2)}</td></tr>`).join("")}
+      ${linhas.map(l => `<tr><td>${esc(l.grupo)}</td><td>${esc(l.item)}</td><td>${esc(l.unidade)}</td><td class="num">${fmt(l.por_torre, l.unidade === "un" ? 0 : 2)}</td><td class="num">${fmt(l.por_torre * q.num_torres, l.unidade === "un" ? 0 : 2)}</td></tr>`).join("")}
       </table>`).join("");
 }
 
@@ -523,7 +527,7 @@ renderer.domElement.addEventListener("pointermove", (ev) => {
   if (!h) { info.style.display = "none"; return; }
   const c = h.object.userData;
   const n = h.object.parent?.userData?.nome || nomeDoElemento(h);
-  info.innerHTML = `<b>${n || c.categoria}</b><br>${c.categoria || ""}${c.pavimento ? " · " + c.pavimento : ""}<br>y ${fmt(h.point.y, 2)} m`;
+  info.innerHTML = `<b>${esc(n || c.categoria)}</b><br>${esc(c.categoria || "")}${c.pavimento ? " · " + esc(c.pavimento) : ""}<br>y ${fmt(h.point.y, 2)} m`;
   info.style.display = "block"; info.style.left = (ev.offsetX + 14) + "px"; info.style.top = (ev.offsetY + 14) + "px";
 });
 renderer.domElement.addEventListener("pointerleave", () => info.style.display = "none");
