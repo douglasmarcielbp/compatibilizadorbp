@@ -243,9 +243,10 @@ def _processar(exemplo: bool):
                 registrar(f"IFC genérico: {a['nome']} → camada {disc}")
                 ifc_para_camada(emp, ENTRADA / a["nome"], disc)
         usados = {Path(p["arquivo"]).name for p in emp.config.get("estrutura", {}).get("plantas", [])}
+        usados |= {Path(a).name for g in emp.config.get("armacao", {}).get("paredes", []) for a in g.get("pranchas", [])}
         for a in s["arquivos"]:
             if a["formato"] == "DWG" and a["nome"] not in usados:
-                registrar(f"DWG {a['nome']}: guardado; só as plantas de fôrma listadas em config.json (estrutura) entram no 3D.")
+                registrar(f"DWG {a['nome']}: guardado; só as plantas de fôrma e as pranchas de armação listadas em config.json entram no 3D.")
         s2 = sistema()
         s2["processamento"] = {"situacao": "concluído", "log": log[-200:], "fim": datetime.now().isoformat(timespec="seconds"),
                                "resumo": resumo}

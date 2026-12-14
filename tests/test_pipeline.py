@@ -202,3 +202,26 @@ def test_apontamento_mantem_id_quando_guid_muda_e_nao_detectado():
     a3 = {a["id"]: a for a in ap.montar(v1, centro, None, list(a2.values()), pavimentos=PAVS)}
     assert a3["A002"]["situacao"] == "aberto" and "Detectado de novo" in a3["A002"]["observacao"]
     assert len(a3) == 2
+
+
+def test_armacao_vista_encaixa_na_parede_pelas_aberturas():
+    from shapely.geometry import box
+    from pipeline import armacao as A
+    # parede de 6 m em y=0 (10 cm), com um vão de 1 m entre x=2 e x=3
+    paredes = box(0, -0.05, 2, 0.05).union(box(3, -0.05, 6, 0.05))
+    v = A.VistaParede(numero=1, vezes=1, comprimento=6.0, altura=2.7, aberturas=[(2.0, 0.0, 3.0, 2.1)],
+                      telas=[(0, 0, 2.45, 3.0, "Q113")], barras=[((1.8, 2.2), (3.2, 2.2), 8.0)])
+    # etiqueta abaixo da parede com a seta para cima: quem olha está em y<0 e a direita dele é +x
+    origem, dir_u, normal, sc = A.posicionar(v, paredes, np.array([4.0, -0.4]), seta=np.array([0.0, 1.0]))
+    assert sc > 0.99
+    assert np.allclose(dir_u, [1, 0]) and abs(origem[0]) < 0.02 and abs(origem[1]) < 0.02
+    assert np.allclose(normal, [0, -1])
+
+
+def test_malha_tela_recorta_abertura():
+    from pipeline import armacao as A
+    fios = A._malha_tela(0, 0, 1.0, 1.0, 0.10, [(0.3, 0.3, 0.7, 0.7)])
+    assert len(fios) > 20
+    for a, b in fios:
+        m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+        assert not (0.31 < m[0] < 0.69 and 0.31 < m[1] < 0.69)

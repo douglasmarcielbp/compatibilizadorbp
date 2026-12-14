@@ -146,6 +146,7 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         pac.gravar(saida, {"pavimentos": pavs, "fonte": Path(arqs["arquitetura"]).name})
         resumo["disciplinas"]["arquitetura"] = len(arq)
     arq_pdf, plantas_arq = [], []
+    quant_armacao: list[dict] = []
     if emp.config.get("estrutura", {}).get("plantas") and not exemplo:
         from .estrutura import carregar_plantas, elementos_estrutura
         _log("Estrutura: lendo plantas de fôrma (DWG)")
@@ -174,6 +175,34 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
             _exportar_malhas(pac, _agrupar_malhas(est + arq_pdf, lambda e: (e.categoria, e.pavimento), centro, pavs), centro, pavs)
             pac.gravar(saida, {"pavimentos": pavs, "fonte": f"{Path(emp.config['arquitetura_pdf']['arquivo']).name} (ambientes e esquadrias) + plantas de fôrma (paredes e lajes)"})
             resumo["disciplinas"]["arquitetura"] = len(arq_pdf)
+    if emp.config.get("armacao", {}).get("paredes") and emp.config.get("estrutura", {}).get("plantas") and not exemplo:
+        from . import armacao
+        from .estrutura import carregar_plantas
+        _log("Armação: lendo pranchas de armação das paredes (DWG)")
+        arm = armacao.armacao_paredes(emp.config, emp.pasta, cache, carregar_plantas(emp.config, emp.pasta, cache))
+        mapa_pav = emp.config.get("estrutura", {}).get("pavimento_arquitetura", {})
+        pac = Pacote("armacao")
+        for nivel in arm["telas"]:
+            pav = mapa_pav.get(nivel, nivel)
+            idx = indice_pavimento(pav, pavs)
+            t = np.array(arm["telas"][nivel], float).reshape(-1, 3)
+            if len(t):
+                pac.adicionar_linhas(f"tela-{nivel}", ifc_para_cena(t, centro), categoria="tela soldada (paredes)",
+                                     pavimento=pav, pav_idx=idx, cor="#1f7a4d")
+            b = arm["barras"][nivel]
+            if b:
+                seg = ifc_para_cena(np.array([[x[0], x[1]] for x in b], float).reshape(-1, 3), centro).reshape(-1, 2, 3)
+                pac.adicionar_tubos(f"barras-{nivel}", seg, np.array([x[2] / 2000 for x in b]),
+                                    categoria="armadura complementar", pavimento=pav, pav_idx=idx,
+                                    cor="#c0392b", raio_min=0.006)
+        ok = [r for r in arm["relatorio"] if r["situacao"] == "ok"]
+        pac.gravar(saida, {"pavimentos": pavs, "relatorio": arm["relatorio"],
+                           "fonte": "pranchas de armação das paredes (vistas PAR.NN) posicionadas pelas plantas de fôrma"})
+        resumo["disciplinas"]["armacao"] = len(ok)
+        quant_armacao = armacao.quantitativos(arm)
+        nao = sorted({(Path(r["planta"]).name, r["parede"]) for r in arm["relatorio"] if r["situacao"] != "ok"})
+        if nao:
+            _log("Armação: paredes não posicionadas: " + ", ".join(f"PAR.{n:02d} ({a})" for a, n in nao))
     if arqs.get("hidrossanitaria"):
         hid = ler("hidrossanitaria")
         instalacao("hidrossanitaria", hid, lambda e: e.sistema or "sem sistema", lambda e: e.categoria)
@@ -282,6 +311,7 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         ref = emp.config.get("estrutura", {}).get("tabela_concreto_m3")
         if est and ref:
             quant["estrutura"] += qt.comparar_concreto(est, ref, pavs)
+        quant["estrutura"] += quant_armacao
         qt.gravar_xlsx(saida / f"Quantitativos_Estrutura_{sufixo}.xlsx", "Quantitativos de Estrutura", quant["estrutura"], n, nome_emp)
     if quant.get("arquitetura"):
         qt.gravar_xlsx(saida / f"Quantitativos_Arquitetura_{sufixo}.xlsx", "Quantitativos de Arquitetura", quant["arquitetura"], n, nome_emp)

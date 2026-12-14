@@ -1,0 +1,3415 @@
+{
+ "disciplina": "armacao",
+ "bytes": 918184,
+ "arquivo": "armacao.b64.txt",
+ "camadas": [
+  {
+   "id": "tela-Térreo",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    0.125,
+    -7.482186660274261
+   ],
+   "max": [
+    8.713660683486406,
+    3.170269833681796,
+    7.478899265336674
+   ],
+   "pos": [
+    0,
+    68844
+   ],
+   "n": 5737,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-Térreo",
+   "tipo": "tubos",
+   "seg": [
+    68844,
+    6120
+   ],
+   "raio": [
+    74964,
+    1020
+   ],
+   "n": 255,
+   "categoria": "armadura complementar",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-2º Pav (Tipo)",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    2.825,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    5.825,
+    7.478899265336674
+   ],
+   "pos": [
+    75984,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    144468,
+    6216
+   ],
+   "raio": [
+    150684,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-3º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    5.525,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    8.525,
+    7.478899265336674
+   ],
+   "pos": [
+    151720,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    220204,
+    6216
+   ],
+   "raio": [
+    226420,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-4º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    8.225,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    11.225,
+    7.478899265336674
+   ],
+   "pos": [
+    227456,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    295940,
+    6216
+   ],
+   "raio": [
+    302156,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-5º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    10.925,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    13.925,
+    7.478899265336674
+   ],
+   "pos": [
+    303192,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    371676,
+    6216
+   ],
+   "raio": [
+    377892,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-6º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    13.625,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    16.625,
+    7.478899265336674
+   ],
+   "pos": [
+    378928,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    447412,
+    6216
+   ],
+   "raio": [
+    453628,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-7º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    16.325,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    19.325,
+    7.478899265336674
+   ],
+   "pos": [
+    454664,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    523148,
+    6216
+   ],
+   "raio": [
+    529364,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-8º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    19.025,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    22.025,
+    7.478899265336674
+   ],
+   "pos": [
+    530400,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    598884,
+    6216
+   ],
+   "raio": [
+    605100,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-9º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    21.725,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    24.725,
+    7.478899265336674
+   ],
+   "pos": [
+    606136,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    674620,
+    6216
+   ],
+   "raio": [
+    680836,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-10º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    24.425,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    27.425,
+    7.478899265336674
+   ],
+   "pos": [
+    681872,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    750356,
+    6216
+   ],
+   "raio": [
+    756572,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-11º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271089835905004,
+    27.125,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    30.125,
+    7.478899265336674
+   ],
+   "pos": [
+    757608,
+    68484
+   ],
+   "n": 5707,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    826092,
+    6216
+   ],
+   "raio": [
+    832308,
+    1036
+   ],
+   "n": 259,
+   "categoria": "armadura complementar",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-12º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.271090042145387,
+    29.825,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999793759608,
+    32.825,
+    7.47889926533667
+   ],
+   "pos": [
+    833344,
+    57852
+   ],
+   "n": 4821,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    891196,
+    5736
+   ],
+   "raio": [
+    896932,
+    956
+   ],
+   "n": 239,
+   "categoria": "armadura complementar",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  },
+  {
+   "id": "tela-Cobertura",
+   "tipo": "linhas",
+   "min": [
+    -8.915999999999984,
+    32.171499999999995,
+    -8.128500000000193
+   ],
+   "max": [
+    8.913499999999987,
+    33.875,
+    8.123500000000016
+   ],
+   "pos": [
+    897888,
+    18840
+   ],
+   "n": 1570,
+   "categoria": "tela soldada (paredes)",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#1f7a4d"
+  },
+  {
+   "id": "barras-Cobertura",
+   "tipo": "tubos",
+   "seg": [
+    916728,
+    1248
+   ],
+   "raio": [
+    917976,
+    208
+   ],
+   "n": 52,
+   "categoria": "armadura complementar",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#c0392b",
+   "raio_min": 0.006
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "relatorio": [
+  {
+   "parede": 1,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.986,
+   "origem": [
+    -9.39,
+    7.71
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 8,
+   "barras": 25
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 18
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.39,
+    5.01
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    -6.48,
+    3.9
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 4,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.996,
+   "origem": [
+    0.54,
+    2.03
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.35,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 5,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.979,
+   "origem": [
+    -4.6,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 4.8,
+   "telas": 3,
+   "barras": 8
+  },
+  {
+   "parede": 6,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.893,
+   "origem": [
+    7.62,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 5.26,
+   "telas": 3,
+   "barras": 8
+  },
+  {
+   "parede": 7,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -2.69,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 8,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    2.46,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 9,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.975,
+   "origem": [
+    -9.4,
+    -1.16
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 11,
+   "barras": 39
+  },
+  {
+   "parede": 11,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.97,
+   "origem": [
+    -2.4,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 9
+  },
+  {
+   "parede": 13,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.969,
+   "origem": [
+    7.15,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 8
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    1.66
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 18
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -6.43,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.31,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.992,
+   "origem": [
+    -6.32,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 4,
+   "barras": 6
+  },
+  {
+   "parede": 20,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    -4.66,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 5
+  },
+  {
+   "parede": 24,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -2.69,
+    -1.1
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 25,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    -2.44,
+    -3.26
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 23,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    -2.74,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 7.36,
+   "telas": 5,
+   "barras": 4
+  },
+  {
+   "parede": 31,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    0.5,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 7.36,
+   "telas": 5,
+   "barras": 4
+  },
+  {
+   "parede": 27,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.12,
+    -5.19
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.93,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 28,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.07,
+    1.54
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 0.56,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 26,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.001,
+   "origem": [
+    -1.12,
+    4.18
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.96,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 30,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    0.2,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 29,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -0.77,
+    -3.39
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 22,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    -4.66,
+    -1.2
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 32,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    2.42,
+    0.51
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 33,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    2.42,
+    4.3
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 5
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.991,
+   "origem": [
+    4.08,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 4,
+   "barras": 6
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    -1.11
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 18
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 18
+  },
+  {
+   "parede": 10,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.94,
+   "origem": [
+    -2.65,
+    -3.33
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.25,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    5.01
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.4,
+    -4.47
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    -4.47
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.949,
+   "origem": [
+    4.24,
+    3.9
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    -6.47,
+    -3.28
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    4.23,
+    -3.28
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.962,
+   "origem": [
+    -6.43,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.23,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    4.19,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.31,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.962,
+   "origem": [
+    4.19,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.23,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.987,
+   "origem": [
+    -6.32,
+    -3.23
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 7
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.987,
+   "origem": [
+    4.08,
+    -3.23
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 7
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -4.66,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    2.42,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 29,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    0.45,
+    -3.28
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.98,
+   "origem": [
+    -4.67,
+    -3.28
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.989,
+   "origem": [
+    2.47,
+    3.9
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 1,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.986,
+   "origem": [
+    -9.39,
+    7.71
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 8,
+   "barras": 29
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 16
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.39,
+    5.01
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    -6.48,
+    3.9
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 4,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.996,
+   "origem": [
+    0.54,
+    2.03
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.35,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 5,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.979,
+   "origem": [
+    -4.6,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 4.8,
+   "telas": 3,
+   "barras": 8
+  },
+  {
+   "parede": 6,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.979,
+   "origem": [
+    7.16,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 4.8,
+   "telas": 3,
+   "barras": 8
+  },
+  {
+   "parede": 7,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.96,
+   "origem": [
+    -2.67,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.14,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 8,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.96,
+   "origem": [
+    2.48,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.14,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 9,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.975,
+   "origem": [
+    -9.4,
+    -1.16
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 11,
+   "barras": 39
+  },
+  {
+   "parede": 11,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.97,
+   "origem": [
+    -2.4,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 10
+  },
+  {
+   "parede": 13,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.97,
+   "origem": [
+    7.15,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 10
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    1.66
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 16
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.919,
+   "origem": [
+    -6.43,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.42,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.992,
+   "origem": [
+    -6.32,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 3,
+   "barras": 6
+  },
+  {
+   "parede": 20,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    -4.66,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 5
+  },
+  {
+   "parede": 24,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -2.69,
+    -1.1
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 25,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    -2.44,
+    -3.26
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 23,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    -2.74,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 7.36,
+   "telas": 4,
+   "barras": 4
+  },
+  {
+   "parede": 31,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    0.5,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 7.36,
+   "telas": 4,
+   "barras": 4
+  },
+  {
+   "parede": 27,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.12,
+    -5.19
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.93,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 28,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.07,
+    1.54
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 0.56,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 26,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.001,
+   "origem": [
+    -1.12,
+    4.18
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.96,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 30,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    0.2,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 29,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -0.77,
+    -3.39
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 22,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    -4.66,
+    -1.2
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 32,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    2.42,
+    0.51
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 33,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    2.42,
+    4.3
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 5
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.991,
+   "origem": [
+    4.08,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 3,
+   "barras": 6
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    -1.11
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 16
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 16
+  },
+  {
+   "parede": 10,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.94,
+   "origem": [
+    -2.65,
+    -3.33
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.25,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    5.01
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.4,
+    -4.47
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    -4.47
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 0
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.949,
+   "origem": [
+    4.24,
+    3.9
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    -6.48,
+    -3.28
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.943,
+   "origem": [
+    4.24,
+    -3.28
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 1.88,
+   "telas": 3,
+   "barras": 4
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.917,
+   "origem": [
+    -6.43,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.34,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.919,
+   "origem": [
+    4.19,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.42,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.917,
+   "origem": [
+    4.19,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.34,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.99,
+   "origem": [
+    -6.32,
+    -7.23
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 7
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.99,
+   "origem": [
+    4.08,
+    -7.23
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 7
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -4.66,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    2.42,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 29,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    0.45,
+    -3.28
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 0
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.98,
+   "origem": [
+    -4.67,
+    -3.28
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.989,
+   "origem": [
+    2.47,
+    3.9
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.497
+  },
+  {
+   "parede": 1,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.986,
+   "origem": [
+    -9.39,
+    7.71
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 8,
+   "barras": 32
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 19
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.39,
+    5.01
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.497
+  },
+  {
+   "parede": 4,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.715
+  },
+  {
+   "parede": 5,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.979,
+   "origem": [
+    -4.6,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 4.8,
+   "telas": 3,
+   "barras": 9
+  },
+  {
+   "parede": 6,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.979,
+   "origem": [
+    7.16,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 4.8,
+   "telas": 3,
+   "barras": 9
+  },
+  {
+   "parede": 7,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -2.69,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 8,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    2.46,
+    0.49
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 9,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.975,
+   "origem": [
+    -9.4,
+    -1.16
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.57,
+   "telas": 11,
+   "barras": 0
+  },
+  {
+   "parede": 11,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.97,
+   "origem": [
+    -2.4,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 11
+  },
+  {
+   "parede": 13,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.97,
+   "origem": [
+    7.15,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.02,
+   "telas": 4,
+   "barras": 11
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    -9.35,
+    1.66
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 17
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -6.43,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.31,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.992,
+   "origem": [
+    -6.32,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 3,
+   "barras": 7
+  },
+  {
+   "parede": 20,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    -4.66,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 6
+  },
+  {
+   "parede": 24,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -2.69,
+    -1.1
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 25,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    -2.44,
+    -3.26
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 23,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    -2.74,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 7.36,
+   "telas": 4,
+   "barras": 5
+  },
+  {
+   "parede": 31,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.999,
+   "origem": [
+    0.5,
+    0.42
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 7.36,
+   "telas": 4,
+   "barras": 5
+  },
+  {
+   "parede": 27,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.12,
+    -5.19
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.93,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 28,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -1.07,
+    1.54
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 0.56,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 26,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.958,
+   "origem": [
+    -1.12,
+    4.16
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.07,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 30,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.974,
+   "origem": [
+    0.2,
+    -7.21
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.95,
+   "telas": 3,
+   "barras": 5
+  },
+  {
+   "parede": 34,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    -0.77,
+    -3.39
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 22,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    -4.66,
+    -1.2
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 32,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.982,
+   "origem": [
+    2.42,
+    0.51
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 1.73,
+   "telas": 1,
+   "barras": 3
+  },
+  {
+   "parede": 33,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.997,
+   "origem": [
+    2.42,
+    4.3
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 3.9,
+   "telas": 2,
+   "barras": 6
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.991,
+   "origem": [
+    4.08,
+    3.86
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 3.92,
+   "telas": 3,
+   "barras": 7
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    -1.11
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 17
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.961,
+   "origem": [
+    7.11,
+    7.76
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.12,
+   "telas": 3,
+   "barras": 19
+  },
+  {
+   "parede": 10,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.94,
+   "origem": [
+    -2.65,
+    -3.33
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.25,
+   "telas": 3,
+   "barras": 1
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    5.01
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -9.39,
+    -4.47
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    7.15,
+    -4.47
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 3.14,
+   "telas": 2,
+   "barras": 1
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.497
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.497
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.497
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.962,
+   "origem": [
+    -6.43,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.23,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    4.19,
+    1.63
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.31,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.962,
+   "origem": [
+    4.19,
+    -1.09
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.23,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.987,
+   "origem": [
+    -6.32,
+    -3.23
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 8
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.987,
+   "origem": [
+    4.08,
+    -3.23
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 4.0,
+   "telas": 4,
+   "barras": 8
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -4.66,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 2
+  },
+  {
+   "parede": 21,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    2.42,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.63,
+   "telas": 2,
+   "barras": 2
+  },
+  {
+   "parede": 29,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.963,
+   "origem": [
+    0.45,
+    -3.28
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 22,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.98,
+   "origem": [
+    -4.67,
+    -3.28
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.989,
+   "origem": [
+    2.47,
+    3.9
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 2
+  },
+  {
+   "parede": 35,
+   "planta": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": null
+  },
+  {
+   "parede": 1,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.967,
+   "origem": [
+    -9.31,
+    7.71
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 16.97,
+   "telas": 9,
+   "barras": 6
+  },
+  {
+   "parede": 2,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.921,
+   "origem": [
+    -4.71,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 5.0,
+   "telas": 3,
+   "barras": 3
+  },
+  {
+   "parede": 3,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.921,
+   "origem": [
+    7.06,
+    1.7
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 5.0,
+   "telas": 2,
+   "barras": 3
+  },
+  {
+   "parede": 4,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.657
+  },
+  {
+   "parede": 5,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.657
+  },
+  {
+   "parede": 7,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.934,
+   "origem": [
+    -9.31,
+    -1.16
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 5.85,
+   "telas": 2,
+   "barras": 3
+  },
+  {
+   "parede": 8,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.934,
+   "origem": [
+    1.61,
+    -1.16
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 5.85,
+   "telas": 3,
+   "barras": 3
+  },
+  {
+   "parede": 6,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -0.62,
+    -1.16
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 9,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.0,
+   "origem": [
+    -1.74,
+    -3.33
+   ],
+   "direcao": [
+    1,
+    0
+   ],
+   "comprimento": 2.03,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 10,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.926,
+   "origem": [
+    0.15,
+    -5.15
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 2.75,
+   "telas": 2,
+   "barras": 3
+  },
+  {
+   "parede": 11,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.921,
+   "origem": [
+    -2.49,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.42,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 11,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.921,
+   "origem": [
+    7.06,
+    -7.17
+   ],
+   "direcao": [
+    -1,
+    0
+   ],
+   "comprimento": 7.42,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.91,
+   "origem": [
+    -9.35,
+    -7.12
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.52,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.91,
+   "origem": [
+    -9.35,
+    1.75
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 6.52,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 15,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.911,
+   "origem": [
+    -2.69,
+    -1.2
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 16,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.83
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.83
+  },
+  {
+   "parede": 17,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 1.002,
+   "origem": [
+    -0.77,
+    -3.37
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.28,
+   "telas": 1,
+   "barras": 1
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.886,
+   "origem": [
+    -3.81,
+    -1.12
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 1.73,
+   "telas": 2,
+   "barras": 3
+  },
+  {
+   "parede": 14,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.886,
+   "origem": [
+    1.57,
+    0.42
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 1.73,
+   "telas": 2,
+   "barras": 3
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.91,
+   "origem": [
+    7.11,
+    -1.2
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.52,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 12,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.91,
+   "origem": [
+    7.11,
+    7.67
+   ],
+   "direcao": [
+    0,
+    -1
+   ],
+   "comprimento": 6.52,
+   "telas": 6,
+   "barras": 3
+  },
+  {
+   "parede": 13,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.744
+  },
+  {
+   "parede": 19,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "não encaixou",
+   "pontuacao": 0.744
+  },
+  {
+   "parede": 18,
+   "planta": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+   "situacao": "ok",
+   "pontuacao": 0.892,
+   "origem": [
+    0.45,
+    -3.28
+   ],
+   "direcao": [
+    0,
+    1
+   ],
+   "comprimento": 2.33,
+   "telas": 2,
+   "barras": 3
+  }
+ ],
+ "fonte": "pranchas de armação das paredes (vistas PAR.NN) posicionadas pelas plantas de fôrma"
+}

@@ -4,12 +4,13 @@
  "disciplinas": {
   "estrutura": 1239,
   "arquitetura": 696,
+  "armacao": 158,
   "hidrossanitaria": 12677,
   "eletrica": 14318,
   "climatizacao": 1056,
   "glp": 1602
  },
- "gerado_em": "2026-12-14 16:52",
+ "gerado_em": "2026-12-14 17:21",
  "deteccoes": 2384,
  "apontamentos": 167,
  "por_regra": {
