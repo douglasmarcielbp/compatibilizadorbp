@@ -329,7 +329,7 @@ def comparar(plantas_arq: list[dict], plantas_est: list[dict], pavimentos: list[
                     gravidade="alta" if lados[1] > 0.5 else "média",
                     ponto=[c.x, c.y, z + 1.0], pavimento=pav, descricao=desc.replace(".", ",", 1) + f" ({pa.get('nome', pav)})",
                     sugestao="Conferir a planta de fôrma com a planta baixa de arquitetura.",
-                    valor=round(lados[1], 3)))
+                    valor=round(lados[1], 3), tipos=[f"parede só na {so_em}"]))
         for esq in pa["esquadrias"]:
             px, py = esq["ponto"]
             if esq["vao"] is None:
@@ -338,7 +338,7 @@ def comparar(plantas_arq: list[dict], plantas_est: list[dict], pavimentos: list[
                     ponto=[px, py, z + esq["peitoril"] + esq["altura"] / 2], pavimento=pav,
                     descricao=(f"Esquadria {esq['codigo']} ({esq['largura']*100:.0f}×{esq['altura']*100:.0f}) sem vão "
                                f"compatível na planta de fôrma por perto."),
-                    sugestao="Conferir posição e largura do vão na fôrma."))
+                    sugestao="Conferir posição e largura do vão na fôrma.", tipos=[esq["codigo"]]))
                 continue
             dif = esq["vao_largura"] - esq["largura"]
             fmin, fmax = folga_porta if esq["tipo"] == "porta" else folga_janela
@@ -351,7 +351,7 @@ def comparar(plantas_arq: list[dict], plantas_est: list[dict], pavimentos: list[
                     descricao=(f"Esquadria {esq['codigo']} com {esq['largura']*100:.0f} cm de largura e vão na fôrma "
                                f"de {esq['vao_largura']*100:.0f} cm ({dif*100:+.0f} cm; folga aceita {fmin*100:+.0f} a {fmax*100:+.0f} cm)."),
                     sugestao="Ajustar o vão da fôrma ou a esquadria (considerar a folga de instalação do fabricante).",
-                    valor=round(dif, 3)))
+                    valor=round(dif, 3), tipos=[esq["codigo"]]))
     return res
 
 

@@ -132,7 +132,7 @@ def painel():
     por_sit, por_grav, por_disc = {}, {}, {}
     for a in apts:
         por_sit[a["situacao"]] = por_sit.get(a["situacao"], 0) + 1
-        if a["situacao"] != "resolvido":
+        if a["situacao"] in ("aberto", "em análise") and a.get("tipo", "conflito") == "conflito":
             por_grav[a["gravidade"]] = por_grav.get(a["gravidade"], 0) + 1
         for d in a.get("disciplinas", []):
             por_disc[d] = por_disc.get(d, 0) + 1

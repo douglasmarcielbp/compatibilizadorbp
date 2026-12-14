@@ -26,6 +26,16 @@ class Interferencia:
     sugestao: str
     elementos: list[str] = field(default_factory=list)
     valor: float | None = None
+    tipos: list[str] = field(default_factory=list)  # tipos dos elementos (chave estável, sem GUID)
+
+
+REGRAS_PASSAGEM = {"furo_laje", "furo_parede"}  # lista de furação: informativo, não conflito
+
+
+def assinatura(el: Elemento) -> str:
+    """Tipo + diâmetro, sem GUID nem pavimento: sobrevive a reexportar o IFC."""
+    base = el.tipo or el.classe
+    return f"{base} Ø{el.diametro_mm}" if el.diametro_mm else base
 
 
 def _malha(el: Elemento):
@@ -127,11 +137,13 @@ def _verticalidade(eixo: np.ndarray) -> float:
 
 
 def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disciplina: str,
-                        tipo_solido: str, embutido_min: float = 0.30) -> list[Interferencia]:
+                        tipo_solido: str, embutido_min: float = 0.30, encosto_max: float = 0.12) -> list[Interferencia]:
     """Tubos/eletrodutos contra paredes ou lajes de concreto.
 
     - atravessa o sólido (trecho curto, até a espessura) -> furo;
-    - corre dentro do sólido por mais de `embutido_min` -> embutido no concreto.
+    - corre dentro do sólido por mais de `embutido_min` -> embutido no concreto;
+    - termina dentro do concreto por até `encosto_max` -> tubo chegando na face (registro, ponto de
+      utilização): não é apontamento.
     """
     res: list[Interferencia] = []
     caixas = [(_aabb(s.verts), s) for s in solidos]
@@ -156,6 +168,8 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                 d = seg.diametro_mm or 0
                 ident = _rotulo(seg)
                 termina_dentro = i0 == 0 or i1 == len(pts) - 1
+                if termina_dentro and comp <= encosto_max and tipo_solido == "parede":
+                    continue
                 if (comp >= embutido_min or termina_dentro) and not (tipo_solido == "laje" and vert > 0.7):
                     res.append(Interferencia(
                         regra=f"embutido_{tipo_solido}", disciplinas=[disciplina, "Estrutura"],
@@ -164,7 +178,8 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                                   + (" (termina dentro do concreto)." if termina_dentro else "."),
                         sugestao=("Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura "
                                   "se o embutimento é admissível (cobrimento e diâmetro máximo)."),
-                        elementos=[seg.guid, sol.guid], valor=round(comp, 2)))
+                        elementos=[seg.guid, sol.guid], valor=round(comp, 2),
+                        tipos=[assinatura(seg), tipo_solido]))
                 else:
                     res.append(Interferencia(
                         regra=f"furo_{tipo_solido}", disciplinas=[disciplina, "Estrutura"],
@@ -173,7 +188,8 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                         descricao=f"{ident} atravessa a {nome_sol}: furo/passagem necessária.",
                         sugestao=("Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela "
                                   "ao redor do furo."),
-                        elementos=[seg.guid, sol.guid], valor=float(d)))
+                        elementos=[seg.guid, sol.guid], valor=float(d),
+                        tipos=[assinatura(seg), tipo_solido]))
     return res
 
 
@@ -225,12 +241,19 @@ def segmentos_x_segmentos(a: list[Elemento], b: list[Elemento], disc_a: str, dis
                                + ("colisão física." if colide else
                                   f"folga de {livre*1000:.0f} mm, abaixo de {folga*1000:.0f} mm.")),
                     sugestao="Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-                    elementos=[s.guid, o.guid], valor=round(livre, 3)))
+                    elementos=[s.guid, o.guid], valor=round(livre, 3),
+                    tipos=sorted([assinatura(s), assinatura(o)])))
     return res
 
 
-def cruzamentos_na_laje(eletrodutos: list[Elemento], lajes: list[Elemento]) -> list[Interferencia]:
-    """Cruzamento de eletrodutos dentro da laje (sobreposição de camadas de tubos no concreto)."""
+def cruzamentos_na_laje(eletrodutos: list[Elemento], lajes: list[Elemento], espessura: float = 0.10,
+                        cobrimento: float = 0.015) -> list[Interferencia]:
+    """Cruzamento de eletrodutos dentro da laje (sobreposição de camadas de tubos no concreto).
+
+    Gravidade pela altura dos dois tubos sobrepostos: cabe com cobrimento nas duas faces -> baixa;
+    cabe na espessura sem o cobrimento -> média; passa da espessura -> alta.
+    """
+    diam = {e.guid: (e.diametro_mm or 0) / 1000 for e in eletrodutos}
     dentro = []
     for e in eletrodutos:
         if e.eixo is None or _verticalidade(e.eixo) > 0.7:
@@ -249,7 +272,12 @@ def cruzamentos_na_laje(eletrodutos: list[Elemento], lajes: list[Elemento]) -> l
         if r.elementos[0] == r.elementos[1] or chave in vistos:
             continue
         vistos.add(chave)
-        r.descricao = "Cruzamento de eletrodutos dentro da laje: " + r.descricao
+        soma = sum(diam.get(g, 0) for g in r.elementos[:2])
+        livre = espessura - 2 * cobrimento
+        r.gravidade = "baixa" if soma <= livre else ("média" if soma <= espessura else "alta")
+        r.descricao = (f"Cruzamento de eletrodutos dentro da laje: {r.descricao.split(':')[0]}: "
+                       f"{soma*1000:.0f} mm sobrepostos numa laje de {espessura*100:.0f} cm "
+                       f"(cabem {livre*1000:.0f} mm com cobrimento de {cobrimento*1000:.0f} mm).")
         r.sugestao = "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje."
         unicos.append(r)
     return unicos
@@ -323,43 +351,69 @@ def vaos_x_esquadrias(vaos: list[dict], esquadrias: list[Elemento], tol: float =
     return res
 
 
-def agrupar_repetidos(itens: list[Interferencia], pavimentos: list[dict], tol_xy: float = 0.10) -> list[Interferencia]:
-    """Junta a mesma interferência repetida em vários pavimentos (pavimento tipo) ou ao longo de uma prumada.
+def agrupar_repetidos(itens: list[Interferencia], pavimentos: list[dict], raio: float = 0.5) -> list[Interferencia]:
+    """Junta a mesma interferência repetida em vários pavimentos (pavimento tipo), ao longo de uma
+    prumada ou em pontos vizinhos.
 
-    Chave: regra, disciplinas e posição em planta (grade de `tol_xy`). Fica o registro do pavimento mais
+    Mesmo grupo: mesma regra, mesmas disciplinas, mesmos tipos de elemento (par em qualquer ordem) e
+    distância em planta até `raio` de algum outro item do grupo. Fica o registro do pavimento mais
     baixo, com a lista de pavimentos na descrição e os elementos de todos (até 40).
+
+    Antes de agrupar: pavimento pela cota do ponto, e o que está abaixo do piso do térreo (redes
+    enterradas) vira gravidade baixa, porque se resolve na execução.
     """
     from .coordenadas import indice_pavimento, pavimento_por_cota
-    for it in itens:
-        if it.regra != "cota_terraplanagem" and pavimentos:
+    if pavimentos:
+        piso = pavimentos[0]["elevacao"]
+        for it in itens:
+            if it.regra == "cota_terraplanagem":
+                continue
             it.pavimento = pavimento_por_cota(it.ponto[2], pavimentos)
+            if it.ponto[2] < piso - 0.15 and it.regra not in REGRAS_PASSAGEM:
+                it.gravidade = "baixa"
+                it.pavimento = f"{pavimentos[0]['nome']} (enterrado)"
+                it.descricao += " Trecho enterrado, abaixo do piso do térreo: resolver na execução."
     ordem_grav = {"baixa": 0, "média": 1, "alta": 2, "crítica": 3}
-    grupos: dict = {}
-    saida = []
+    saida = [it for it in itens if it.regra == "cota_terraplanagem"]
+    familias: dict = {}
     for it in itens:
-        if it.regra in ("cota_terraplanagem",):
-            saida.append(it)
-            continue
-        ch = (it.regra, tuple(it.disciplinas), round(it.ponto[0] / tol_xy), round(it.ponto[1] / tol_xy))
-        grupos.setdefault(ch, []).append(it)
-    for lista in grupos.values():
-        lista.sort(key=lambda i: (indice_pavimento(i.pavimento, pavimentos), i.ponto[2]))
-        base = lista[0]
-        if len(lista) > 1:
-            pavs = []
-            for i in lista:
-                if i.pavimento not in pavs:
-                    pavs.append(i.pavimento)
-            elems = []
-            for i in lista:
-                elems += [e for e in i.elementos if e not in elems]
-            base.gravidade = max((i.gravidade for i in lista), key=lambda g: ordem_grav.get(g, 0))
-            base.elementos = elems[:40]
-            if len(pavs) > 1:
-                base.descricao += f" Repete em {len(pavs)} pavimentos ({_faixa(pavs)})."
-            else:
-                base.descricao += f" ({len(lista)} ocorrências no mesmo ponto.)"
-        saida.append(base)
+        if it.regra != "cota_terraplanagem":
+            familias.setdefault((it.regra, tuple(sorted(it.disciplinas)), tuple(sorted(it.tipos))), []).append(it)
+    for lista in familias.values():
+        xy = np.array([[i.ponto[0], i.ponto[1]] for i in lista])
+        pai = list(range(len(lista)))
+
+        def raiz(k):
+            while pai[k] != k:
+                pai[k] = pai[pai[k]]
+                k = pai[k]
+            return k
+        for a, b in cKDTree(xy).query_pairs(raio):
+            pai[raiz(a)] = raiz(b)
+        grupos: dict = {}
+        for k in range(len(lista)):
+            grupos.setdefault(raiz(k), []).append(lista[k])
+        for g in grupos.values():
+            def ordem(i):
+                idx = indice_pavimento(i.pavimento, pavimentos) if pavimentos else 0
+                return (idx if idx >= 0 else -1, i.ponto[2])
+            g.sort(key=ordem)
+            base = g[0]
+            if len(g) > 1:
+                pavs = []
+                for i in g:
+                    if i.pavimento not in pavs:
+                        pavs.append(i.pavimento)
+                elems = []
+                for i in g:
+                    elems += [e for e in i.elementos if e not in elems]
+                base.gravidade = max((i.gravidade for i in g), key=lambda x: ordem_grav.get(x, 0))
+                base.elementos = elems[:40]
+                if len(pavs) > 1:
+                    base.descricao += f" Repete em {len(pavs)} pavimentos ({_faixa(pavs)})."
+                else:
+                    base.descricao += f" ({len(g)} ocorrências próximas.)"
+            saida.append(base)
     return saida
 
 
