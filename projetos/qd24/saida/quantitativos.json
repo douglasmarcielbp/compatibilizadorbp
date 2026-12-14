@@ -258,6 +258,24 @@
     "item": "Barras complementares Ø10 mm (linhas desenhadas nas vistas)",
     "unidade": "m",
     "por_torre": 261.6
+   },
+   {
+    "grupo": "Armação das lajes (pranchas)",
+    "item": "Telas soldadas Q113 inferior e superior (área dos painéis)",
+    "unidade": "m²",
+    "por_torre": 3854.4
+   },
+   {
+    "grupo": "Armação das lajes (pranchas)",
+    "item": "Telas soldadas Q113 (1,80 kg/m²)",
+    "unidade": "kg",
+    "por_torre": 6937.9
+   },
+   {
+    "grupo": "Armação das lajes (pranchas)",
+    "item": "Reforço inferior Ø5 mm (linhas desenhadas na planta)",
+    "unidade": "m",
+    "por_torre": 498.4
    }
   ],
   "hidrossanitaria": [

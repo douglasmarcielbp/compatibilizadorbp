@@ -363,6 +363,32 @@
      "entrada/CAR_EST_EX_PLAT_V01_P24.dwg"
     ]
    }
+  ],
+  "lajes": [
+   {
+    "prancha": "entrada/CAR_EST_EX_LAJTIP_V02_P09.dwg",
+    "planta_paredes": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+    "lajes": [
+     "2º Pav (Tipo)",
+     "3º Pav",
+     "4º Pav",
+     "5º Pav",
+     "6º Pav",
+     "7º Pav",
+     "8º Pav",
+     "9º Pav",
+     "10º Pav",
+     "11º Pav",
+     "12º Pav"
+    ]
+   },
+   {
+    "prancha": "entrada/CAR_EST_EX_LAJCOB_V02_P10.dwg",
+    "planta_paredes": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+    "lajes": [
+     "Cobertura"
+    ]
+   }
   ]
  }
 }

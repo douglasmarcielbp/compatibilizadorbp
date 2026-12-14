@@ -1,6 +1,6 @@
 {
  "disciplina": "armacao",
- "bytes": 918184,
+ "bytes": 1442860,
  "arquivo": "armacao.b64.txt",
  "camadas": [
   {
@@ -535,6 +535,774 @@
    "pav_idx": 12,
    "cor": "#c0392b",
    "raio_min": 0.006
+  },
+  {
+   "id": "laje-inferior-2º Pav (Tipo)",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    2.72,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    2.72,
+    7.469999999999994
+   ],
+   "pos": [
+    918184,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-3º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    5.42,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    5.42,
+    7.469999999999994
+   ],
+   "pos": [
+    934432,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-4º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    8.12,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    8.12,
+    7.469999999999994
+   ],
+   "pos": [
+    950680,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-5º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    10.82,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    10.82,
+    7.469999999999994
+   ],
+   "pos": [
+    966928,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-6º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    13.52,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    13.52,
+    7.469999999999994
+   ],
+   "pos": [
+    983176,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-7º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    16.220000000000002,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    16.220000000000002,
+    7.469999999999994
+   ],
+   "pos": [
+    999424,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-8º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    18.92,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    18.92,
+    7.469999999999994
+   ],
+   "pos": [
+    1015672,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-9º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    21.620000000000005,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    21.620000000000005,
+    7.469999999999994
+   ],
+   "pos": [
+    1031920,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-10º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    24.320000000000004,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    24.320000000000004,
+    7.469999999999994
+   ],
+   "pos": [
+    1048168,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-11º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    27.020000000000003,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    27.020000000000003,
+    7.469999999999994
+   ],
+   "pos": [
+    1064416,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-12º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    29.720000000000002,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    29.720000000000002,
+    7.469999999999994
+   ],
+   "pos": [
+    1080664,
+    16248
+   ],
+   "n": 1354,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-inferior-Cobertura",
+   "tipo": "linhas",
+   "min": [
+    -8.259999999999994,
+    32.42,
+    -7.470000000000273
+   ],
+   "max": [
+    8.260000206240374,
+    32.42,
+    7.469999999999994
+   ],
+   "pos": [
+    1096912,
+    21192
+   ],
+   "n": 1766,
+   "categoria": "tela inferior (lajes)",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#2b6cb0"
+  },
+  {
+   "id": "laje-superior-2º Pav (Tipo)",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    2.7800000000000002,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    2.7800000000000002,
+    7.435000000000069
+   ],
+   "pos": [
+    1118104,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-3º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    5.48,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    5.48,
+    7.435000000000069
+   ],
+   "pos": [
+    1144552,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-4º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    8.18,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    8.18,
+    7.435000000000069
+   ],
+   "pos": [
+    1171000,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-5º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    10.88,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    10.88,
+    7.435000000000069
+   ],
+   "pos": [
+    1197448,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-6º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    13.58,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    13.58,
+    7.435000000000069
+   ],
+   "pos": [
+    1223896,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-7º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    16.28,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    16.28,
+    7.435000000000069
+   ],
+   "pos": [
+    1250344,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-8º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    18.98,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    18.98,
+    7.435000000000069
+   ],
+   "pos": [
+    1276792,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-9º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    21.680000000000003,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    21.680000000000003,
+    7.435000000000069
+   ],
+   "pos": [
+    1303240,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-10º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    24.380000000000003,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    24.380000000000003,
+    7.435000000000069
+   ],
+   "pos": [
+    1329688,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-11º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    27.080000000000002,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    27.080000000000002,
+    7.435000000000069
+   ],
+   "pos": [
+    1356136,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-12º Pav",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    29.78,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    29.78,
+    7.435000000000069
+   ],
+   "pos": [
+    1382584,
+    26448
+   ],
+   "n": 2204,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-superior-Cobertura",
+   "tipo": "linhas",
+   "min": [
+    -8.230000000000008,
+    32.48,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    32.48,
+    7.435000000000069
+   ],
+   "pos": [
+    1409032,
+    26772
+   ],
+   "n": 2231,
+   "categoria": "tela superior (lajes)",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#7b4fb0"
+  },
+  {
+   "id": "laje-barras-2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    1435804,
+    432
+   ],
+   "raio": [
+    1436236,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1436308,
+    432
+   ],
+   "raio": [
+    1436740,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1436812,
+    432
+   ],
+   "raio": [
+    1437244,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1437316,
+    432
+   ],
+   "raio": [
+    1437748,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1437820,
+    432
+   ],
+   "raio": [
+    1438252,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1438324,
+    432
+   ],
+   "raio": [
+    1438756,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1438828,
+    432
+   ],
+   "raio": [
+    1439260,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1439332,
+    432
+   ],
+   "raio": [
+    1439764,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1439836,
+    432
+   ],
+   "raio": [
+    1440268,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1440340,
+    432
+   ],
+   "raio": [
+    1440772,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1440844,
+    432
+   ],
+   "raio": [
+    1441276,
+    72
+   ],
+   "n": 18,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#d35400",
+   "raio_min": 0.005
+  },
+  {
+   "id": "laje-barras-Cobertura",
+   "tipo": "tubos",
+   "seg": [
+    1441348,
+    1296
+   ],
+   "raio": [
+    1442644,
+    216
+   ],
+   "n": 54,
+   "categoria": "reforço inferior (lajes)",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#d35400",
+   "raio_min": 0.005
   }
  ],
  "pavimentos": [

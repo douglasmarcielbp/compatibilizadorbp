@@ -430,3 +430,196 @@ def quantitativos(arm: dict, pav_por_nivel: dict | None = None) -> list[dict]:
         nome = f"Barras complementares Ø{d:g} mm (linhas desenhadas nas vistas)"
         linhas.append({"grupo": "Armação das paredes (pranchas)", "item": nome, "unidade": "m", "por_torre": round(m, 1)})
     return linhas
+
+
+# ------------------------------------------------------------------ lajes
+TITULOS_LAJE = {
+    "inferior": re.compile(r"ARMADURA\s+INFERIOR\s+PRINCIPAL", re.I),
+    "reforco_inferior": re.compile(r"ARMADURA\s+INFERIOR\s+DE\s+REFOR", re.I),
+    "superior": re.compile(r"ARMADURA\s+SUPERIOR\s+DE\s+REFOR", re.I),
+}
+RX_DOBRA = re.compile(r"\(\s*(\d+[.,]\d+)\s*\+\s*(\d+[.,]\d+)\s*\)")
+
+
+def _plantas_da_prancha(des: Desenho, camada="FO-PAREDE", folga=100.0) -> list[tuple]:
+    """Caixas das plantas desenhadas na prancha (grupos de linhas de parede)."""
+    geoms = [box(*_bbox(e)).buffer(folga) for e in des.entidades
+             if e["camada"].upper() == camada and e["tipo"] in ("linha", "poli")]
+    if not geoms:
+        return []
+    u = unary_union(geoms)
+    caixas = []
+    for g in getattr(u, "geoms", [u]):
+        x0, y0, x1, y1 = g.bounds
+        caixas.append((x0 + folga, y0 + folga, x1 - folga, y1 - folga))
+    return [c for c in caixas if (c[2] - c[0]) > 500 and (c[3] - c[1]) > 500]
+
+
+def _origem_planta(des: Desenho, caixa, escala) -> tuple[float, float] | None:
+    """Canto inferior esquerdo das paredes da planta (mesma convenção das plantas de fôrma)."""
+    from .estrutura import _fechar
+    from .paredes_dwg import planta_paredes
+    ents = [e for e in des.entidades if e["camada"].upper() == "FO-PAREDE" and e["tipo"] in ("linha", "poli")]
+    planta, _ = planta_paredes(ents, escala, caixa)
+    if planta is None:
+        return None
+    planta = _fechar(planta)
+    return planta.bounds[0], planta.bounds[1]
+
+
+def _diagonais(des: Desenho, caixa, camadas=("DT-TELA", "DT-ARMADURA_POS")) -> list[tuple]:
+    """Painéis de tela (caixa da diagonal) dentro da planta, com o nome do bloco."""
+    res = []
+    for e in des.entidades:
+        if e["camada"].upper() not in camadas or e["tipo"] not in ("linha", "poli") or len(e["pts"]) != 2:
+            continue
+        (a, b) = e["pts"]
+        if abs(a[0] - b[0]) < 3 or abs(a[1] - b[1]) < 3:
+            continue
+        bx = (min(a[0], b[0]), min(a[1], b[1]), max(a[0], b[0]), max(a[1], b[1]))
+        if _dentro(bx, (caixa[0] - 20, caixa[1] - 20, caixa[2] + 20, caixa[3] + 20)):
+            res.append((bx, e.get("bloco") or ""))
+    return res
+
+
+def ler_prancha_laje(des: Desenho, escala: float = 0.01, tamanho: tuple | None = None) -> dict:
+    """Telas inferiores, telas superiores (com a dobra para a parede) e barras de reforço inferiores de
+    uma prancha de laje, em metros relativos ao canto das paredes de cada planta."""
+    textos = [e for e in des.entidades if e["tipo"] == "texto"]
+    caixas = _plantas_da_prancha(des)
+    saida = {"inferior": [], "superior": [], "reforco_inferior": []}
+    for chave, rx in TITULOS_LAJE.items():
+        tit = [t for t in textos if rx.search(" ".join(t.get("texto", "").split()))]
+        if not tit:
+            continue
+        tx, ty = tit[0]["pts"][0]
+        if tamanho:
+            # a planta fica logo acima do título, alinhada pela esquerda; o tamanho vem da planta de fôrma
+            w, hh = tamanho[0] / escala, tamanho[1] / escala
+            cx = (tx - 80, ty, tx + w + 150, ty + hh + 250)
+        else:
+            cand = [c for c in caixas if c[0] - 300 <= tx <= c[2] and c[1] >= ty - 50]
+            if not cand:
+                continue
+            cx = min(cand, key=lambda c: c[1] - ty)
+        org = _origem_planta(des, cx, escala)
+        if org is None:
+            # planta só com as telas (sem as paredes): as telas começam a 2,5 cm da face externa
+            diag = _diagonais(des, cx)
+            if not diag:
+                continue
+            org = (min(b[0] for b, _ in diag) * escala - 0.025, min(b[1] for b, _ in diag) * escala - 0.025)  # cobrimento de 2,5 cm
+            saida.setdefault("sem_paredes", []).append(chave)
+        ox, oy = org
+        P = lambda p: (p[0] * escala - ox, p[1] * escala - oy)
+        if chave in ("inferior", "superior"):
+            for bx, nome in _diagonais(des, cx):
+                m = RX_TELA.search(nome)
+                dob = RX_DOBRA.search(nome)
+                (x0, y0), (x1, y1) = P(bx[:2]), P(bx[2:])
+                saida[chave].append({"caixa": (x0, y0, x1, y1), "tela": "Q" + m.group(1) if m else "Q113",
+                                     "dobra": float(dob.group(2).replace(",", ".")) if dob else 0.0, "nome": nome})
+        else:
+            ds = [float(m.group(1).replace(",", ".")) for t in textos if _dentro(_bbox(t), cx)
+                  for m in [RX_DIAM.search(t.get("texto", ""))] if m]
+            d = max(set(ds), key=ds.count) if ds else 5.0
+            for e in des.entidades:
+                if e["camada"].upper() != "DT-ARMADURA_REBATIDA" or e["tipo"] not in ("linha", "poli"):
+                    continue
+                if not _dentro(_bbox(e), cx):
+                    continue
+                for a, b in zip(e["pts"], e["pts"][1:]):
+                    if math.dist(a, b) > 20:
+                        saida[chave].append((P(a), P(b), d))
+    return saida
+
+
+def _grade(x0, y0, x1, y1, esp) -> list[tuple]:
+    segs = [((x, y0), (x, y1)) for x in np.arange(x0 + esp / 2, x1, esp)]
+    segs += [((x0, y), (x1, y)) for y in np.arange(y0 + esp / 2, y1, esp)]
+    return segs
+
+
+def armacao_lajes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[dict]) -> dict:
+    """Telas e reforços das lajes por nível (coordenadas IFC locais)."""
+    est = cfg.get("estrutura", {})
+    escala = est.get("escala_desenho_m", 0.01)
+    alin = est.get("alinhamento", {})
+    dz = est.get("cota_estrutura_para_arquitetura", 0.10)
+    h = est.get("espessura_laje", 0.10)
+    cob = cfg.get("armacao", {}).get("cobrimento_laje", 0.02)
+    niveis = {n["nome"]: n["cota"] for n in est.get("niveis", [])}
+    por_arquivo = {p["arquivo"]: p for p in plantas}
+    saida = {"inferior": {}, "superior": {}, "barras": {}, "tela_m2": {}, "barra_m": {}}
+    for grupo in cfg.get("armacao", {}).get("lajes", []):
+        arq = pasta / grupo["prancha"]
+        if not arq.exists():
+            continue
+        paredes = por_arquivo.get(grupo.get("planta_paredes"), {}).get("paredes")
+        tam = None
+        if paredes is not None:
+            b = paredes.bounds
+            tam = (b[2] - b[0], b[3] - b[1])
+        lido = ler_prancha_laje(ler_dwg(arq, cache), escala, tam)
+        A = lambda p: _alinhar_ponto(p, alin)
+        inf, sup, barras, area = [], [], [], 0.0
+        for t in lido["inferior"]:
+            x0, y0, x1, y1 = t["caixa"]
+            area += (x1 - x0) * (y1 - y0)
+            for a, b in _grade(x0, y0, x1, y1, ESPACAMENTO_TELA.get(t["tela"], 0.10)):
+                inf.append(((*A(a), -h + cob), (*A(b), -h + cob)))
+        for t in lido["superior"]:
+            x0, y0, x1, y1 = t["caixa"]
+            esp = ESPACAMENTO_TELA.get(t["tela"], 0.10)
+            area += (x1 - x0) * (y1 - y0)
+            for a, b in _grade(x0, y0, x1, y1, esp):
+                sup.append(((*A(a), -cob), (*A(b), -cob)))
+            if t["dobra"] and paredes is not None:
+                # tela "TS" em L: a aba desce na parede pelo lado comprido mais perto do eixo de uma parede
+                lados = ([((x0, y0), (x1, y0)), ((x0, y1), (x1, y1))] if (x1 - x0) >= (y1 - y0)
+                         else [((x0, y0), (x0, y1)), ((x1, y0), (x1, y1))])
+                lado = min(lados, key=lambda s: paredes.distance(Point(*A(((s[0][0] + s[1][0]) / 2, (s[0][1] + s[1][1]) / 2)))))
+                (p0, p1), L = lado, t["dobra"]
+                area += math.dist(p0, p1) * L
+                comp = math.dist(p0, p1)
+                u = ((p1[0] - p0[0]) / comp, (p1[1] - p0[1]) / comp)
+                for s in np.arange(esp / 2, comp, esp):
+                    q = A((p0[0] + u[0] * s, p0[1] + u[1] * s))
+                    sup.append(((*q, -cob), (*q, -cob - L)))
+                for zz in np.arange(esp / 2, L, esp):
+                    sup.append(((*A(p0), -cob - zz), (*A(p1), -cob - zz)))
+        comp_b: dict = {}
+        for a, b, d in lido["reforco_inferior"]:
+            barras.append(((*A(a), -h + cob + 0.01), (*A(b), -h + cob + 0.01), d))
+            comp_b[d] = comp_b.get(d, 0.0) + math.dist(a, b)
+        for nome in grupo["lajes"]:
+            if nome not in niveis:
+                continue
+            zl = niveis[nome] + dz
+            mv = lambda s: tuple((a[0], a[1], a[2] + zl) for a in s[:2]) + tuple(s[2:])
+            saida["inferior"][nome] = [mv(s) for s in inf]
+            saida["superior"][nome] = [mv(s) for s in sup]
+            saida["barras"][nome] = [mv(s) for s in barras]
+            saida["tela_m2"][nome] = area
+            saida["barra_m"][nome] = dict(comp_b)
+    return saida
+
+
+def quantitativos_lajes(arm: dict) -> list[dict]:
+    """Telas (m², com as abas das telas em L) e barras de reforço desenhadas das lajes, por torre."""
+    linhas = []
+    tela = sum(arm["tela_m2"].values())
+    g = "Armação das lajes (pranchas)"
+    if tela:
+        linhas.append({"grupo": g, "item": "Telas soldadas Q113 inferior e superior (área dos painéis)", "unidade": "m²",
+                       "por_torre": round(tela, 1)})
+        linhas.append({"grupo": g, "item": "Telas soldadas Q113 (1,80 kg/m²)", "unidade": "kg",
+                       "por_torre": round(tela * KG_M2_TELA["Q113"], 1)})
+    tot: dict = {}
+    for por_d in arm["barra_m"].values():
+        for d, m in por_d.items():
+            tot[d] = tot.get(d, 0.0) + m
+    for d, m in sorted(tot.items()):
+        linhas.append({"grupo": g, "item": f"Reforço inferior Ø{d:g} mm (linhas desenhadas na planta)", "unidade": "m",
+                       "por_torre": round(m, 1)})
+    return linhas

@@ -225,3 +225,9 @@ def test_malha_tela_recorta_abertura():
     for a, b in fios:
         m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
         assert not (0.31 < m[0] < 0.69 and 0.31 < m[1] < 0.69)
+
+
+def test_grade_da_tela_de_laje():
+    from pipeline import armacao as A
+    g = A._grade(0, 0, 1.0, 0.5, 0.10)
+    assert len(g) == 10 + 5

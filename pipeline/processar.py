@@ -179,7 +179,10 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         from . import armacao
         from .estrutura import carregar_plantas
         _log("Armação: lendo pranchas de armação das paredes (DWG)")
-        arm = armacao.armacao_paredes(emp.config, emp.pasta, cache, carregar_plantas(emp.config, emp.pasta, cache))
+        plantas_arm = carregar_plantas(emp.config, emp.pasta, cache)
+        arm = armacao.armacao_paredes(emp.config, emp.pasta, cache, plantas_arm)
+        _log("Armação: lendo pranchas de armação das lajes (DWG)")
+        arm_laje = armacao.armacao_lajes(emp.config, emp.pasta, cache, plantas_arm)
         mapa_pav = emp.config.get("estrutura", {}).get("pavimento_arquitetura", {})
         pac = Pacote("armacao")
         for nivel in arm["telas"]:
@@ -195,11 +198,24 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
                 pac.adicionar_tubos(f"barras-{nivel}", seg, np.array([x[2] / 2000 for x in b]),
                                     categoria="armadura complementar", pavimento=pav, pav_idx=idx,
                                     cor="#c0392b", raio_min=0.006)
+        for chave, cat, cor in (("inferior", "tela inferior (lajes)", "#2b6cb0"), ("superior", "tela superior (lajes)", "#7b4fb0")):
+            for nivel, segs in arm_laje[chave].items():
+                if segs:
+                    pav = mapa_pav.get(nivel, nivel)
+                    pac.adicionar_linhas(f"laje-{chave}-{nivel}", ifc_para_cena(np.array(segs, float).reshape(-1, 3), centro),
+                                         categoria=cat, pavimento=pav, pav_idx=indice_pavimento(pav, pavs), cor=cor)
+        for nivel, b in arm_laje["barras"].items():
+            if b:
+                pav = mapa_pav.get(nivel, nivel)
+                seg = ifc_para_cena(np.array([[x[0], x[1]] for x in b], float).reshape(-1, 3), centro).reshape(-1, 2, 3)
+                pac.adicionar_tubos(f"laje-barras-{nivel}", seg, np.array([x[2] / 2000 for x in b]),
+                                    categoria="reforço inferior (lajes)", pavimento=pav,
+                                    pav_idx=indice_pavimento(pav, pavs), cor="#d35400", raio_min=0.005)
         ok = [r for r in arm["relatorio"] if r["situacao"] == "ok"]
         pac.gravar(saida, {"pavimentos": pavs, "relatorio": arm["relatorio"],
                            "fonte": "pranchas de armação das paredes (vistas PAR.NN) posicionadas pelas plantas de fôrma"})
         resumo["disciplinas"]["armacao"] = len(ok)
-        quant_armacao = armacao.quantitativos(arm)
+        quant_armacao = armacao.quantitativos(arm) + armacao.quantitativos_lajes(arm_laje)
         nao = sorted({(Path(r["planta"]).name, r["parede"]) for r in arm["relatorio"] if r["situacao"] != "ok"})
         if nao:
             _log("Armação: paredes não posicionadas: " + ", ".join(f"PAR.{n:02d} ({a})" for a, n in nao))
