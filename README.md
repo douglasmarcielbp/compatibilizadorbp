@@ -90,7 +90,7 @@ Com os arquivos reais do QD24 (dezembro/2026):
 - **Instalações**: IFC de hidrossanitária, elétrica, climatização e GLP.
 - Pendentes: cota de terraplanagem dos platôs, fundação (MF 2186: estacas e blocos), elevador acima da cobertura, dois DWG de infraestrutura que o LibreDWG não abre (pedir em DXF).
 
-Os dados em `projetos/qd24/saida/` (demo do GitHub Pages) continuam **de exemplo**: o repositório é público e os projetos reais não são publicados nele.
+Os dados em `projetos/qd24/saida/` (demo do GitHub Pages) são os do **projeto real** do QD24 (decisão do Douglas, dezembro/2026, mesmo com o repositório público). Para regenerar: `python -m pipeline.processar qd24` com os arquivos em `entrada/`.
 
 ## Regras de trabalho
 
