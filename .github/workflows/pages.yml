@@ -1,0 +1,36 @@
+# Publica a demonstração (visualizador 3D + dados processados) no GitHub Pages.
+# Ative em Settings > Pages > Source: GitHub Actions.
+name: Publicar demonstração
+on:
+  push:
+    branches: [main]
+    paths: ["viewer/**", "projetos/*/saida/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar site
+        run: |
+          mkdir -p _site/dados
+          cp viewer/index.html _site/index.html
+          cp projetos/qd24/saida/*.json projetos/qd24/saida/*.txt _site/dados/
+          cp projetos/qd24/saida/*.jpg _site/dados/ 2>/dev/null || true
+          cp projetos/qd24/saida/*.xlsx _site/dados/ 2>/dev/null || true
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

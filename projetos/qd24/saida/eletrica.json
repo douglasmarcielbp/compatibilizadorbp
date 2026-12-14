@@ -1,0 +1,2188 @@
+{
+ "disciplina": "eletrica",
+ "bytes": 6540,
+ "arquivo": "eletrica.b64.txt",
+ "camadas": [
+  {
+   "id": "eletroduto|2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    0,
+    96
+   ],
+   "raio": [
+    96,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 2º Pav (Tipo) PVC flexível Ø25",
+     "386i3xfxnV9PxYcJYegpzc"
+    ],
+    [
+     1,
+     1,
+     "ELD-B 2º Pav (Tipo) PVC flexível Ø32",
+     "2Gmb0MQljKEAXUsws722wX"
+    ],
+    [
+     2,
+     1,
+     "ELD-C 2º Pav (Tipo) PVC flexível Ø25",
+     "10XINQ671ICeYX$Nvfxfz$"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 2º Pav (Tipo) PVC flexível Ø25",
+     "2AtyFTgyjV9hIAGvulwSb_"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    112,
+    96
+   ],
+   "raio": [
+    208,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 3º Pav PVC flexível Ø25",
+     "0MlZ4YqgXNsw5W5WItk2uW"
+    ],
+    [
+     1,
+     1,
+     "ELD-C 3º Pav PVC flexível Ø25",
+     "2_fp6ziI5UZgzY5Jncmy2s"
+    ],
+    [
+     2,
+     1,
+     "ELD-B 3º Pav PVC flexível Ø32",
+     "3z5xVocNvMyBhsphiMnGdO"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 3º Pav PVC flexível Ø25",
+     "1z49uK_irUJB1o39Kzz4WJ"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    224,
+    96
+   ],
+   "raio": [
+    320,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 4º Pav PVC flexível Ø25",
+     "1ZJfiChYDMzf6s_2_W3Lvp"
+    ],
+    [
+     1,
+     1,
+     "ELD-B 4º Pav PVC flexível Ø32",
+     "1NBvYf_zTI8vFMbsRhm2YK"
+    ],
+    [
+     2,
+     1,
+     "ELD-D 4º Pav PVC flexível Ø25",
+     "1ah00K0HTLdQ2YwWRSXOX3"
+    ],
+    [
+     3,
+     1,
+     "ELD-C 4º Pav PVC flexível Ø25",
+     "3DdBSowVbMyRbT6HKDFRIG"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    336,
+    96
+   ],
+   "raio": [
+    432,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 5º Pav PVC flexível Ø25",
+     "20vaC3RUjQ9uP3Ci$mq84m"
+    ],
+    [
+     1,
+     1,
+     "ELD-C 5º Pav PVC flexível Ø25",
+     "2q_4s_0DjRyg5ZEnHR0VN7"
+    ],
+    [
+     2,
+     1,
+     "ELD-B 5º Pav PVC flexível Ø32",
+     "2xPAVr$51KCgG26MTQ1vdu"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 5º Pav PVC flexível Ø25",
+     "12GsKAtbLK1hhJj7IWI244"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    448,
+    96
+   ],
+   "raio": [
+    544,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 6º Pav PVC flexível Ø25",
+     "2VSK0BwSHRAe9iPUuw6dst"
+    ],
+    [
+     1,
+     1,
+     "ELD-B 6º Pav PVC flexível Ø32",
+     "0VDAB9r6rGvAPV_0SUgGA$"
+    ],
+    [
+     2,
+     1,
+     "ELD-C 6º Pav PVC flexível Ø25",
+     "3T9FtKkgzVlukwy4LmFb5R"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 6º Pav PVC flexível Ø25",
+     "1EEWnNNbjNw8n$vNy1_nVs"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    560,
+    96
+   ],
+   "raio": [
+    656,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 7º Pav PVC flexível Ø25",
+     "1yZ$wb$XzLWOdE2ejSw1Jv"
+    ],
+    [
+     1,
+     1,
+     "ELD-C 7º Pav PVC flexível Ø25",
+     "3nfxgMKm9VvvObhmRZMJGO"
+    ],
+    [
+     2,
+     1,
+     "ELD-B 7º Pav PVC flexível Ø32",
+     "3mNJXXPN1H4xm0onDp5J4s"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 7º Pav PVC flexível Ø25",
+     "3tTTni9iPOmOCSjFu8RjBw"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    672,
+    96
+   ],
+   "raio": [
+    768,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-C 8º Pav PVC flexível Ø25",
+     "2mkWgAqQrNO9eBs6DkaWL1"
+    ],
+    [
+     1,
+     1,
+     "ELD-A 8º Pav PVC flexível Ø25",
+     "2wJBAm07PIjR$cTmW06yTB"
+    ],
+    [
+     2,
+     1,
+     "ELD-B 8º Pav PVC flexível Ø32",
+     "39rqFK3Y9MavV7Yry6voa4"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 8º Pav PVC flexível Ø25",
+     "01HJ_fh$TMtBhsHftfWxi2"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    784,
+    96
+   ],
+   "raio": [
+    880,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-B 9º Pav PVC flexível Ø32",
+     "0UOQTli05NN8GVFi0qse08"
+    ],
+    [
+     1,
+     1,
+     "ELD-C 9º Pav PVC flexível Ø25",
+     "0qf7s6Q3bLGgpoKudrXZvA"
+    ],
+    [
+     2,
+     1,
+     "ELD-D 9º Pav PVC flexível Ø25",
+     "0qzbzAGtrMoQGOEdTAg5zd"
+    ],
+    [
+     3,
+     1,
+     "ELD-A 9º Pav PVC flexível Ø25",
+     "3V1D4E9NHN8P4DUoUYiPya"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    896,
+    96
+   ],
+   "raio": [
+    992,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-B 10º Pav PVC flexível Ø32",
+     "2c2W7nty1QIwPIw0ITJy23"
+    ],
+    [
+     1,
+     1,
+     "ELD-A 10º Pav PVC flexível Ø25",
+     "35XZYHX1XTcgn6Of4i1aBn"
+    ],
+    [
+     2,
+     1,
+     "ELD-C 10º Pav PVC flexível Ø25",
+     "0ZIJjIk1jVHPZH$7TnI5ht"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 10º Pav PVC flexível Ø25",
+     "37$KMzdRrUMeSDGfaSa885"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1008,
+    96
+   ],
+   "raio": [
+    1104,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 11º Pav PVC flexível Ø25",
+     "05IZ3Sgm5VoOq2V0pVBmaa"
+    ],
+    [
+     1,
+     1,
+     "ELD-C 11º Pav PVC flexível Ø25",
+     "1yy0F_zA9OARpGzRjh6G1t"
+    ],
+    [
+     2,
+     1,
+     "ELD-B 11º Pav PVC flexível Ø32",
+     "0gcr_U8tXPcv9yZtf8oAAQ"
+    ],
+    [
+     3,
+     1,
+     "ELD-D 11º Pav PVC flexível Ø25",
+     "2FXPBqwGzS48DwYkKPu_Eo"
+    ]
+   ]
+  },
+  {
+   "id": "eletroduto|12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1120,
+    96
+   ],
+   "raio": [
+    1216,
+    16
+   ],
+   "n": 4,
+   "categoria": "eletroduto",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#d9a400",
+   "elementos": [
+    [
+     0,
+     1,
+     "ELD-A 12º Pav PVC flexível Ø25",
+     "1ShIoAVa9JHvngiUTrq53i"
+    ],
+    [
+     1,
+     1,
+     "ELD-B 12º Pav PVC flexível Ø32",
+     "3kezdEYyrKA89L$lR1iq0L"
+    ],
+    [
+     2,
+     1,
+     "ELD-D 12º Pav PVC flexível Ø25",
+     "1OvrxICbTGyf5flfYAtHsu"
+    ],
+    [
+     3,
+     1,
+     "ELD-C 12º Pav PVC flexível Ø25",
+     "2SmLE6s$jItOl4GBAG$xO2"
+    ]
+   ]
+  },
+  {
+   "id": "eletrocalha|Cobertura",
+   "tipo": "tubos",
+   "seg": [
+    1232,
+    24
+   ],
+   "raio": [
+    1256,
+    4
+   ],
+   "n": 1,
+   "categoria": "eletrocalha",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#27ae60",
+   "elementos": [
+    [
+     0,
+     1,
+     "Eletrocalha 100x50 Ø128",
+     "2icxCXs0bVJODr$ZV2hexJ"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    3.9,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    4.0,
+    5.8
+   ],
+   "pos": [
+    1260,
+    48
+   ],
+   "idx": [
+    1308,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "26tjI5j8bVYQKondqy8QmL"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    6.6,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    6.699999999999999,
+    5.8
+   ],
+   "pos": [
+    1380,
+    48
+   ],
+   "idx": [
+    1428,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "1romkMsKHRsxQPnSg9o8kZ"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    9.299999999999999,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    9.399999999999999,
+    5.8
+   ],
+   "pos": [
+    1500,
+    48
+   ],
+   "idx": [
+    1548,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "1PjItfZ1jS7v8K7h7U_bDg"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    12.0,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    12.1,
+    5.8
+   ],
+   "pos": [
+    1620,
+    48
+   ],
+   "idx": [
+    1668,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "3vE8A10kXShvxTt_IxdIoJ"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    14.7,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    14.799999999999999,
+    5.8
+   ],
+   "pos": [
+    1740,
+    48
+   ],
+   "idx": [
+    1788,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "0g8OqZoUDOmwwR22v_q4rV"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    17.400000000000002,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    17.500000000000004,
+    5.8
+   ],
+   "pos": [
+    1860,
+    48
+   ],
+   "idx": [
+    1908,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "0Hc4NyLGDGCuBpHPzbYuNQ"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    20.1,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    20.200000000000003,
+    5.8
+   ],
+   "pos": [
+    1980,
+    48
+   ],
+   "idx": [
+    2028,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "31Ew8pe$DPSQ0ylDn80oko"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    22.8,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    22.900000000000002,
+    5.8
+   ],
+   "pos": [
+    2100,
+    48
+   ],
+   "idx": [
+    2148,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "36o1sVwobVnw5O6umBge1T"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    25.5,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    25.6,
+    5.8
+   ],
+   "pos": [
+    2220,
+    48
+   ],
+   "idx": [
+    2268,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "3JRSWoX25IOuGb$29N3ElA"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    28.200000000000003,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    28.300000000000004,
+    5.8
+   ],
+   "pos": [
+    2340,
+    48
+   ],
+   "idx": [
+    2388,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "0ab23XsjPRPPZwrzmaQgxD"
+    ]
+   ]
+  },
+  {
+   "id": "peca:comando|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.19999999999999885,
+    30.900000000000002,
+    5.7
+   ],
+   "max": [
+    -0.1499999999999988,
+    31.000000000000004,
+    5.8
+   ],
+   "pos": [
+    2460,
+    48
+   ],
+   "idx": [
+    2508,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "comando",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#bb6bd9",
+   "elementos": [
+    [
+     0,
+     12,
+     "Interruptor (comando)",
+     "0H8W$wzaTK7fgUWb2IbrVz"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    4.199999999999999,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    4.699999999999999,
+    0.20000000000000007
+   ],
+   "pos": [
+    2580,
+    48
+   ],
+   "idx": [
+    2628,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "2VBcIYeBPMvPq9KwGT5D83"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|3º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    6.9,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    7.4,
+    0.20000000000000007
+   ],
+   "pos": [
+    2700,
+    48
+   ],
+   "idx": [
+    2748,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "1lZI$HbvHI4eXHf3zKY8Im"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|4º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    9.6,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    10.1,
+    0.20000000000000007
+   ],
+   "pos": [
+    2820,
+    48
+   ],
+   "idx": [
+    2868,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "2An1tTkc5GpvrnHJ3DAZYy"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|5º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    12.3,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    12.8,
+    0.20000000000000007
+   ],
+   "pos": [
+    2940,
+    48
+   ],
+   "idx": [
+    2988,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "1JmcT8LrjVO8gvMj$ql8gm"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|6º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    15.0,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    15.5,
+    0.20000000000000007
+   ],
+   "pos": [
+    3060,
+    48
+   ],
+   "idx": [
+    3108,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "0nBIkEoBLRfRmKeHIV8Pqw"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|7º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    17.7,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    18.2,
+    0.20000000000000007
+   ],
+   "pos": [
+    3180,
+    48
+   ],
+   "idx": [
+    3228,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "2LHWZXv_DJwByFkkaVz0_l"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|8º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    20.4,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    20.9,
+    0.20000000000000007
+   ],
+   "pos": [
+    3300,
+    48
+   ],
+   "idx": [
+    3348,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "2NSVCfRADQ4eAHOzEBxiq6"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|9º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    23.099999999999998,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    23.599999999999998,
+    0.20000000000000007
+   ],
+   "pos": [
+    3420,
+    48
+   ],
+   "idx": [
+    3468,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "3F2aOmOT5URv57QvD1ROaT"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|10º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    25.799999999999997,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    26.299999999999997,
+    0.20000000000000007
+   ],
+   "pos": [
+    3540,
+    48
+   ],
+   "idx": [
+    3588,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "1LdlJoMAzMzv3kJNTLwQgX"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|11º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    28.5,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    29.0,
+    0.20000000000000007
+   ],
+   "pos": [
+    3660,
+    48
+   ],
+   "idx": [
+    3708,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "1LZBOQNv5HSxFw9yYg2q5Q"
+    ]
+   ]
+  },
+  {
+   "id": "peca:quadro|12º Pav",
+   "tipo": "malha",
+   "min": [
+    7.999999999999998,
+    31.2,
+    0.08000000000000007
+   ],
+   "max": [
+    8.399999999999999,
+    31.7,
+    0.20000000000000007
+   ],
+   "pos": [
+    3780,
+    48
+   ],
+   "idx": [
+    3828,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "quadro",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#2f5bd3",
+   "elementos": [
+    [
+     0,
+     12,
+     "QD - Quadro de distribuição",
+     "3I8oyYE6LPCwmNL87llHF4"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    3.0999999999999996,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    3.1999999999999997,
+    0.09999999999999953
+   ],
+   "pos": [
+    3900,
+    48
+   ],
+   "idx": [
+    3948,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "2kgcCVIyrQUAwuubmq4nOQ"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    5.8,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    5.8999999999999995,
+    0.09999999999999953
+   ],
+   "pos": [
+    4020,
+    48
+   ],
+   "idx": [
+    4068,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "1Hr4NuseTMeeKVAAtWQR5t"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    8.5,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    8.6,
+    0.09999999999999953
+   ],
+   "pos": [
+    4140,
+    48
+   ],
+   "idx": [
+    4188,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "2c9cCSAMTUHeGIkAyQPZ9S"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    11.200000000000001,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    11.3,
+    0.09999999999999953
+   ],
+   "pos": [
+    4260,
+    48
+   ],
+   "idx": [
+    4308,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "1wjZFQKkjSJOz0evzjeYFl"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    13.9,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    14.0,
+    0.09999999999999953
+   ],
+   "pos": [
+    4380,
+    48
+   ],
+   "idx": [
+    4428,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "1CX1R18XrJGQ8MzstdVuVo"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    16.6,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    16.700000000000003,
+    0.09999999999999953
+   ],
+   "pos": [
+    4500,
+    48
+   ],
+   "idx": [
+    4548,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "2OTCna70zIYegf$i2rSgJF"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    19.3,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    19.400000000000002,
+    0.09999999999999953
+   ],
+   "pos": [
+    4620,
+    48
+   ],
+   "idx": [
+    4668,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "2iLTSVb9DQ4gVo9V1jq7tC"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    22.0,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    22.1,
+    0.09999999999999953
+   ],
+   "pos": [
+    4740,
+    48
+   ],
+   "idx": [
+    4788,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "3Je1HO4b1UZ89zcOPrLE93"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    24.7,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    24.8,
+    0.09999999999999953
+   ],
+   "pos": [
+    4860,
+    48
+   ],
+   "idx": [
+    4908,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "1RxbPDuLTJresRul$XQ9U1"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    27.400000000000002,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    27.500000000000004,
+    0.09999999999999953
+   ],
+   "pos": [
+    4980,
+    48
+   ],
+   "idx": [
+    5028,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "0r7wrlKwTLdgJ$wHiR2BCm"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -3.9999999999999996,
+    30.1,
+    0.049999999999999545
+   ],
+   "max": [
+    -3.9,
+    30.200000000000003,
+    0.09999999999999953
+   ],
+   "pos": [
+    5100,
+    48
+   ],
+   "idx": [
+    5148,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#f2994a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 10A",
+     "2$wuQg8ELTJxE9GMMkBtGB"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    3.0999999999999996,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    3.1999999999999997,
+    0.09999999999999953
+   ],
+   "pos": [
+    5220,
+    48
+   ],
+   "idx": [
+    5268,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "3JaUi9SQbMDOoQUF1uZL_R"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|3º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    5.8,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    5.8999999999999995,
+    0.09999999999999953
+   ],
+   "pos": [
+    5340,
+    48
+   ],
+   "idx": [
+    5388,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "2OjZCZP5nNWhCJtbraXxZM"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|4º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    8.5,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    8.6,
+    0.09999999999999953
+   ],
+   "pos": [
+    5460,
+    48
+   ],
+   "idx": [
+    5508,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "2cHeR5xlDHvQE$sYJCNA3V"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|5º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    11.200000000000001,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    11.3,
+    0.09999999999999953
+   ],
+   "pos": [
+    5580,
+    48
+   ],
+   "idx": [
+    5628,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "3S68WaVVDNtPmU1sKy7KYz"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|6º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    13.9,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    14.0,
+    0.09999999999999953
+   ],
+   "pos": [
+    5700,
+    48
+   ],
+   "idx": [
+    5748,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "1kUrq2hlLKSuqNpZCBvgse"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|7º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    16.6,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    16.700000000000003,
+    0.09999999999999953
+   ],
+   "pos": [
+    5820,
+    48
+   ],
+   "idx": [
+    5868,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "27MFNrCvzJ6gOnq8sDzMje"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|8º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    19.3,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    19.400000000000002,
+    0.09999999999999953
+   ],
+   "pos": [
+    5940,
+    48
+   ],
+   "idx": [
+    5988,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "2tiDr2hVvJN8PDzes5gWJj"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|9º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    22.0,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    22.1,
+    0.09999999999999953
+   ],
+   "pos": [
+    6060,
+    48
+   ],
+   "idx": [
+    6108,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "2enbYMJYXQH8ydcMophsC9"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|10º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    24.7,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    24.8,
+    0.09999999999999953
+   ],
+   "pos": [
+    6180,
+    48
+   ],
+   "idx": [
+    6228,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "0r8_m_mYPJ6uzE_t_MEHVy"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|11º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    27.400000000000002,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    27.500000000000004,
+    0.09999999999999953
+   ],
+   "pos": [
+    6300,
+    48
+   ],
+   "idx": [
+    6348,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "3aXJOnRSzVWhS2qc98gYRh"
+    ]
+   ]
+  },
+  {
+   "id": "peca:tomada 20A|12º Pav",
+   "tipo": "malha",
+   "min": [
+    2.800000000000001,
+    30.1,
+    0.049999999999999545
+   ],
+   "max": [
+    2.9000000000000012,
+    30.200000000000003,
+    0.09999999999999953
+   ],
+   "pos": [
+    6420,
+    48
+   ],
+   "idx": [
+    6468,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "tomada 20A",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#eb5757",
+   "elementos": [
+    [
+     0,
+     12,
+     "Tomada 20A",
+     "164HOlkorTGgrOhYiO5TO0"
+    ]
+   ]
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "fonte": "exemplo_ELE.ifc"
+}

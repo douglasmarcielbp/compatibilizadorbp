@@ -1,0 +1,16 @@
+{
+  "disciplinas": [
+    {"codigo": "IMP", "nome": "Implantação", "padroes": ["IMP", "IMPLANT", "TERRAP", "TER", "URB"]},
+    {"codigo": "ARQ", "nome": "Arquitetura", "padroes": ["ARQ", "ARQUIT"]},
+    {"codigo": "EST", "nome": "Estrutura", "padroes": ["EST", "ESTR", "FORMA", "PAREDE", "MF", "FUND", "RADIER"]},
+    {"codigo": "HID", "nome": "Hidrossanitária", "padroes": ["HDS", "HID", "SAN", "PLUV", "ESG"]},
+    {"codigo": "ELE", "nome": "Elétrica", "padroes": ["ELE", "ELET", "SPDA", "TEL"]},
+    {"codigo": "CLI", "nome": "Climatização", "padroes": ["CLI", "AR", "HVAC", "CLIM"]},
+    {"codigo": "SPT", "nome": "Sondagem", "padroes": ["SPT", "SOND"]}
+  ],
+  "revisao": "(?:^|[_\\-\\s])R(\\d{2})(?:[_\\-\\s.]|$)|(?:^|[_\\-\\s])REV[_\\-\\s]?(\\d+)|_(\\d{2})\\.[a-z]+$",
+  "gravidades": ["baixa", "média", "alta", "crítica"],
+  "situacoes": ["aberto", "em análise", "resolvido"],
+  "tipos_documento": ["Alvará", "Sondagem SPT", "Licença ambiental", "Aprovação", "ART", "Habite-se"],
+  "aviso_vencimento_dias": 30
+}

@@ -1,0 +1,18 @@
+# Render (Blueprint): sistema completo com Docker e disco persistente em /dados.
+services:
+  - type: web
+    name: compatibilizador-bp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /saude
+    envVars:
+      - key: COMPAT_SENHA
+        sync: false   # defina a senha no painel do Render
+      - key: COMPAT_DADOS
+        value: /dados
+      - key: COMPAT_EMPREENDIMENTO
+        value: qd24
+    disk:
+      name: dados
+      mountPath: /dados
+      sizeGB: 5

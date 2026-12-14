@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+# Arquivos de entrada dos projetistas nunca vão para o repositório
+projetos/*/entrada/
+*.ifc
+*.dwg
+*.dxf
+*.pdf
+*.rvt
+# Dados do sistema em execução
+dados/uploads/
+dados/jobs/
+dados/sistema.json
+capturas/

@@ -1,0 +1,2895 @@
+{
+ "disciplina": "arquitetura",
+ "bytes": 18840,
+ "arquivo": "arquitetura.b64.txt",
+ "camadas": [
+  {
+   "id": "janela|Térreo",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    1.1,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    2.3,
+    6.05
+   ],
+   "pos": [
+    0,
+    96
+   ],
+   "idx": [
+    96,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "2rXAJ5dyHQhRnihgZDX5Xk"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "3hoSxuYp5HKvmV$aS8Yp8N"
+    ]
+   ]
+  },
+  {
+   "id": "janela|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    3.8,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    5.0,
+    6.05
+   ],
+   "pos": [
+    240,
+    96
+   ],
+   "idx": [
+    336,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "3O4hdXXuTV0OBv6d7DPDnt"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "0QVk6q68LVnf4e3ymwT5ov"
+    ]
+   ]
+  },
+  {
+   "id": "janela|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    6.5,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    7.7,
+    6.05
+   ],
+   "pos": [
+    480,
+    96
+   ],
+   "idx": [
+    576,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "2R9aMyOivGnRmtcZv8neld"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "0lGjpYgu1Qs8498nNh7u6h"
+    ]
+   ]
+  },
+  {
+   "id": "janela|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    9.2,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    10.399999999999999,
+    6.05
+   ],
+   "pos": [
+    720,
+    96
+   ],
+   "idx": [
+    816,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "0DGztX_mLQ8uQs$YertqbU"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "1o7rGS3I1OJh80lcAyQO4b"
+    ]
+   ]
+  },
+  {
+   "id": "janela|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    11.9,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    13.1,
+    6.05
+   ],
+   "pos": [
+    960,
+    96
+   ],
+   "idx": [
+    1056,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "1EaYZk9jfSkPNb3rreCVgw"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "1zSUWdXAzOfeuzJU9wiFOA"
+    ]
+   ]
+  },
+  {
+   "id": "janela|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    14.6,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    15.799999999999999,
+    6.05
+   ],
+   "pos": [
+    1200,
+    96
+   ],
+   "idx": [
+    1296,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "3xmMaioPfGRO0n1JrFeGE_"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "0juXeWG25PmQReaAs1EVl1"
+    ]
+   ]
+  },
+  {
+   "id": "janela|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    17.3,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    18.5,
+    6.05
+   ],
+   "pos": [
+    1440,
+    96
+   ],
+   "idx": [
+    1536,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "22CcVt1aTNleYt_kBCMRWV"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "1_qchZ38LT_ATdT68UadhY"
+    ]
+   ]
+  },
+  {
+   "id": "janela|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    20.0,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    21.2,
+    6.05
+   ],
+   "pos": [
+    1680,
+    96
+   ],
+   "idx": [
+    1776,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "20_v_ekbvOoeeSR_laLLnQ"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "0ZmOXdoxHSnxYKOGJL6ioN"
+    ]
+   ]
+  },
+  {
+   "id": "janela|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    22.7,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    23.9,
+    6.05
+   ],
+   "pos": [
+    1920,
+    96
+   ],
+   "idx": [
+    2016,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "3HghHtW$fUJun3yLsyx5Qf"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "1sFWcnVuHTZB24tSuTkSLo"
+    ]
+   ]
+  },
+  {
+   "id": "janela|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    25.4,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    26.599999999999998,
+    6.05
+   ],
+   "pos": [
+    2160,
+    96
+   ],
+   "idx": [
+    2256,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "1lfC3JKUvQaQZnxd3uiwFN"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "2Tc72hsFfPeQQNDnmSeNO8"
+    ]
+   ]
+  },
+  {
+   "id": "janela|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    28.1,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    29.3,
+    6.05
+   ],
+   "pos": [
+    2400,
+    96
+   ],
+   "idx": [
+    2496,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "2q8GUR1YLJPORv4F0GKNew"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "1KpX4V8LXObgP79hpmLTDl"
+    ]
+   ]
+  },
+  {
+   "id": "janela|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.0,
+    30.8,
+    5.95
+   ],
+   "max": [
+    3.2000000000000006,
+    32.0,
+    6.05
+   ],
+   "pos": [
+    2640,
+    96
+   ],
+   "idx": [
+    2736,
+    144,
+    "Uint16"
+   ],
+   "nVert": 16,
+   "nTri": 24,
+   "categoria": "janela",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#3a3f47",
+   "elementos": [
+    [
+     0,
+     12,
+     "Janela 120x120",
+     "2aDJHKE6DROfTrwYUtvCqw"
+    ],
+    [
+     12,
+     12,
+     "Janela 120x120",
+     "2YzOXFUN1R5xIyS$5hGNsZ"
+    ]
+   ]
+  },
+  {
+   "id": "laje|Térreo",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    0.0,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    0.1,
+    6.0
+   ],
+   "pos": [
+    2880,
+    48
+   ],
+   "idx": [
+    2928,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje Térreo",
+     "1K7EDN7U1SAhT7spsYSpCO"
+    ]
+   ]
+  },
+  {
+   "id": "laje|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    2.6999999999999997,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    2.8,
+    6.0
+   ],
+   "pos": [
+    3000,
+    48
+   ],
+   "idx": [
+    3048,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 2º Pav (Tipo)",
+     "3MgeQ_1a5NwudawbJsSjAr"
+    ]
+   ]
+  },
+  {
+   "id": "laje|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    5.4,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    5.5,
+    6.0
+   ],
+   "pos": [
+    3120,
+    48
+   ],
+   "idx": [
+    3168,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 3º Pav",
+     "3cSp5vkjvVQxFKFlzhsV2g"
+    ]
+   ]
+  },
+  {
+   "id": "laje|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    8.1,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    8.2,
+    6.0
+   ],
+   "pos": [
+    3240,
+    48
+   ],
+   "idx": [
+    3288,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 4º Pav",
+     "1TioxI9vTMCAzRIehPd0ND"
+    ]
+   ]
+  },
+  {
+   "id": "laje|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    10.8,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    10.9,
+    6.0
+   ],
+   "pos": [
+    3360,
+    48
+   ],
+   "idx": [
+    3408,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 5º Pav",
+     "22QF38JuzJ$wOd2ESuK2dr"
+    ]
+   ]
+  },
+  {
+   "id": "laje|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    13.5,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    13.6,
+    6.0
+   ],
+   "pos": [
+    3480,
+    48
+   ],
+   "idx": [
+    3528,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 6º Pav",
+     "2z8pqMeXfMngZgshZGSTUL"
+    ]
+   ]
+  },
+  {
+   "id": "laje|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    16.2,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    16.3,
+    6.0
+   ],
+   "pos": [
+    3600,
+    48
+   ],
+   "idx": [
+    3648,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 7º Pav",
+     "1cB5nA4eHP6ezdil7coxIq"
+    ]
+   ]
+  },
+  {
+   "id": "laje|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    18.9,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    19.0,
+    6.0
+   ],
+   "pos": [
+    3720,
+    48
+   ],
+   "idx": [
+    3768,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 8º Pav",
+     "3fZo6sBvHSfut3k$vh3Vz5"
+    ]
+   ]
+  },
+  {
+   "id": "laje|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    21.599999999999998,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    21.7,
+    6.0
+   ],
+   "pos": [
+    3840,
+    48
+   ],
+   "idx": [
+    3888,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 9º Pav",
+     "3pMfHiboXV0gaNEAAdCWDp"
+    ]
+   ]
+  },
+  {
+   "id": "laje|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    24.299999999999997,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    24.4,
+    6.0
+   ],
+   "pos": [
+    3960,
+    48
+   ],
+   "idx": [
+    4008,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 10º Pav",
+     "3saIR2gC9IkvKJtZCoCuEc"
+    ]
+   ]
+  },
+  {
+   "id": "laje|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    27.0,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    27.1,
+    6.0
+   ],
+   "pos": [
+    4080,
+    48
+   ],
+   "idx": [
+    4128,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 11º Pav",
+     "0RoWcIy8HQkwtmG9SIRwLb"
+    ]
+   ]
+  },
+  {
+   "id": "laje|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    29.7,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    29.8,
+    6.0
+   ],
+   "pos": [
+    4200,
+    48
+   ],
+   "idx": [
+    4248,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje 12º Pav",
+     "1iceJrzfHGtOaOBFbg4TvC"
+    ]
+   ]
+  },
+  {
+   "id": "laje|Cobertura",
+   "tipo": "malha",
+   "min": [
+    -10.0,
+    32.4,
+    -6.0
+   ],
+   "max": [
+    10.0,
+    32.5,
+    6.0
+   ],
+   "pos": [
+    4320,
+    48
+   ],
+   "idx": [
+    4368,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "laje",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     12,
+     "Laje Cobertura",
+     "1JI2Gy7U5S0OrKdXREoqJR"
+    ]
+   ]
+  },
+  {
+   "id": "louças|Térreo",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    0.1,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    0.9,
+    5.0
+   ],
+   "pos": [
+    4440,
+    48
+   ],
+   "idx": [
+    4488,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "2T1T7DpBXSehzJfxLbfUh6"
+    ]
+   ]
+  },
+  {
+   "id": "louças|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    2.8,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    3.5999999999999996,
+    5.0
+   ],
+   "pos": [
+    4560,
+    48
+   ],
+   "idx": [
+    4608,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "1ZPEn72LvSMuVtznevhgWJ"
+    ]
+   ]
+  },
+  {
+   "id": "louças|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    5.5,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    6.3,
+    5.0
+   ],
+   "pos": [
+    4680,
+    48
+   ],
+   "idx": [
+    4728,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "041bCAmjHNmPKJggleMQuF"
+    ]
+   ]
+  },
+  {
+   "id": "louças|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    8.2,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    9.0,
+    5.0
+   ],
+   "pos": [
+    4800,
+    48
+   ],
+   "idx": [
+    4848,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "0VHaRxsPjVFhtUdvhyiINi"
+    ]
+   ]
+  },
+  {
+   "id": "louças|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    10.9,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    11.700000000000001,
+    5.0
+   ],
+   "pos": [
+    4920,
+    48
+   ],
+   "idx": [
+    4968,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "2Pvay5fpfOm9N4FY8BBtjq"
+    ]
+   ]
+  },
+  {
+   "id": "louças|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    13.6,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    14.4,
+    5.0
+   ],
+   "pos": [
+    5040,
+    48
+   ],
+   "idx": [
+    5088,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "3oDtwfELfRCf0YOT13wAD_"
+    ]
+   ]
+  },
+  {
+   "id": "louças|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    16.3,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    17.1,
+    5.0
+   ],
+   "pos": [
+    5160,
+    48
+   ],
+   "idx": [
+    5208,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "19YoGaCQXV3P6sPkZMNExU"
+    ]
+   ]
+  },
+  {
+   "id": "louças|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    19.0,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    19.8,
+    5.0
+   ],
+   "pos": [
+    5280,
+    48
+   ],
+   "idx": [
+    5328,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "0wuFR4N0bG9xMtu6XqyiZq"
+    ]
+   ]
+  },
+  {
+   "id": "louças|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    21.7,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    22.5,
+    5.0
+   ],
+   "pos": [
+    5400,
+    48
+   ],
+   "idx": [
+    5448,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "2WneUnB4HHsPDtWvAEhzAX"
+    ]
+   ]
+  },
+  {
+   "id": "louças|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    24.4,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    25.2,
+    5.0
+   ],
+   "pos": [
+    5520,
+    48
+   ],
+   "idx": [
+    5568,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "2GmAKgMx5PFvNtK4Ezfw2H"
+    ]
+   ]
+  },
+  {
+   "id": "louças|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    27.1,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    27.900000000000002,
+    5.0
+   ],
+   "pos": [
+    5640,
+    48
+   ],
+   "idx": [
+    5688,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "2xBd$SRE1T1g7k4pBjgb8Z"
+    ]
+   ]
+  },
+  {
+   "id": "louças|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.4999999999999996,
+    29.8,
+    4.4
+   ],
+   "max": [
+    -1.0999999999999996,
+    30.6,
+    5.0
+   ],
+   "pos": [
+    5760,
+    48
+   ],
+   "idx": [
+    5808,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "louças",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#ffffff",
+   "elementos": [
+    [
+     0,
+     12,
+     "Vaso sanitário",
+     "1BpsfNQXnMKBk5PLF0FYBq"
+    ]
+   ]
+  },
+  {
+   "id": "parede|Térreo",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    0.1,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    2.6999999999999997,
+    6.05
+   ],
+   "pos": [
+    5880,
+    384
+   ],
+   "idx": [
+    6264,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "3wpxXIq41Px8EaC_rvSSxw"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "3pjTJPv5bGRhfel6v3j56O"
+    ],
+    [
+     24,
+     12,
+     "PC-05",
+     "1rNTCN8G5V4goURkuLAlgm"
+    ],
+    [
+     36,
+     12,
+     "PC-03",
+     "2m06nQ3srPIwj5vVv0jcm0"
+    ],
+    [
+     48,
+     12,
+     "PC-04",
+     "3MTNrcoW1IIfcgbpUXmlkx"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "02l01e8MXK5um62tIajXaP"
+    ],
+    [
+     72,
+     12,
+     "PC-07",
+     "0STSyz$EnT6BLdjtIEoyUL"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "1Ox3NlRzvU99UN9G6AeMrU"
+    ]
+   ]
+  },
+  {
+   "id": "parede|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    2.8,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    5.4,
+    6.05
+   ],
+   "pos": [
+    6840,
+    384
+   ],
+   "idx": [
+    7224,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "2qSmIQPGDIrxuqojLMrRbZ"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "0WfXKV1lXPixC$ANnUo4Zs"
+    ],
+    [
+     24,
+     12,
+     "PC-03",
+     "3MXKnsl3XQ_xgSSaqRH8n5"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "2vpu5CfmPSUeDpFUwQnQlU"
+    ],
+    [
+     48,
+     12,
+     "PC-05",
+     "1p_J83iNPI2fgI47fdW1ej"
+    ],
+    [
+     60,
+     12,
+     "PC-07",
+     "1uVD_U5WfHGhDQnBCzoEwc"
+    ],
+    [
+     72,
+     12,
+     "PC-06",
+     "2VxXkvTYXQbQVd0fJFDG0R"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "2LKvENkzrNPQpGg$iKXzZu"
+    ]
+   ]
+  },
+  {
+   "id": "parede|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    5.5,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    8.1,
+    6.05
+   ],
+   "pos": [
+    7800,
+    384
+   ],
+   "idx": [
+    8184,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "2DZNx9aGHHeAqKeXnN3h66"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "2rl$tC$_jJM9UAl_Q9OBV$"
+    ],
+    [
+     24,
+     12,
+     "PC-03",
+     "0rrH0QXcHLLAPBsqhO29y3"
+    ],
+    [
+     36,
+     12,
+     "PC-05",
+     "14R3feS7XU1vOOiPc5VVgQ"
+    ],
+    [
+     48,
+     12,
+     "PC-04",
+     "1gma5lnDrK5xsGvqY3wFlm"
+    ],
+    [
+     60,
+     12,
+     "PC-07",
+     "0BbcVHJ8jRkuN9RY8qG_Fn"
+    ],
+    [
+     72,
+     12,
+     "PC-06",
+     "0oj6dG9mPTUv323DzmjB5e"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "2igK4$41nN698dl0vAnoZl"
+    ]
+   ]
+  },
+  {
+   "id": "parede|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    8.2,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    10.8,
+    6.05
+   ],
+   "pos": [
+    8760,
+    384
+   ],
+   "idx": [
+    9144,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-02",
+     "1ElS7YaD9ICRnAsWc6PFy0"
+    ],
+    [
+     12,
+     12,
+     "PC-01",
+     "0jclVRbPvHr8$zT9w7ZLTA"
+    ],
+    [
+     24,
+     12,
+     "PC-03",
+     "0BGTgM1ibVpPF8O8ZAKZXn"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "3h4267J9LJBPA$JMNO2Jsz"
+    ],
+    [
+     48,
+     12,
+     "PC-05",
+     "3iF9FXlDDJMPkcQj2v_OUq"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "17yzl5d49Np8D2e32GVpdt"
+    ],
+    [
+     72,
+     12,
+     "PC-07",
+     "230d7uwHrMfQXiIb2uJj4a"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "1PiEisxpXPOesxd_rMyL2z"
+    ]
+   ]
+  },
+  {
+   "id": "parede|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    10.9,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    13.5,
+    6.05
+   ],
+   "pos": [
+    9720,
+    384
+   ],
+   "idx": [
+    10104,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "0DrF8cKh5IPATRG_XT53X5"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "3NI8HrJIrJixz30OKSXKOY"
+    ],
+    [
+     24,
+     12,
+     "PC-03",
+     "1LFxMBEubP_vtT_O2pWSE$"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "3JSoCWeTXVXgk2xuIwJI8w"
+    ],
+    [
+     48,
+     12,
+     "PC-06",
+     "3oP7FMGYXSs9viugEfyJCJ"
+    ],
+    [
+     60,
+     12,
+     "PC-07",
+     "0BcgwoVqrKJg8zkoFflnq1"
+    ],
+    [
+     72,
+     12,
+     "PC-05",
+     "2mPZqmi7XNVA$OjbwVwzxd"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "3k$VJ7t$DMM8$FQs46VJ2P"
+    ]
+   ]
+  },
+  {
+   "id": "parede|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    13.6,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    16.2,
+    6.05
+   ],
+   "pos": [
+    10680,
+    384
+   ],
+   "idx": [
+    11064,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "02V7ciCOPTUu4uFxRujNqL"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "25bObQR8HMqRxATambYQJW"
+    ],
+    [
+     24,
+     12,
+     "PC-04",
+     "3bsFyOxsDSfe$QO6Kakqlu"
+    ],
+    [
+     36,
+     12,
+     "PC-03",
+     "2c98n_tHTKPx5OOX$FqoJL"
+    ],
+    [
+     48,
+     12,
+     "PC-05",
+     "1hD$BtfxrMvgIunHydxGAf"
+    ],
+    [
+     60,
+     12,
+     "PC-07",
+     "32bjyI105KX8G$6IbMzZmt"
+    ],
+    [
+     72,
+     12,
+     "PC-06",
+     "19ycxFIwjVv9G1trB1uWAa"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "3bxRwHDfjLngyzhLRqJ9QP"
+    ]
+   ]
+  },
+  {
+   "id": "parede|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    16.3,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    18.9,
+    6.05
+   ],
+   "pos": [
+    11640,
+    384
+   ],
+   "idx": [
+    12024,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-02",
+     "2tOztAiL5SfP7rpjeBcXrV"
+    ],
+    [
+     12,
+     12,
+     "PC-03",
+     "1AZPe2vbDT2heUitEFxQyx"
+    ],
+    [
+     24,
+     12,
+     "PC-01",
+     "2vhvAqHdzPUAyZzyCdNCT$"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "2qyp6$EpjQ88sdcSFycAjJ"
+    ],
+    [
+     48,
+     12,
+     "PC-05",
+     "2by$Tc3VrOG9xeF7MTEV25"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "2PwpqKPtjS0Ou35UwdY$OX"
+    ],
+    [
+     72,
+     12,
+     "PC-07",
+     "0gpwJk7e5N2vR8w5wojvJu"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "2SqgTdHJ9SDPq6BdIPysXm"
+    ]
+   ]
+  },
+  {
+   "id": "parede|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    19.0,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    21.599999999999998,
+    6.05
+   ],
+   "pos": [
+    12600,
+    384
+   ],
+   "idx": [
+    12984,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "3oWcm2AgnIIgaSjYogrdvn"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "3VCwYUmG9RQxoNDclWkdvH"
+    ],
+    [
+     24,
+     12,
+     "PC-04",
+     "0Oiv7heBHIivMzXLjOwHiD"
+    ],
+    [
+     36,
+     12,
+     "PC-03",
+     "0Ny9tob6bR1QjN5kL2c2ID"
+    ],
+    [
+     48,
+     12,
+     "PC-07",
+     "02be8RtuzRIw7WA9GR9poA"
+    ],
+    [
+     60,
+     12,
+     "PC-05",
+     "1BEvSLB8vK9OEtIfVqFN9j"
+    ],
+    [
+     72,
+     12,
+     "PC-06",
+     "0QLe0bYQ9Toh4MV9S6Djvp"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "2ZoyjvUp5TRwooAkwigmqc"
+    ]
+   ]
+  },
+  {
+   "id": "parede|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    21.7,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    24.299999999999997,
+    6.05
+   ],
+   "pos": [
+    13560,
+    384
+   ],
+   "idx": [
+    13944,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "0toolMIubR$O60xUKPFsL_"
+    ],
+    [
+     12,
+     12,
+     "PC-03",
+     "15HjX7OoDHwfzdrf52ZRVb"
+    ],
+    [
+     24,
+     12,
+     "PC-02",
+     "3kFh3UyZPPN9dAt9KzsZAz"
+    ],
+    [
+     36,
+     12,
+     "PC-05",
+     "0qH$nW_X9PM9GPIgyNJRy1"
+    ],
+    [
+     48,
+     12,
+     "PC-04",
+     "0X2w7UNFXPGvEXyR8scvdw"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "18TCA$qPTKRgy4gDxHYtYi"
+    ],
+    [
+     72,
+     12,
+     "PC-08",
+     "2JCxvxmQHLsxVUBy1giNcL"
+    ],
+    [
+     84,
+     12,
+     "PC-07",
+     "0SsFrg6VrVVgNOwz9dDogD"
+    ]
+   ]
+  },
+  {
+   "id": "parede|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    24.4,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    27.0,
+    6.05
+   ],
+   "pos": [
+    14520,
+    384
+   ],
+   "idx": [
+    14904,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "3HOqrboI5MlwkvtBZf$rJ7"
+    ],
+    [
+     12,
+     12,
+     "PC-03",
+     "1D8xrgXfnQnAt$PvaHChoT"
+    ],
+    [
+     24,
+     12,
+     "PC-02",
+     "1pX8ecb5DU$BOF4Tb4GnN0"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "0BoIaFo4zMHwTidOrrie0O"
+    ],
+    [
+     48,
+     12,
+     "PC-07",
+     "23dhIL$jrUF8mOfyH0tqSd"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "3csKDjDRfT8eJn0vCAJ91e"
+    ],
+    [
+     72,
+     12,
+     "PC-05",
+     "1XeOsj10LIQ8mnorhZfEGw"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "2YAWKJc9DIpAJEr2G8RIN$"
+    ]
+   ]
+  },
+  {
+   "id": "parede|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    27.1,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    29.7,
+    6.05
+   ],
+   "pos": [
+    15480,
+    384
+   ],
+   "idx": [
+    15864,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "0Ne4TeBR5NneMDdIYG7Td3"
+    ],
+    [
+     12,
+     12,
+     "PC-02",
+     "38dQbYL81G2RWGtWWqgBtf"
+    ],
+    [
+     24,
+     12,
+     "PC-03",
+     "2k_NyNryrJAPbJI1y6CqKK"
+    ],
+    [
+     36,
+     12,
+     "PC-04",
+     "1CdzjiKLfOkBaUMty1Yae2"
+    ],
+    [
+     48,
+     12,
+     "PC-05",
+     "3bWVMYHO9T6u8ESB645JsC"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "1Yo9M6219VLuylgjsk4Tsl"
+    ],
+    [
+     72,
+     12,
+     "PC-07",
+     "3V49aEZFbQpvEQK57r2kxi"
+    ],
+    [
+     84,
+     12,
+     "PC-08",
+     "3iqsH3GinVXAvzi$4kuHxG"
+    ]
+   ]
+  },
+  {
+   "id": "parede|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -10.049999999999999,
+    29.8,
+    -6.05
+   ],
+   "max": [
+    10.049999999999999,
+    32.4,
+    6.05
+   ],
+   "pos": [
+    16440,
+    384
+   ],
+   "idx": [
+    16824,
+    576,
+    "Uint16"
+   ],
+   "nVert": 64,
+   "nTri": 96,
+   "categoria": "parede",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     12,
+     "PC-01",
+     "2aiCsv4bTTRQxAekA0zzRG"
+    ],
+    [
+     12,
+     12,
+     "PC-03",
+     "0eDl8Giw5Ktw5a7ToX3xAj"
+    ],
+    [
+     24,
+     12,
+     "PC-02",
+     "34pjbaemjU6vDbG2Osnf69"
+    ],
+    [
+     36,
+     12,
+     "PC-05",
+     "3q85BUzFLN4uva5wvZBrUY"
+    ],
+    [
+     48,
+     12,
+     "PC-04",
+     "0dU5y2ujLM4g1ZWSglmIlU"
+    ],
+    [
+     60,
+     12,
+     "PC-06",
+     "2KoUOiMHfH6BWzYSilT9NE"
+    ],
+    [
+     72,
+     12,
+     "PC-08",
+     "2gY$u2ZFLIuxamMKKYFTXJ"
+    ],
+    [
+     84,
+     12,
+     "PC-07",
+     "03wXjvc7jMM8LOqrzvoRLr"
+    ]
+   ]
+  },
+  {
+   "id": "porta|Térreo",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    0.1,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    2.2,
+    4.0
+   ],
+   "pos": [
+    17400,
+    48
+   ],
+   "idx": [
+    17448,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "31OgjJKM9Sue6RTzi_Y75w"
+    ]
+   ]
+  },
+  {
+   "id": "porta|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    2.8,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    4.9,
+    4.0
+   ],
+   "pos": [
+    17520,
+    48
+   ],
+   "idx": [
+    17568,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "2HrwYvJfnO5P7lZzAw$3gM"
+    ]
+   ]
+  },
+  {
+   "id": "porta|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    5.5,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    7.6,
+    4.0
+   ],
+   "pos": [
+    17640,
+    48
+   ],
+   "idx": [
+    17688,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "29stw1_J9Hhgd7bnMFLfay"
+    ]
+   ]
+  },
+  {
+   "id": "porta|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    8.2,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    10.299999999999999,
+    4.0
+   ],
+   "pos": [
+    17760,
+    48
+   ],
+   "idx": [
+    17808,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "16KMC4GgzLf9IccZElN4p2"
+    ]
+   ]
+  },
+  {
+   "id": "porta|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    10.9,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    13.0,
+    4.0
+   ],
+   "pos": [
+    17880,
+    48
+   ],
+   "idx": [
+    17928,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "07gdvrz9zIwBjNbmkObHR2"
+    ]
+   ]
+  },
+  {
+   "id": "porta|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    13.6,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    15.7,
+    4.0
+   ],
+   "pos": [
+    18000,
+    48
+   ],
+   "idx": [
+    18048,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "2$_brHBBfH3Ofig883F7K7"
+    ]
+   ]
+  },
+  {
+   "id": "porta|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    16.3,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    18.400000000000002,
+    4.0
+   ],
+   "pos": [
+    18120,
+    48
+   ],
+   "idx": [
+    18168,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "3XBCudhwXVYv_bxB6TVuE5"
+    ]
+   ]
+  },
+  {
+   "id": "porta|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    19.0,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    21.1,
+    4.0
+   ],
+   "pos": [
+    18240,
+    48
+   ],
+   "idx": [
+    18288,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "37eFXgHyHJGPZdmvQ_Xgo2"
+    ]
+   ]
+  },
+  {
+   "id": "porta|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    21.7,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    23.8,
+    4.0
+   ],
+   "pos": [
+    18360,
+    48
+   ],
+   "idx": [
+    18408,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "1_a5WrprLI59UKUyxAm_j7"
+    ]
+   ]
+  },
+  {
+   "id": "porta|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    24.4,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    26.5,
+    4.0
+   ],
+   "pos": [
+    18480,
+    48
+   ],
+   "idx": [
+    18528,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "0SPAmK$6bGdQ9mE1l_n5tn"
+    ]
+   ]
+  },
+  {
+   "id": "porta|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    27.1,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    29.200000000000003,
+    4.0
+   ],
+   "pos": [
+    18600,
+    48
+   ],
+   "idx": [
+    18648,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "1u_KYgaRDJlxOthmSjJN66"
+    ]
+   ]
+  },
+  {
+   "id": "porta|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -0.0499999999999996,
+    29.8,
+    3.2
+   ],
+   "max": [
+    0.05000000000000049,
+    31.900000000000002,
+    4.0
+   ],
+   "pos": [
+    18720,
+    48
+   ],
+   "idx": [
+    18768,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "porta",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#8a6a4a",
+   "elementos": [
+    [
+     0,
+     12,
+     "Porta 80x210",
+     "2afpnaKPnUuuyrULIEEbAZ"
+    ]
+   ]
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "fonte": "exemplo_ARQ.ifc"
+}

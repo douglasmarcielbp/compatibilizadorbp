@@ -1,0 +1,1542 @@
+{
+ "disciplina": "hidrossanitaria",
+ "bytes": 3620,
+ "arquivo": "hidrossanitaria.b64.txt",
+ "camadas": [
+  {
+   "id": "esgoto|Térreo",
+   "tipo": "tubos",
+   "seg": [
+    0,
+    24
+   ],
+   "raio": [
+    24,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "Esgoto TQ1 Ø100 Ø100",
+     "0mg6geM0XJCw8FbSrXbLZz"
+    ]
+   ]
+  },
+  {
+   "id": "água|Térreo",
+   "tipo": "tubos",
+   "seg": [
+    28,
+    24
+   ],
+   "raio": [
+    52,
+    4
+   ],
+   "n": 1,
+   "categoria": "água",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF-1 Ø50 Ø50",
+     "2ceSij6MPKJREQfjBiLOvE"
+    ]
+   ]
+  },
+  {
+   "id": "água|2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    56,
+    48
+   ],
+   "raio": [
+    104,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 2º Pav (Tipo) Ø25",
+     "17ktaWc_9Q_OHI2EGqH3GC"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 2º Pav (Tipo) Ø25",
+     "3S5asjKWbHNPk14Ep$iadw"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    112,
+    24
+   ],
+   "raio": [
+    136,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 2º Pav (Tipo) Ø40",
+     "2ZCGTsIk5UthXaSkUyMIkw"
+    ]
+   ]
+  },
+  {
+   "id": "água|3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    140,
+    48
+   ],
+   "raio": [
+    188,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ponto 3º Pav Ø25",
+     "27vcChqGjQlguiQaxM2GFd"
+    ],
+    [
+     1,
+     1,
+     "AF ramal 3º Pav Ø25",
+     "1$Vyl1AWbPqvD_fhRZX4oe"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    196,
+    24
+   ],
+   "raio": [
+    220,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 3º Pav Ø40",
+     "27Qy1qSq5JBvyHB8HrjYMw"
+    ]
+   ]
+  },
+  {
+   "id": "água|4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    224,
+    48
+   ],
+   "raio": [
+    272,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 4º Pav Ø25",
+     "2wg67uvYfM8fb6CGao365S"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 4º Pav Ø25",
+     "1WUDiTnX1NdBVGdnVOiF59"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    280,
+    24
+   ],
+   "raio": [
+    304,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 4º Pav Ø40",
+     "3sDDpRpRvQMh06pblPA4_J"
+    ]
+   ]
+  },
+  {
+   "id": "água|5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    308,
+    48
+   ],
+   "raio": [
+    356,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 5º Pav Ø25",
+     "19ItHe0j9MEu6kst3PuXKY"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 5º Pav Ø25",
+     "0A9jpHjgfMheuvwVF58$dm"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    364,
+    24
+   ],
+   "raio": [
+    388,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 5º Pav Ø40",
+     "2KnKJsZZ9IWf$Z0nwaRvXm"
+    ]
+   ]
+  },
+  {
+   "id": "água|6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    392,
+    48
+   ],
+   "raio": [
+    440,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 6º Pav Ø25",
+     "1Qhix6Q0bPWPr4bR0g7y4P"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 6º Pav Ø25",
+     "1FkN3kmmvTyu6mB5VrEmYw"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    448,
+    24
+   ],
+   "raio": [
+    472,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 6º Pav Ø40",
+     "225ufKxWjQ2xJidKPS4aGJ"
+    ]
+   ]
+  },
+  {
+   "id": "água|7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    476,
+    48
+   ],
+   "raio": [
+    524,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 7º Pav Ø25",
+     "01hn__rbvHhwMNxVwm$eRr"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 7º Pav Ø25",
+     "359ozLU7zVP9ULNVnQcO_P"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    532,
+    24
+   ],
+   "raio": [
+    556,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 7º Pav Ø40",
+     "0lPzXeB$vLrB4bphS_Otah"
+    ]
+   ]
+  },
+  {
+   "id": "água|8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    560,
+    48
+   ],
+   "raio": [
+    608,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 8º Pav Ø25",
+     "1KujAvi9jMbfXPSVRzEJrJ"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 8º Pav Ø25",
+     "0t1UAU8mLUkhZD9agADXxp"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    616,
+    24
+   ],
+   "raio": [
+    640,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 8º Pav Ø40",
+     "3nX7WcGqjO3QViCoqR7z13"
+    ]
+   ]
+  },
+  {
+   "id": "água|9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    644,
+    48
+   ],
+   "raio": [
+    692,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ponto 9º Pav Ø25",
+     "1ROjCJ8NHSiQdIqysCxgvI"
+    ],
+    [
+     1,
+     1,
+     "AF ramal 9º Pav Ø25",
+     "2JKTHkej5KxBOI1OnbSPIt"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    700,
+    24
+   ],
+   "raio": [
+    724,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 9º Pav Ø40",
+     "25RXVIyKrV5gSb$uCQ41cu"
+    ]
+   ]
+  },
+  {
+   "id": "água|10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    728,
+    48
+   ],
+   "raio": [
+    776,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ponto 10º Pav Ø25",
+     "2_PZE4eNvVfh9ZvJCGFAPB"
+    ],
+    [
+     1,
+     1,
+     "AF ramal 10º Pav Ø25",
+     "3WexxpT$bT8gaTC$2ZOZxr"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    784,
+    24
+   ],
+   "raio": [
+    808,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 10º Pav Ø40",
+     "2bNuz8jMDHNOW9DxB9A7qA"
+    ]
+   ]
+  },
+  {
+   "id": "água|11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    812,
+    48
+   ],
+   "raio": [
+    860,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 11º Pav Ø25",
+     "1NpL869gnGEP_S4pF6MjlL"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 11º Pav Ø25",
+     "2Z8enh5unTNfre5nDDZPJ2"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    868,
+    24
+   ],
+   "raio": [
+    892,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 11º Pav Ø40",
+     "0yhI5hwpXLEeA5sSMIOztp"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    896,
+    24
+   ],
+   "raio": [
+    920,
+    4
+   ],
+   "n": 1,
+   "categoria": "esgoto",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#8b5a2b",
+   "elementos": [
+    [
+     0,
+     1,
+     "ESG ramal 12º Pav Ø40",
+     "1quWthSw1UABKsHimXVGqB"
+    ]
+   ]
+  },
+  {
+   "id": "água|12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    924,
+    48
+   ],
+   "raio": [
+    972,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ponto 12º Pav Ø25",
+     "3fl2yinxzHIQBw6RhpmINT"
+    ],
+    [
+     1,
+     1,
+     "AF ramal 12º Pav Ø25",
+     "1keylzAn9HrQt55mmvL9Sh"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    3.275,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    3.3249999999999997,
+    2.55
+   ],
+   "pos": [
+    980,
+    48
+   ],
+   "idx": [
+    1028,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "3CnqOqDSLUcwXIt_CnDA_y"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    5.975,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    6.0249999999999995,
+    2.55
+   ],
+   "pos": [
+    1100,
+    48
+   ],
+   "idx": [
+    1148,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "3p8ja9eVvQqRsBeUuJjerU"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    8.674999999999999,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    8.725,
+    2.55
+   ],
+   "pos": [
+    1220,
+    48
+   ],
+   "idx": [
+    1268,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "3FVdmdOBXK_hQ79jwpJ2$$"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    11.375,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    11.425,
+    2.55
+   ],
+   "pos": [
+    1340,
+    48
+   ],
+   "idx": [
+    1388,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "36_odhAhnTxft3k9g81csA"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    14.075,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    14.125,
+    2.55
+   ],
+   "pos": [
+    1460,
+    48
+   ],
+   "idx": [
+    1508,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "2tBoIj1RnQ$gXQy$VXJnTU"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    16.775000000000002,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    16.825000000000003,
+    2.55
+   ],
+   "pos": [
+    1580,
+    48
+   ],
+   "idx": [
+    1628,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "1AsPTMkZXN2uKY4vpM_qKj"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    19.475,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    19.525000000000002,
+    2.55
+   ],
+   "pos": [
+    1700,
+    48
+   ],
+   "idx": [
+    1748,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "1grAeyrIfUgfvKSO$70XdM"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    22.175,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    22.225,
+    2.55
+   ],
+   "pos": [
+    1820,
+    48
+   ],
+   "idx": [
+    1868,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "3Sqdbou9DMpOBRfY4bFXT0"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    24.875,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    24.925,
+    2.55
+   ],
+   "pos": [
+    1940,
+    48
+   ],
+   "idx": [
+    1988,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "2wQEWobVfV78bUdLPq9au4"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    27.575000000000003,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    27.625000000000004,
+    2.55
+   ],
+   "pos": [
+    2060,
+    48
+   ],
+   "idx": [
+    2108,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "2$5xxRyevHjx8Ezanfb24Z"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -1.9499999999999988,
+    30.275000000000002,
+    2.5
+   ],
+   "max": [
+    -1.899999999999999,
+    30.325000000000003,
+    2.55
+   ],
+   "pos": [
+    2180,
+    48
+   ],
+   "idx": [
+    2228,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "conexão",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     12,
+     "Joelho 90 25",
+     "3ixVifjFTJOvF9$Ju20i7v"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    3.25,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    3.35,
+    2.6
+   ],
+   "pos": [
+    2300,
+    48
+   ],
+   "idx": [
+    2348,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "3TPGxOZQjRR9zxL7nRqZWL"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|3º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    5.95,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    6.05,
+    2.6
+   ],
+   "pos": [
+    2420,
+    48
+   ],
+   "idx": [
+    2468,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "1c_RQRl0bPEgNPDbk1l1Ao"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|4º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    8.649999999999999,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    8.749999999999998,
+    2.6
+   ],
+   "pos": [
+    2540,
+    48
+   ],
+   "idx": [
+    2588,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "3smRWfKLHUZwg_OiKH89vl"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|5º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    11.35,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    11.45,
+    2.6
+   ],
+   "pos": [
+    2660,
+    48
+   ],
+   "idx": [
+    2708,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "10UMyn3z9L4vTgCd1JpoCB"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|6º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    14.049999999999999,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    14.149999999999999,
+    2.6
+   ],
+   "pos": [
+    2780,
+    48
+   ],
+   "idx": [
+    2828,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "2fmoVsmJTUARjRoe8FkXqU"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|7º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    16.75,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    16.85,
+    2.6
+   ],
+   "pos": [
+    2900,
+    48
+   ],
+   "idx": [
+    2948,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "3bHSbvnk9LehHReJTVoz1s"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|8º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    19.45,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    19.55,
+    2.6
+   ],
+   "pos": [
+    3020,
+    48
+   ],
+   "idx": [
+    3068,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "0Vf1dDMNPOyhyN8O1jSo9o"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|9º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    22.15,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    22.25,
+    2.6
+   ],
+   "pos": [
+    3140,
+    48
+   ],
+   "idx": [
+    3188,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "2UJBP9X2rMH8P_3t1eHk1a"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|10º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    24.849999999999998,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    24.95,
+    2.6
+   ],
+   "pos": [
+    3260,
+    48
+   ],
+   "idx": [
+    3308,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "3$ix_8z7XVXRiHCge46KEc"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|11º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    27.55,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    27.650000000000002,
+    2.6
+   ],
+   "pos": [
+    3380,
+    48
+   ],
+   "idx": [
+    3428,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "1kdK7OvgXHpgaCfXs3o8QC"
+    ]
+   ]
+  },
+  {
+   "id": "peca:registro|12º Pav",
+   "tipo": "malha",
+   "min": [
+    1.0000000000000004,
+    30.25,
+    2.52
+   ],
+   "max": [
+    1.0800000000000005,
+    30.35,
+    2.6
+   ],
+   "pos": [
+    3500,
+    48
+   ],
+   "idx": [
+    3548,
+    72,
+    "Uint16"
+   ],
+   "nVert": 8,
+   "nTri": 12,
+   "categoria": "registro",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#d4af37",
+   "elementos": [
+    [
+     0,
+     12,
+     "Registro de gaveta 25",
+     "37U1ECgBTQABf2e8xT5Qco"
+    ]
+   ]
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "fonte": "exemplo_HDS.ifc"
+}

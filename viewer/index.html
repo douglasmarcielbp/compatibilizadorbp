@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compatibilizador BP — Modelo 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+  :root { --azul:#1f2a44; --azul2:#2e3c5e; --cinza:#f4f5f7; --borda:#d9dde4; --texto:#1c2230; --sub:#5d6778;
+          --baixa:#2d9cdb; --media:#f2c94c; --alta:#eb5757; --critica:#9b1c1c; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; font-family:"IBM Plex Sans",system-ui,sans-serif; color:var(--texto); background:#fff; overflow:hidden; }
+  header { height:48px; display:flex; align-items:center; gap:14px; padding:0 14px; border-bottom:1px solid var(--borda); background:#fff; }
+  .marca { display:flex; align-items:center; gap:8px; font-weight:600; color:var(--azul); white-space:nowrap; }
+  .marca .simbolo { width:26px; height:26px; border-radius:6px; background:var(--azul); color:#fff; display:grid; place-items:center; font-size:12px; letter-spacing:.5px; }
+  nav.abas { display:flex; gap:2px; overflow-x:auto; }
+  nav.abas button { border:0; background:none; padding:14px 12px 12px; font:inherit; font-size:14px; color:var(--sub); cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; }
+  nav.abas button.ativa { color:var(--azul); border-bottom-color:var(--azul); font-weight:600; }
+  main { position:absolute; top:48px; left:0; right:0; bottom:0; display:flex; }
+  #cena { flex:1; position:relative; }
+  #cena canvas { display:block; }
+  aside { width:330px; border-left:1px solid var(--borda); display:flex; flex-direction:column; background:#fff; }
+  aside h3 { margin:0; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--sub); }
+  .bloco { padding:12px 14px; border-bottom:1px solid var(--borda); }
+  .ferramentas { position:absolute; top:12px; left:12px; display:flex; flex-wrap:wrap; gap:6px; max-width:calc(100% - 24px); }
+  .ferramentas select, .ferramentas button, .btn { font:inherit; font-size:13px; padding:6px 10px; border:1px solid var(--borda); background:#fff; border-radius:6px; cursor:pointer; color:var(--texto); }
+  .ferramentas button.on, .btn.on { background:var(--azul); color:#fff; border-color:var(--azul); }
+  .btn.prim { background:var(--azul); color:#fff; border-color:var(--azul); }
+  .categorias { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
+  .categorias label { font-size:12px; display:flex; align-items:center; gap:4px; padding:3px 8px; border:1px solid var(--borda); border-radius:12px; cursor:pointer; user-select:none; }
+  .categorias .cor { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  #lista { flex:1; overflow-y:auto; }
+  .apt { padding:10px 14px; border-bottom:1px solid var(--borda); cursor:pointer; font-size:13px; }
+  .apt:hover { background:var(--cinza); }
+  .apt .topo { display:flex; justify-content:space-between; align-items:center; gap:6px; }
+  .apt .id { font-family:"IBM Plex Mono",monospace; font-weight:600; color:var(--azul); }
+  .apt .desc { margin-top:4px; color:var(--texto); }
+  .apt .meta { margin-top:4px; color:var(--sub); font-size:12px; }
+  .tag { font-size:11px; padding:1px 7px; border-radius:10px; color:#fff; white-space:nowrap; }
+  .g-baixa { background:var(--baixa); } .g-média { background:#c9a227; } .g-alta { background:var(--alta); } .g-crítica { background:var(--critica); }
+  .s-aberto { color:var(--alta); } .s-em.análise { color:#c9a227; } .s-resolvido { color:#27ae60; }
+  #filtros { display:flex; gap:6px; margin-top:8px; }
+  #filtros input, #filtros select { font:inherit; font-size:12px; padding:5px 7px; border:1px solid var(--borda); border-radius:6px; min-width:0; flex:1; }
+  #info { position:absolute; pointer-events:none; background:rgba(31,42,68,.92); color:#fff; font-size:12px; padding:6px 9px; border-radius:6px; display:none; max-width:320px; }
+  #status { position:absolute; bottom:10px; left:12px; font-size:12px; color:var(--sub); background:rgba(255,255,255,.85); padding:4px 8px; border-radius:6px; }
+  #medida { position:absolute; bottom:10px; right:12px; font-size:13px; background:#fff; border:1px solid var(--borda); padding:6px 10px; border-radius:6px; display:none; font-family:"IBM Plex Mono",monospace; }
+  .etiqueta { position:absolute; transform:translate(-50%,-100%); font-size:11px; padding:2px 8px; border-radius:10px; background:#fff; border:1px solid var(--borda); white-space:nowrap; pointer-events:none; display:flex; align-items:center; gap:5px; box-shadow:0 1px 3px rgba(0,0,0,.12); }
+  .etiqueta .b { width:8px; height:8px; border-radius:50%; }
+  #painelQuant { position:absolute; inset:0; background:#fff; overflow:auto; padding:20px 28px; display:none; }
+  table { border-collapse:collapse; width:100%; font-size:13px; margin-bottom:24px; }
+  th { background:var(--azul); color:#fff; text-align:left; padding:7px 9px; font-weight:500; }
+  td { padding:6px 9px; border-bottom:1px solid var(--borda); }
+  td.num { text-align:right; font-family:"IBM Plex Mono",monospace; }
+  .aviso { background:#fff8e1; border:1px solid #f2d27a; padding:8px 12px; border-radius:6px; font-size:13px; margin:8px 0; }
+  #vazio { position:absolute; inset:0; display:none; place-items:center; color:var(--sub); text-align:center; padding:30px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="marca"><span class="simbolo">BP</span><span>Compatibilizador</span><span id="nomeEmp" style="font-weight:400;color:var(--sub)"></span></div>
+  <nav class="abas" id="abas"></nav>
+</header>
+<main>
+  <div id="cena">
+    <div class="ferramentas">
+      <select id="selPav" title="Pavimento"></select>
+      <button id="btCorte" title="Plano de corte a 1,20 m do piso">Corte a 1,20 m</button>
+      <button id="btMedir" title="Medir distância (clique em 2 pontos)">Medir</button>
+      <button id="btArea" title="Medir área (clique nos vértices, duplo clique fecha)">Área</button>
+      <button id="btPortas" style="display:none">Portas abertas</button>
+      <button id="btVista">Vista geral</button>
+    </div>
+    <div id="info"></div>
+    <div id="medida"></div>
+    <div id="status">Carregando…</div>
+    <div id="etiquetas"></div>
+    <div id="vazio"></div>
+    <div id="painelQuant"></div>
+  </div>
+  <aside>
+    <div class="bloco">
+      <h3>Camadas</h3>
+      <div class="categorias" id="categorias"></div>
+      <div id="avisoAba"></div>
+    </div>
+    <div class="bloco">
+      <h3>Apontamentos <span id="contApt"></span></h3>
+      <div id="filtros">
+        <input id="fTexto" placeholder="Buscar…">
+        <select id="fGrav"><option value="">Gravidade</option><option>baixa</option><option>média</option><option>alta</option><option>crítica</option></select>
+        <select id="fSit"><option value="">Situação</option><option>aberto</option><option>em análise</option><option>resolvido</option></select>
+      </div>
+      <label style="font-size:12px;display:flex;gap:5px;margin-top:6px;color:var(--sub)"><input type="checkbox" id="fAba" checked> só desta aba</label>
+    </div>
+    <div id="lista"></div>
+  </aside>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+"use strict";
+// ------------------------------------------------------------------ configuração
+const params = new URLSearchParams(location.search);
+const DADOS = (params.get("dados") || window.COMPAT_DADOS || "dados/").replace(/\/?$/, "/");
+const APT_URL = params.get("apontamentos") || (DADOS + "apontamentos.json");
+const ABAS = [
+  { id:"implantacao", nome:"Implantação" },
+  { id:"arquitetura", nome:"Arquitetura" },
+  { id:"estrutura", nome:"Estrutura" },
+  { id:"hidrossanitaria", nome:"Hidrossanitária" },
+  { id:"eletrica", nome:"Elétrica" },
+  { id:"climatizacao", nome:"Climatização" },
+  { id:"quantitativos", nome:"Quantitativos" },
+];
+const COR_GRAV = { "baixa":"#2d9cdb", "média":"#c9a227", "alta":"#eb5757", "crítica":"#9b1c1c" };
+const fmt = (n, d=2) => Number(n).toLocaleString("pt-BR", { minimumFractionDigits:d, maximumFractionDigits:d });
+
+// ------------------------------------------------------------------ cena
+const el = document.getElementById("cena");
+const renderer = new THREE.WebGLRenderer({ antialias:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.localClippingEnabled = true;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+el.prepend(renderer.domElement);
+const cena = new THREE.Scene();
+cena.background = new THREE.Color("#eef1f5");
+const camera = new THREE.PerspectiveCamera(45, 1, 0.05, 5000);
+camera.position.set(30, 35, 40);
+const controles = new THREE.OrbitControls(camera, renderer.domElement);
+controles.enableDamping = true;
+
+// env map PMREM a partir de uma esfera em gradiente
+(function ambiente() {
+  const pm = new THREE.PMREMGenerator(renderer);
+  const s = new THREE.Scene();
+  const mat = new THREE.ShaderMaterial({ side:THREE.BackSide, uniforms:{},
+    vertexShader:"varying vec3 p; void main(){ p=normalize(position); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }",
+    fragmentShader:"varying vec3 p; void main(){ float h=p.y*.5+.5; vec3 c=mix(vec3(.55,.55,.52),vec3(1.,1.,1.),smoothstep(0.,1.,h)); gl_FragColor=vec4(c,1.); }" });
+  s.add(new THREE.Mesh(new THREE.SphereGeometry(10, 32, 16), mat));
+  cena.environment = pm.fromScene(s, 0.02).texture;
+})();
+cena.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 0.45));
+const sol = new THREE.DirectionalLight(0xffffff, 1.1);
+sol.position.set(40, 80, 30);
+sol.castShadow = true;
+sol.shadow.mapSize.set(2048, 2048);
+Object.assign(sol.shadow.camera, { left:-40, right:40, top:40, bottom:-40, near:1, far:300 });
+cena.add(sol, sol.target);
+const chao = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), new THREE.MeshStandardMaterial({ color:"#e3e1dc", roughness:1 }));
+chao.rotation.x = -Math.PI/2; chao.position.y = -0.02; chao.receiveShadow = true;
+cena.add(chao);
+
+const planoCorte = new THREE.Plane(new THREE.Vector3(0, -1, 0), 1e6);
+const PLANOS = [planoCorte];
+
+// material com poché: face interna das peças cortadas em cinza-escuro (gl_FrontFacing)
+function material(cor, opts={}) {
+  const m = new THREE.MeshStandardMaterial(Object.assign({ color:cor, roughness:0.85, metalness:0, side:THREE.DoubleSide,
+    clippingPlanes:PLANOS, envMapIntensity:0.7 }, opts));
+  m.onBeforeCompile = (sh) => {
+    sh.fragmentShader = sh.fragmentShader.replace("#include <dithering_fragment>",
+      "#include <dithering_fragment>\n if(!gl_FrontFacing) gl_FragColor = vec4(0.23,0.24,0.26,1.0);");
+  };
+  return m;
+}
+const MATS = {
+  parede: () => material("#ece8e0", { roughness:0.95 }),
+  laje: () => material("#b5b2ab", { roughness:0.9 }),
+  louças: () => material("#ffffff", { roughness:0.08, metalness:0, envMapIntensity:1.2 }),
+  "guarda-corpo": () => material("#8c9399", { roughness:0.3, metalness:0.8 }),
+  janela: () => material("#3a3f47", { roughness:0.5, metalness:0.4 }),
+  porta: () => material("#9a7a58", { roughness:0.7 }),
+};
+
+// ------------------------------------------------------------------ dados
+const estado = { aba:"arquitetura", pav:-1, corte:false, ferramenta:null, pavimentos:[], camadas:{}, grupos:{},
+                 visiveisCat:{}, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
+const grupos = {}; // aba -> THREE.Group
+
+async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }
+async function binario(url) {
+  const txt = (await (await fetch(url)).text()).trim();
+  const s = atob(txt); const b = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+  return b.buffer;
+}
+
+function malhaDeCamada(buf, c) {
+  const q = new Uint16Array(buf, c.pos[0], c.pos[1] / 2);
+  const p = new Float32Array(q.length);
+  for (let i = 0; i < q.length; i++) { const k = i % 3; p[i] = c.min[k] + (q[i] / 65535) * (c.max[k] - c.min[k]); }
+  const idx = c.idx[2] === "Uint16" ? new Uint16Array(buf, c.idx[0], c.idx[1] / 2) : new Uint32Array(buf, c.idx[0], c.idx[1] / 4);
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.BufferAttribute(p, 3));
+  g.setIndex(new THREE.BufferAttribute(idx.slice(), 1));
+  g.computeVertexNormals();
+  const mat = (MATS[c.categoria] || (() => material(c.cor)))();
+  const m = new THREE.Mesh(g, mat);
+  m.castShadow = m.receiveShadow = true;
+  m.userData = c;
+  return m;
+}
+
+const cilindro = new THREE.CylinderGeometry(1, 1, 1, 10, 1);
+cilindro.translate(0, 0.5, 0);
+function tubosDeCamada(buf, c) {
+  const seg = new Float32Array(buf, c.seg[0], c.seg[1] / 4);
+  const raio = new Float32Array(buf, c.raio[0], c.raio[1] / 4);
+  const mat = material(c.cor, { roughness:0.45, side:THREE.FrontSide });
+  const m = new THREE.InstancedMesh(cilindro, mat, c.n);
+  const a = new THREE.Vector3(), b = new THREE.Vector3(), d = new THREE.Vector3(), up = new THREE.Vector3(0,1,0);
+  const q = new THREE.Quaternion(), s = new THREE.Vector3(), M = new THREE.Matrix4();
+  for (let i = 0; i < c.n; i++) {
+    a.fromArray(seg, i*6); b.fromArray(seg, i*6+3);
+    d.subVectors(b, a); const L = d.length() || 0.001;
+    q.setFromUnitVectors(up, d.normalize());
+    s.set(Math.max(raio[i], 0.012), L, Math.max(raio[i], 0.012));
+    M.compose(a, q, s); m.setMatrixAt(i, M);
+  }
+  m.castShadow = true;
+  m.frustumCulled = false; // a esfera de contorno é a do cilindro unitário
+  m.userData = c;
+  return m;
+}
+
+async function carregarDisciplina(nome) {
+  try {
+    const meta = await json(DADOS + nome + ".json");
+    const buf = await binario(DADOS + meta.arquivo);
+    const g = new THREE.Group(); g.name = nome;
+    for (const c of meta.camadas) g.add(c.tipo === "tubos" ? tubosDeCamada(buf, c) : malhaDeCamada(buf, c));
+    estado.camadas[nome] = meta;
+    if (meta.pavimentos && !estado.pavimentos.length) estado.pavimentos = meta.pavimentos;
+    return g;
+  } catch (e) { console.warn("Sem dados de", nome, e.message); return null; }
+}
+
+// ------------------------------------------------------------------ abas
+const abasEl = document.getElementById("abas");
+for (const a of ABAS) {
+  const b = document.createElement("button"); b.textContent = a.nome; b.dataset.aba = a.id;
+  b.onclick = () => trocarAba(a.id); abasEl.appendChild(b);
+}
+
+function pavElev(i) { return estado.pavimentos[i] ? estado.pavimentos[i].elevacao : 0; }
+
+function categoriasDaAba(aba) {
+  const set = new Map();
+  const fontes = aba === "implantacao" ? [] : aba === "estrutura" ? ["arquitetura"] : aba === "arquitetura" ? ["arquitetura"] : [aba];
+  for (const f of fontes) if (grupos[f]) grupos[f].children.forEach(m => {
+    if (aba === "estrutura" && !["parede","laje"].includes(m.userData.categoria)) return;
+    set.set(m.userData.categoria, m.userData.cor);
+  });
+  return set;
+}
+
+function montarCategorias() {
+  const box = document.getElementById("categorias"); box.innerHTML = "";
+  for (const [cat, cor] of categoriasDaAba(estado.aba)) {
+    if (!(cat in estado.visiveisCat)) estado.visiveisCat[cat] = true;
+    const l = document.createElement("label");
+    l.innerHTML = `<input type="checkbox" ${estado.visiveisCat[cat] ? "checked" : ""}><span class="cor" style="background:${cor}"></span>${cat}`;
+    l.querySelector("input").onchange = (e) => { estado.visiveisCat[cat] = e.target.checked; aplicarVisibilidade(); };
+    box.appendChild(l);
+  }
+}
+
+function aplicarVisibilidade() {
+  const aba = estado.aba, pav = estado.pav;
+  const corteAtivo = estado.corte || (["hidrossanitaria","eletrica","climatizacao"].includes(aba) && pav >= 0);
+  planoCorte.constant = corteAtivo && pav >= 0 ? pavElev(pav) + 1.20 : (estado.corte ? pavElev(Math.max(pav, 0)) + 1.20 : 1e6);
+  for (const [nome, g] of Object.entries(grupos)) {
+    if (!g || nome === "implantacao") continue;
+    const ehBase = nome === "arquitetura";
+    const instal = ["hidrossanitaria","eletrica"].includes(aba);
+    g.visible = (nome === aba) || (ehBase && ["arquitetura","estrutura","hidrossanitaria","eletrica","climatizacao"].includes(aba));
+    g.children.forEach(m => {
+      const c = m.userData;
+      let vis = true;
+      if (nome === aba || (ehBase && aba === "estrutura")) vis = estado.visiveisCat[c.categoria] !== false;
+      if (aba === "estrutura" && ehBase) vis = vis && ["parede","laje"].includes(c.categoria);
+      if (instal && ehBase) vis = ["parede","laje"].includes(c.categoria);
+      if (pav >= 0) vis = vis && (instal ? c.pav_idx === pav : c.pav_idx <= pav);
+      if (pav >= 0 && instal && ehBase && c.categoria === "laje") vis = c.pav_idx === pav;
+      m.visible = vis;
+      if (m.material) {
+        const transp = instal && ehBase;
+        m.material.transparent = transp; m.material.opacity = transp ? (c.categoria === "laje" ? 0.2 : (pav >= 0 ? 0.4 : 0.08)) : 1;
+        m.material.depthWrite = !transp;
+        if (aba === "estrutura" && ehBase) m.material.color.set(c.categoria === "laje" ? "#a7a49c" : "#bdbab2");
+        else if (ehBase && MATS[c.categoria]) m.material.color.set(c.categoria === "laje" ? "#b5b2ab" : c.categoria === "parede" ? "#ece8e0" : m.material.color);
+      }
+    });
+  }
+  if (grupos.implantacao) grupos.implantacao.visible = aba === "implantacao";
+  if (grupos.implantacao) grupos.implantacao.children.forEach(o => { if (o.userData.categoria && o.userData.categoria in estado.visiveisCat) o.visible = estado.visiveisCat[o.userData.categoria]; });
+  sol.position.set(40, pavElev(Math.max(pav,0)) + 80, 30);
+  sol.target.position.set(0, pavElev(Math.max(pav,0)), 0);
+  marcador.visible = false;
+  desenharEtiquetas();
+}
+
+function trocarAba(id) {
+  estado.aba = id;
+  [...abasEl.children].forEach(b => b.classList.toggle("ativa", b.dataset.aba === id));
+  const quant = id === "quantitativos";
+  document.getElementById("painelQuant").style.display = quant ? "block" : "none";
+  const vazio = document.getElementById("vazio");
+  const aviso = document.getElementById("avisoAba"); aviso.innerHTML = "";
+  let semDados = !quant && id !== "implantacao" && !grupos[id] && !["estrutura"].includes(id);
+  if (id === "implantacao" && !grupos.implantacao) semDados = true;
+  if (id === "estrutura" && grupos.arquitetura) aviso.innerHTML = `<div class="aviso">Paredes e lajes vindas do IFC de arquitetura. Fôrmas, telas e fundação entram quando os DWG/DXF da estrutura (P05–P33, MF2186) forem processados.</div>`;
+  if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${estado.implantacao.aviso}</div>`;
+  vazio.style.display = semDados ? "grid" : "none";
+  vazio.innerHTML = semDados ? `<div><b>Sem dados processados para ${ABAS.find(a=>a.id===id).nome}.</b><br>Envie os arquivos do projetista em Arquivos e rode o processamento.</div>` : "";
+  document.getElementById("btPortas").style.display = id === "arquitetura" ? "" : "none";
+  montarCategorias();
+  aplicarVisibilidade();
+  listarApontamentos();
+  if (quant) mostrarQuantitativos();
+  vistaGeral();
+}
+
+// ------------------------------------------------------------------ pavimentos e corte
+const selPav = document.getElementById("selPav");
+function montarPavimentos() {
+  selPav.innerHTML = `<option value="-1">Todos os pavimentos</option>` +
+    estado.pavimentos.map((p, i) => `<option value="${i}">${p.nome} (+${fmt(p.elevacao)})</option>`).join("");
+}
+selPav.onchange = () => { estado.pav = +selPav.value; aplicarVisibilidade(); };
+const btCorte = document.getElementById("btCorte");
+btCorte.onclick = () => { estado.corte = !estado.corte; btCorte.classList.toggle("on", estado.corte);
+  if (estado.corte && estado.pav < 0) { estado.pav = 1; selPav.value = "1"; } aplicarVisibilidade(); };
+
+// portas: abrir/fechar (gira a camada de portas em torno da dobradiça de cada elemento — simplificado por elemento)
+document.getElementById("btPortas").onclick = (e) => {
+  estado.portasAbertas = !estado.portasAbertas;
+  e.target.textContent = estado.portasAbertas ? "Portas fechadas" : "Portas abertas";
+  e.target.classList.toggle("on", estado.portasAbertas);
+  (grupos.arquitetura?.children || []).filter(m => m.userData.categoria === "porta").forEach(m => { m.material.opacity = estado.portasAbertas ? 0.15 : 1; m.material.transparent = estado.portasAbertas; });
+};
+
+// ------------------------------------------------------------------ implantação
+function montarImplantacao(imp) {
+  const g = new THREE.Group(); g.name = "implantacao";
+  const o = imp.origem;
+  const P = (E, N, z) => new THREE.Vector3(E - o.E, z - o.cota, -(N - o.N));
+  if (imp.terreno) {
+    const pts = imp.terreno.pontos.map(p => P(p[0], p[1], p[2]));
+    const gp = new THREE.BufferGeometry().setFromPoints(pts);
+    const pm = new THREE.Points(gp, new THREE.PointsMaterial({ color:"#7a5c3a", size:0.5 }));
+    pm.userData = { categoria:"terreno (pontos)", cor:"#7a5c3a" }; g.add(pm);
+    for (const c of imp.terreno.curvas) {
+      const geo = new THREE.BufferGeometry().setFromPoints(c.pontos.map(p => P(p[0], p[1], c.cota)));
+      const ln = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: Math.round(c.cota*2)%2 ? "#a0886a" : "#c9b79c" }));
+      ln.userData = { categoria:"curvas de nível", cor:"#a0886a", nome:`Curva ${fmt(c.cota)}` }; g.add(ln);
+    }
+  }
+  const bloco = grupos.arquitetura;
+  for (const t of imp.torres) {
+    const pos = P(t.E, t.N, t.cota_arquitetura);
+    let obj;
+    if (bloco) { obj = bloco.clone(true); obj.visible = true; obj.children.forEach(m => { m.visible = true; m.material = m.material.clone(); m.material.clippingPlanes = []; }); }
+    else obj = new THREE.Mesh(new THREE.BoxGeometry(20, 33, 12).translate(0, 16.5, 0), material("#e8e4dc"));
+    obj.position.copy(pos); obj.rotation.y = THREE.MathUtils.degToRad(t.angulo || 0);
+    obj.userData = { categoria:"torres", cor:"#e8e4dc", nome:`Bloco ${t.bloco}` };
+    g.add(obj);
+    // platô: cota bruta = piso − 0,40
+    const pl = new THREE.Mesh(new THREE.BoxGeometry(26, 0.4, 18), new THREE.MeshStandardMaterial({ color:"#cbbf9f", roughness:1 }));
+    pl.position.copy(P(t.E, t.N, t.cota_terraplanagem - 0.2)); pl.rotation.y = obj.rotation.y;
+    pl.userData = { categoria:"platôs", cor:"#cbbf9f", nome:`Platô bloco ${t.bloco} (terraplanagem ${fmt(t.cota_terraplanagem)})` };
+    g.add(pl);
+  }
+  for (const l of imp.lazer || []) {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(10, 0.3, 8), new THREE.MeshStandardMaterial({ color:"#7fb77e" }));
+    m.position.copy(P(l.E, l.N, l.cota_arquitetura)); m.userData = { categoria:"lazer", cor:"#7fb77e", nome:l.nome }; g.add(m);
+  }
+  return g;
+}
+
+// ------------------------------------------------------------------ etiquetas (pílulas, tamanho fixo na tela)
+const etiquetasEl = document.getElementById("etiquetas");
+let etiquetas = [];
+function desenharEtiquetas() {
+  etiquetasEl.innerHTML = ""; etiquetas = [];
+  if (estado.aba === "implantacao" && estado.implantacao) {
+    const o = estado.implantacao.origem;
+    const itens = [...estado.implantacao.torres.map(t => ({ ...t, nome:`Bloco ${t.bloco}` })), ...(estado.implantacao.lazer || [])];
+    for (const t of itens) {
+      const dif = (t.cota_arquitetura - t.cota_terraplanagem);
+      const g = Math.abs(dif) <= .005 ? null : Math.abs(dif) <= .05 ? "baixa" : Math.abs(dif) <= .15 ? "média" : "alta";
+      addEtiqueta(new THREE.Vector3(t.E - o.E, t.cota_arquitetura - o.cota + (t.bloco ? 36 : 2), -(t.N - o.N)),
+        `${t.nome}: ${g ? (dif*100 >= 0 ? "+" : "") + fmt(dif*100, 0) + " cm" : "ok"}`, g ? COR_GRAV[g] : "#27ae60");
+    }
+  }
+}
+function addEtiqueta(pos, texto, cor) {
+  const d = document.createElement("div"); d.className = "etiqueta";
+  d.innerHTML = `<span class="b" style="background:${cor}"></span>${texto}`;
+  etiquetasEl.appendChild(d); etiquetas.push({ pos, d });
+}
+function atualizarEtiquetas() {
+  const w = el.clientWidth, h = el.clientHeight, v = new THREE.Vector3();
+  for (const e of etiquetas) {
+    v.copy(e.pos).project(camera);
+    const vis = v.z < 1 && Math.abs(v.x) < 1.1 && Math.abs(v.y) < 1.1;
+    e.d.style.display = vis ? "flex" : "none";
+    if (vis) { e.d.style.left = (v.x*.5+.5)*w + "px"; e.d.style.top = (-v.y*.5+.5)*h + "px"; }
+  }
+}
+
+// ------------------------------------------------------------------ apontamentos
+const marcador = new THREE.Mesh(new THREE.SphereGeometry(0.09, 20, 12), new THREE.MeshBasicMaterial({ color:"#eb5757", depthTest:false, transparent:true, opacity:.9 }));
+marcador.renderOrder = 999; marcador.visible = false; cena.add(marcador);
+["fTexto","fGrav","fSit","fAba"].forEach(id => document.getElementById(id).addEventListener("input", listarApontamentos));
+function listarApontamentos() {
+  const t = document.getElementById("fTexto").value.toLowerCase(), g = document.getElementById("fGrav").value,
+        s = document.getElementById("fSit").value, so = document.getElementById("fAba").checked;
+  const lista = estado.apontamentos.filter(a => (!g || a.gravidade === g) && (!s || a.situacao === s) &&
+    (!so || estado.aba === "quantitativos" || a.aba === estado.aba || (estado.aba === "estrutura" && /parede|laje/.test(a.regra))) &&
+    (!t || (a.id + " " + a.descricao + " " + a.pavimento + " " + a.disciplinas.join(" ")).toLowerCase().includes(t)));
+  document.getElementById("contApt").textContent = `(${lista.length})`;
+  document.getElementById("lista").innerHTML = lista.map(a => `
+    <div class="apt" data-id="${a.id}">
+      <div class="topo"><span class="id">${a.id}</span><span class="tag g-${a.gravidade}">${a.gravidade}</span></div>
+      <div class="desc">${a.descricao}</div>
+      <div class="meta">${a.disciplinas.join(" × ")} · ${a.pavimento} · <span class="s-${a.situacao.replace(" ", ".")}">${a.situacao}</span></div>
+      <div class="meta">${a.E != null ? `E ${fmt(a.E,3)} · N ${fmt(a.N,3)} · cota ${fmt(a.cota,3)}` : ""}</div>
+    </div>`).join("") || `<div class="apt" style="cursor:default;color:var(--sub)">Nenhum apontamento.</div>`;
+  document.querySelectorAll(".apt[data-id]").forEach(d => d.onclick = () => irPara(estado.apontamentos.find(a => a.id === d.dataset.id)));
+}
+function irPara(a) {
+  if (!a) return;
+  if (a.aba !== estado.aba && estado.aba !== "estrutura") trocarAba(a.aba);
+  const alvo = new THREE.Vector3().fromArray(a.cena);
+  const i = estado.pavimentos.findIndex(p => p.nome === a.pavimento);
+  if (i >= 0 && estado.aba !== "implantacao") { estado.pav = i; selPav.value = String(i); aplicarVisibilidade(); }
+  marcador.position.copy(alvo); marcador.material.color.set(COR_GRAV[a.gravidade] || "#eb5757"); marcador.visible = true;
+  const dist = estado.aba === "implantacao" ? 60 : 6;
+  animarCamera(alvo.clone().add(new THREE.Vector3(dist*.7, dist*.6, dist*.7)), alvo);
+}
+let anim = null;
+function animarCamera(pos, alvo) {
+  anim = { p0:camera.position.clone(), t0:controles.target.clone(), p1:pos, t1:alvo, t:0 };
+}
+
+// ------------------------------------------------------------------ quantitativos
+function mostrarQuantitativos() {
+  const q = estado.quant, box = document.getElementById("painelQuant");
+  if (!q) { box.innerHTML = "<p>Sem quantitativos processados.</p>"; return; }
+  const nomes = { estrutura:"Estrutura (concreto, fôrma)", hidrossanitaria:"Hidrossanitária", eletrica:"Elétrica" };
+  const arq = { estrutura:"Estrutura", hidrossanitaria:"Hidrossanitaria", eletrica:"Eletrica" };
+  box.innerHTML = `<h2 style="color:var(--azul);margin-top:0">Quantitativos — por torre e ${q.num_torres} torres</h2>` +
+    Object.entries(q.disciplinas).map(([d, linhas]) => `
+      <h3>${nomes[d] || d} <a class="btn" style="font-size:12px;margin-left:8px" href="${DADOS}Quantitativos_${arq[d] || d}_QD24.xlsx" download>Baixar xlsx</a></h3>
+      <table><tr><th>Grupo</th><th>Item</th><th>Un.</th><th style="text-align:right">Por torre</th><th style="text-align:right">${q.num_torres} torres</th></tr>
+      ${linhas.map(l => `<tr><td>${l.grupo}</td><td>${l.item}</td><td>${l.unidade}</td><td class="num">${fmt(l.por_torre)}</td><td class="num">${fmt(l.por_torre * q.num_torres)}</td></tr>`).join("")}
+      </table>`).join("");
+}
+
+// ------------------------------------------------------------------ hover, medir, área
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(), info = document.getElementById("info");
+function intersecao(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  mouse.set(((ev.clientX - r.left)/r.width)*2-1, -((ev.clientY - r.top)/r.height)*2+1);
+  ray.setFromCamera(mouse, camera);
+  const alvos = [];
+  cena.traverse(o => { if ((o.isMesh || o.isInstancedMesh) && o !== chao && o !== marcador && o.visible && visivelAteRaiz(o) && !o.userData.medida) alvos.push(o); });
+  // o raycast ignora o que está cortado pelo plano de corte
+  return ray.intersectObjects(alvos, false).find(h => planoCorte.distanceToPoint(h.point) >= -1e-4) || null;
+}
+function visivelAteRaiz(o) { while (o) { if (!o.visible) return false; o = o.parent; } return true; }
+function nomeDoElemento(h) {
+  const c = h.object.userData; const els = c.elementos || [];
+  if (h.object.isInstancedMesh && els[h.instanceId]) return els[h.instanceId][2];
+  for (const e of els) if (h.faceIndex >= e[0] && h.faceIndex < e[0] + e[1]) return e[2];
+  return c.nome || "";
+}
+renderer.domElement.addEventListener("pointermove", (ev) => {
+  if (estado.ferramenta) return;
+  const h = intersecao(ev);
+  if (!h) { info.style.display = "none"; return; }
+  const c = h.object.userData;
+  const n = h.object.parent?.userData?.nome || nomeDoElemento(h);
+  info.innerHTML = `<b>${n || c.categoria}</b><br>${c.categoria || ""}${c.pavimento ? " · " + c.pavimento : ""}<br>y ${fmt(h.point.y, 2)} m`;
+  info.style.display = "block"; info.style.left = (ev.offsetX + 14) + "px"; info.style.top = (ev.offsetY + 14) + "px";
+});
+renderer.domElement.addEventListener("pointerleave", () => info.style.display = "none");
+
+const medidaEl = document.getElementById("medida");
+let pontosMedida = [], objsMedida = [];
+function limparMedida() { objsMedida.forEach(o => cena.remove(o)); objsMedida = []; pontosMedida = []; medidaEl.style.display = "none"; }
+function ferramenta(nome, bt) {
+  const ativa = estado.ferramenta !== nome;
+  estado.ferramenta = ativa ? nome : null; limparMedida();
+  document.getElementById("btMedir").classList.toggle("on", estado.ferramenta === "medir");
+  document.getElementById("btArea").classList.toggle("on", estado.ferramenta === "area");
+  controles.enabled = true;
+}
+document.getElementById("btMedir").onclick = () => ferramenta("medir");
+document.getElementById("btArea").onclick = () => ferramenta("area");
+let downPos = null;
+renderer.domElement.addEventListener("pointerdown", (ev) => downPos = [ev.clientX, ev.clientY]);
+renderer.domElement.addEventListener("pointerup", (ev) => {
+  if (!estado.ferramenta || !downPos || Math.hypot(ev.clientX - downPos[0], ev.clientY - downPos[1]) > 4) return;
+  const h = intersecao(ev); if (!h) return;
+  if (estado.ferramenta === "medir" && pontosMedida.length === 2) limparMedida();
+  pontosMedida.push(h.point.clone());
+  const s = new THREE.Mesh(new THREE.SphereGeometry(0.06, 12, 8), new THREE.MeshBasicMaterial({ color:"#1f2a44", depthTest:false }));
+  s.position.copy(h.point); s.renderOrder = 998; s.userData.medida = true; cena.add(s); objsMedida.push(s);
+  if (pontosMedida.length > 1) {
+    const ln = new THREE.Line(new THREE.BufferGeometry().setFromPoints(estado.ferramenta === "area" ? [...pontosMedida, pontosMedida[0]] : pontosMedida),
+      new THREE.LineBasicMaterial({ color:"#1f2a44", depthTest:false }));
+    ln.renderOrder = 997; ln.userData.medida = true; cena.add(ln); objsMedida.push(ln);
+  }
+  medidaEl.style.display = "block";
+  if (estado.ferramenta === "medir") {
+    if (pontosMedida.length === 2) {
+      const [a, b] = pontosMedida;
+      medidaEl.textContent = `Distância ${fmt(a.distanceTo(b), 3)} m · Δh ${fmt(Math.abs(b.y - a.y), 3)} m`;
+    } else medidaEl.textContent = "Clique no segundo ponto";
+  } else {
+    let A = 0; const p = pontosMedida; // área projetada no plano horizontal (x, z)
+    for (let i = 0; i < p.length; i++) { const j = (i + 1) % p.length; A += p[i].x * p[j].z - p[j].x * p[i].z; }
+    medidaEl.textContent = `Área ${fmt(Math.abs(A) / 2, 2)} m² (${p.length} vértices)`;
+  }
+});
+window.addEventListener("keydown", (e) => { if (e.key === "Escape") { estado.ferramenta = null; limparMedida(); document.querySelectorAll(".ferramentas .on").forEach(b => { if (b.id !== "btCorte") b.classList.remove("on"); }); } });
+
+// ------------------------------------------------------------------ câmera
+function vistaGeral() {
+  const box = new THREE.Box3();
+  const alvo = estado.aba === "implantacao" ? grupos.implantacao : (grupos[estado.aba] || grupos.arquitetura);
+  if (!alvo) return;
+  if (estado.aba === "implantacao") alvo.children.filter(o => o.userData.categoria === "torres").forEach(o => box.expandByObject(o));
+  else box.setFromObject(alvo);
+  if (box.isEmpty()) return;
+  const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() * 0.85;
+  animarCamera(c.clone().add(new THREE.Vector3(r, r * 0.8, r)), c);
+}
+document.getElementById("btVista").onclick = vistaGeral;
+
+function redimensionar() {
+  const w = el.clientWidth, h = el.clientHeight;
+  renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+window.addEventListener("resize", redimensionar);
+
+function loop() {
+  requestAnimationFrame(loop);
+  if (anim) {
+    anim.t = Math.min(1, anim.t + 0.05); const k = 1 - Math.pow(1 - anim.t, 3);
+    camera.position.lerpVectors(anim.p0, anim.p1, k); controles.target.lerpVectors(anim.t0, anim.t1, k);
+    if (anim.t >= 1) anim = null;
+  }
+  controles.update();
+  renderer.render(cena, camera);
+  atualizarEtiquetas();
+}
+
+// ------------------------------------------------------------------ início
+(async function iniciar() {
+  if (window.self !== window.top) document.querySelector(".marca").style.display = "none"; // dentro do sistema
+  redimensionar(); loop();
+  const st = document.getElementById("status");
+  try { const r = await json(DADOS + "resumo.json"); document.getElementById("nomeEmp").textContent = "· " + r.empreendimento + (r.exemplo ? " (dados de exemplo)" : ""); } catch (e) {}
+  for (const d of ["arquitetura", "hidrossanitaria", "eletrica", "climatizacao"]) {
+    st.textContent = "Carregando " + d + "…";
+    const g = await carregarDisciplina(d);
+    if (g) { g.visible = false; grupos[d] = g; cena.add(g); }
+  }
+  try { estado.implantacao = await json(DADOS + "implantacao.json"); grupos.implantacao = montarImplantacao(estado.implantacao); cena.add(grupos.implantacao); } catch (e) {}
+  try { estado.apontamentos = await json(APT_URL); } catch (e) {}
+  try { estado.quant = await json(DADOS + "quantitativos.json"); } catch (e) {}
+  montarPavimentos();
+  st.textContent = `${estado.apontamentos.length} apontamentos · arraste para girar, botão direito para mover`;
+  const ini = params.get("aba") || "arquitetura";
+  trocarAba(ABAS.some(a => a.id === ini) ? ini : "arquitetura");
+  const apt = params.get("apontamento");
+  if (apt) irPara(estado.apontamentos.find(a => a.id === apt));
+  window.__pronto = true;
+})();
+</script>
+</body>
+</html>

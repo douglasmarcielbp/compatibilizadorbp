@@ -1,0 +1,95 @@
+import math
+
+import numpy as np
+import pytest
+
+from pipeline import coordenadas as co
+from pipeline import diametros as di
+from pipeline import regras
+from pipeline.ifc_leitor import Elemento
+
+PAVS = [{"nome": "Térreo", "elevacao": 0.10}, {"nome": "2º Pav (Tipo)", "elevacao": 2.80},
+        {"nome": "3º Pav", "elevacao": 5.50}, {"nome": "Cobertura", "elevacao": 32.50}]
+
+
+def test_ifc_para_cena_e_volta():
+    c = (-1.1229, 0.2713)
+    p = np.array([[1.0, 2.0, 3.0]])
+    cena = co.ifc_para_cena(p, c)
+    assert np.allclose(cena, [[1.0 + 1.1229, 3.0, -(2.0 - 0.2713)]])
+    assert np.allclose(co.cena_para_ifc(cena, c), p)
+
+
+def test_matriz_column_major():
+    m = np.eye(4)
+    m[:3, 3] = [5, 6, 7]
+    plano = m.T.reshape(-1)  # como o ifcopenshell entrega
+    assert np.allclose(co.matriz_ifcopenshell(plano), m)
+
+
+def test_local_para_utm_rotacao():
+    torre = {"E": 1000.0, "N": 2000.0, "angulo": 90, "cota_arquitetura": 1160.0}
+    p = co.local_para_utm(np.array([[1.0, 0.0, 2.8]]), (0.0, 0.0), torre)[0]
+    assert p == pytest.approx([1000.0, 2001.0, 1162.8])
+
+
+def test_pavimento_por_cota():
+    assert co.pavimento_por_cota(0.5, PAVS) == "Térreo"
+    assert co.pavimento_por_cota(2.75, PAVS) == "2º Pav (Tipo)"  # dentro da laje do piso
+    assert co.pavimento_por_cota(4.0, PAVS) == "2º Pav (Tipo)"
+    assert co.pavimento_por_cota(33, PAVS) == "Cobertura"
+
+
+def test_diametros():
+    area = math.pi / 4 * (0.100 * 3.28084) ** 2
+    assert di.diametro_hidro(area) == 100
+    assert di.diametro_eletrica(math.pi / 4 * 0.025 ** 2) == 25
+    assert di.corrigir_pead(111) == 110
+
+
+def _caixa(x0, y0, z0, x1, y1, z1, nome="sol"):
+    import trimesh
+    m = trimesh.creation.box(bounds=[[x0, y0, z0], [x1, y1, z1]])
+    return Elemento(guid=nome, classe="IfcWall", nome=nome, categoria="parede",
+                    verts=np.asarray(m.vertices), faces=np.asarray(m.faces))
+
+
+def _tubo(p0, p1, d=25, nome="t"):
+    e = Elemento(guid=nome, classe="IfcPipeSegment", nome=nome, categoria="tubo",
+                 verts=np.array([p0, p1], float), faces=np.zeros((0, 3), int), diametro_mm=d)
+    e.eixo = np.array([p0, p1], float)
+    return e
+
+
+def test_furo_e_embutido_em_parede():
+    parede = _caixa(-0.05, -3, 0, 0.05, 3, 2.6, "parede")
+    atravessa = _tubo([-1, 0, 1], [1, 0, 1], nome="atravessa")
+    embutido = _tubo([0, -2, 0.1], [0, -2, 1.2], nome="embutido")
+    longe = _tubo([2, 0, 1], [3, 0, 1], nome="longe")
+    res = regras.segmentos_x_solidos([atravessa, embutido, longe], [parede], "Hidrossanitária", "parede")
+    por = {r.elementos[0]: r.regra for r in res}
+    assert por == {"atravessa": "furo_parede", "embutido": "embutido_parede"}
+
+
+def test_nao_usar_e_ignorado():
+    parede = _caixa(-0.05, -3, 0, 0.05, 3, 2.6)
+    t = _tubo([-1, 0, 1], [1, 0, 1], nome="AF NãoUsar")
+    assert regras.segmentos_x_solidos([t], [parede], "Hidrossanitária", "parede") == []
+
+
+def test_distancia_segmentos_e_colisao():
+    d, _ = regras.distancia_segmentos(np.array([[0, -1, 0], [0, 1, 0]], float), np.array([[-1, 0, 0.1], [1, 0, 0.1]], float))
+    assert d == pytest.approx(0.1)
+    a = _tubo([0, -1, 0], [0, 1, 0], 25, "ele")
+    b = _tubo([-1, 0, 0.02], [1, 0, 0.02], 25, "hid")
+    r = regras.segmentos_x_segmentos([a], [b], "Elétrica", "Hidrossanitária", 0.02)
+    assert len(r) == 1 and r[0].gravidade == "alta"
+    c = _tubo([-1, 0, 0.5], [1, 0, 0.5], 25, "longe")
+    assert regras.segmentos_x_segmentos([a], [c], "Elétrica", "Hidrossanitária", 0.02) == []
+
+
+def test_diferenca_cotas():
+    itens = [{"nome": "Bloco 01", "E": 0, "N": 0, "cota_arquitetura": 1160.6, "cota_terraplanagem": 1160.6},
+             {"nome": "Bloco 02", "E": 0, "N": 0, "cota_arquitetura": 1161.0, "cota_terraplanagem": 1160.75}]
+    r = regras.diferenca_cotas(itens, {"leve": 0.05, "media": 0.15})
+    assert len(r) == 1 and r[0].gravidade == "alta" and "+25 cm" in r[0].descricao

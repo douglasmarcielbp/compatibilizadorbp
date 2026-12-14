@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compatibilizador BP — Entrar</title><link rel="stylesheet" href="/web/estilo.css"><link rel="icon" href="/web/marca.svg"></head>
+<body style="display:grid;place-items:center;min-height:100vh">
+<form class="painel" style="width:320px" onsubmit="entrar(event)">
+  <div class="marca" style="padding:0 0 14px"><img src="/web/marca.svg" alt="BP" style="width:32px"><div>Compatibilizador<small>BP Incorporadora</small></div></div>
+  <label class="sub">Senha</label>
+  <input type="password" id="senha" style="width:100%;margin:6px 0 12px" autofocus>
+  <button style="width:100%">Entrar</button>
+  <p id="erro" style="color:var(--alta)"></p>
+</form>
+<script>
+async function entrar(e) {
+  e.preventDefault();
+  const r = await fetch("/api/login", { method:"POST", headers:{ "Content-Type":"application/json" }, body:JSON.stringify({ senha:document.getElementById("senha").value }) });
+  if (r.ok) location.href = "/"; else document.getElementById("erro").textContent = "Senha incorreta.";
+}
+</script></body></html>

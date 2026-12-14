@@ -1,0 +1,119 @@
+{
+ "num_torres": 7,
+ "disciplinas": {
+  "estrutura": [
+   {
+    "grupo": "Concreto",
+    "item": "Lajes",
+    "unidade": "m³",
+    "por_torre": 312.0
+   },
+   {
+    "grupo": "Fôrma",
+    "item": "Lajes",
+    "unidade": "m²",
+    "por_torre": 3120.0
+   },
+   {
+    "grupo": "Concreto",
+    "item": "Paredes de concreto",
+    "unidade": "m³",
+    "por_torre": 336.96
+   },
+   {
+    "grupo": "Fôrma",
+    "item": "Paredes de concreto",
+    "unidade": "m²",
+    "por_torre": 6789.12
+   }
+  ],
+  "hidrossanitaria": [
+   {
+    "grupo": "Tubos — esgoto",
+    "item": "PVC Ø40 mm",
+    "unidade": "m",
+    "por_torre": 20.9
+   },
+   {
+    "grupo": "Tubos — esgoto",
+    "item": "PVC Ø100 mm",
+    "unidade": "m",
+    "por_torre": 34.0
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PVC Ø25 mm",
+    "unidade": "m",
+    "por_torre": 54.56
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PVC Ø50 mm",
+    "unidade": "m",
+    "por_torre": 34.0
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Joelho 90 25",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "Registro de gaveta 25",
+    "unidade": "un",
+    "por_torre": 11
+   }
+  ],
+  "eletrica": [
+   {
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "Eletrocalha",
+    "unidade": "m",
+    "por_torre": 8.0
+   },
+   {
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "Eletroduto PVC Ø25 mm",
+    "unidade": "m",
+    "por_torre": 101.75
+   },
+   {
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "Eletroduto PVC Ø32 mm",
+    "unidade": "m",
+    "por_torre": 44.0
+   },
+   {
+    "grupo": "Pontos e quadros",
+    "item": "comando",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Pontos e quadros",
+    "item": "quadro",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Pontos e quadros",
+    "item": "tomada",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Pontos e quadros",
+    "item": "tomada 20A",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Indicadores",
+    "item": "Eletroduto embutido na laje",
+    "unidade": "m",
+    "por_torre": 132.56
+   }
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "empreendimento": "QD24 Querência",
+  "codigo": "qd24",
+  "descricao": "Royal / Gran Caribe, GA 018 — Águas Lindas de Goiás",
+  "sistema_construtivo": "Paredes de concreto moldadas no local (parede-laje); fundação em radier com estacas",
+  "num_torres": 7,
+  "piso_a_piso": 2.70,
+  "cota_referencia": 1160.0,
+  "centro_local_ifc": [-1.1229, 0.2713],
+  "pavimentos": [
+    {"nome": "Térreo", "elevacao": 0.10},
+    {"nome": "2º Pav (Tipo)", "elevacao": 2.80},
+    {"nome": "3º Pav", "elevacao": 5.50},
+    {"nome": "4º Pav", "elevacao": 8.20},
+    {"nome": "5º Pav", "elevacao": 10.90},
+    {"nome": "6º Pav", "elevacao": 13.60},
+    {"nome": "7º Pav", "elevacao": 16.30},
+    {"nome": "8º Pav", "elevacao": 19.00},
+    {"nome": "9º Pav", "elevacao": 21.70},
+    {"nome": "10º Pav", "elevacao": 24.40},
+    {"nome": "11º Pav", "elevacao": 27.10},
+    {"nome": "12º Pav", "elevacao": 29.80},
+    {"nome": "Cobertura", "elevacao": 32.50}
+  ],
+  "corte_altura": 1.20,
+  "tolerancias": {
+    "cota_terraplanagem_arquitetura": {"leve": 0.05, "media": 0.15},
+    "folga_prumadas": 0.03,
+    "folga_ele_hid": 0.02,
+    "embutido_min_comprimento": 0.30
+  },
+  "correcoes_cota_dxf": {
+    "_comentario": "Erros de digitação de cota no DXF de terraplanagem: valor lido -> valor correto",
+    "116.20": 1161.20
+  },
+  "arquivos": {
+    "arquitetura": "entrada/P02_P03_P04_P05_CAR_ARQ_PL_EDI_R00.ifc",
+    "hidrossanitaria": "entrada/BP-MOD-HDS-12PAV-GOIÁS - FED_02.ifc",
+    "eletrica": "entrada/PRESS134-MOD-FED-ELE-BLOCO 12PAV_GO_BP_02.ifc",
+    "terraplanagem": "entrada/terraplanagem.dxf"
+  },
+  "unidade_area_hidro": "pes2"
+}

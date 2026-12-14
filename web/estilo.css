@@ -1,0 +1,46 @@
+/* Identidade visual BP: IBM Plex, interface clara e sóbria, botões em azul-marinho.
+   Substitua web/marca.svg pelo logo oficial da BP. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap");
+:root { --azul:#1f2a44; --azul2:#2e3c5e; --fundo:#f6f7f9; --borda:#dde1e7; --texto:#1c2230; --sub:#5d6778;
+        --baixa:#2d9cdb; --media:#c9a227; --alta:#eb5757; --critica:#9b1c1c; --ok:#27ae60; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"IBM Plex Sans",system-ui,sans-serif; color:var(--texto); background:var(--fundo); font-size:14px; }
+.app { display:grid; grid-template-columns:220px 1fr; min-height:100vh; }
+.lateral { background:#fff; border-right:1px solid var(--borda); padding:16px 12px; display:flex; flex-direction:column; gap:4px; position:sticky; top:0; height:100vh; }
+.marca { display:flex; align-items:center; gap:10px; padding:4px 8px 18px; font-weight:600; color:var(--azul); }
+.marca img { width:32px; height:32px; }
+.marca small { display:block; font-weight:400; color:var(--sub); font-size:12px; }
+.lateral a { padding:9px 10px; border-radius:6px; color:var(--texto); text-decoration:none; }
+.lateral a:hover { background:var(--fundo); }
+.lateral a.ativo { background:var(--azul); color:#fff; }
+.conteudo { padding:24px 32px; min-width:0; }
+.conteudo.cheio { padding:0; }
+h1 { font-size:22px; margin:0 0 18px; color:var(--azul); font-weight:600; }
+h2 { font-size:16px; margin:22px 0 10px; color:var(--azul); font-weight:600; }
+.cartoes { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:12px; }
+.cartao { background:#fff; border:1px solid var(--borda); border-radius:8px; padding:14px 16px; }
+.cartao .n { font-size:28px; font-weight:600; color:var(--azul); }
+.cartao .r { color:var(--sub); font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+.painel { background:#fff; border:1px solid var(--borda); border-radius:8px; padding:16px; margin-bottom:16px; }
+table { border-collapse:collapse; width:100%; background:#fff; }
+th { text-align:left; font-weight:500; color:#fff; background:var(--azul); padding:8px 10px; font-size:13px; position:sticky; top:0; }
+td { padding:8px 10px; border-bottom:1px solid var(--borda); vertical-align:top; }
+td.num { text-align:right; font-family:"IBM Plex Mono",monospace; }
+button, .btn { font:inherit; padding:8px 14px; border-radius:6px; border:1px solid var(--azul); background:var(--azul); color:#fff; cursor:pointer; text-decoration:none; display:inline-block; }
+button.sec, .btn.sec { background:#fff; color:var(--azul); }
+button:disabled { opacity:.5; cursor:default; }
+input, select, textarea { font:inherit; padding:7px 9px; border:1px solid var(--borda); border-radius:6px; background:#fff; color:var(--texto); }
+textarea { width:100%; min-height:340px; font-family:"IBM Plex Mono",monospace; font-size:12px; }
+.tag { font-size:11px; padding:2px 8px; border-radius:10px; color:#fff; white-space:nowrap; }
+.g-baixa { background:var(--baixa); } .g-média { background:var(--media); } .g-alta { background:var(--alta); } .g-crítica { background:var(--critica); }
+.a-vencido { color:var(--alta); font-weight:600; } .a-a.vencer { color:var(--media); font-weight:600; } .a-válido { color:var(--ok); }
+.soltar { border:2px dashed var(--borda); border-radius:10px; padding:36px; text-align:center; color:var(--sub); background:#fff; transition:.15s; }
+.soltar.sobre { border-color:var(--azul); background:#eef1f7; color:var(--azul); }
+.linha { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+.log { background:#0f1626; color:#cfd6e4; font-family:"IBM Plex Mono",monospace; font-size:12px; padding:10px; border-radius:6px; max-height:220px; overflow:auto; white-space:pre-wrap; }
+.aviso { background:#fff8e1; border:1px solid #f2d27a; padding:10px 12px; border-radius:6px; margin-bottom:12px; }
+.sub { color:var(--sub); font-size:12px; }
+iframe.modelo { border:0; width:100%; height:100vh; display:block; }
+.barra { height:10px; background:#eef0f3; border-radius:5px; overflow:hidden; }
+.barra > span { display:block; height:100%; background:var(--azul); }
+.abas-cfg { display:flex; gap:6px; margin-bottom:10px; }

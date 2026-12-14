@@ -1,0 +1,20 @@
+{
+ "empreendimento": "QD24 Querência",
+ "exemplo": true,
+ "disciplinas": {
+  "arquitetura": 157,
+  "hidrossanitaria": 58,
+  "eletrica": 89
+ },
+ "gerado_em": "2026-12-14 13:57",
+ "apontamentos": 110,
+ "por_regra": {
+  "furo_parede": 11,
+  "embutido_parede": 22,
+  "furo_laje": 26,
+  "folga_prumadas": 1,
+  "cruzamento_laje": 11,
+  "ele_x_hid": 33,
+  "cota_terraplanagem": 6
+ }
+}

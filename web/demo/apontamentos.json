@@ -1,0 +1,3394 @@
+[
+ {
+  "id": "A001",
+  "chave": "b5bb80125a52",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1163.9,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   3.3,
+   2.5
+  ],
+  "descricao": "AF ramal 2º Pav (Tipo) Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "17ktaWc_9Q_OHI2EGqH3GC",
+   "1p_J83iNPI2fgI47fdW1ej"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A002",
+  "chave": "47ef479e808e",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1163.985,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   3.385,
+   -0.0
+  ],
+  "descricao": "AF ponto 2º Pav (Tipo) Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3S5asjKWbHNPk14Ep$iadw",
+   "2VxXkvTYXQbQVd0fJFDG0R"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A003",
+  "chave": "5eb35e0135a7",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "3º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1166.665,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   6.065,
+   -0.0
+  ],
+  "descricao": "AF ponto 3º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "27vcChqGjQlguiQaxM2GFd",
+   "0oj6dG9mPTUv323DzmjB5e"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A004",
+  "chave": "2d4fc0391820",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "3º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1166.6,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   6.0,
+   2.5
+  ],
+  "descricao": "AF ramal 3º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1$Vyl1AWbPqvD_fhRZX4oe",
+   "14R3feS7XU1vOOiPc5VVgQ"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A005",
+  "chave": "ebddb48cefc7",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "4º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1169.3,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   8.7,
+   2.5
+  ],
+  "descricao": "AF ramal 4º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2wg67uvYfM8fb6CGao365S",
+   "3iF9FXlDDJMPkcQj2v_OUq"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A006",
+  "chave": "b3c3fadef5dc",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "4º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1169.365,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   8.765,
+   -0.0
+  ],
+  "descricao": "AF ponto 4º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1WUDiTnX1NdBVGdnVOiF59",
+   "17yzl5d49Np8D2e32GVpdt"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A007",
+  "chave": "528ad1436dc6",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "5º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1172.0,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   11.4,
+   2.5
+  ],
+  "descricao": "AF ramal 5º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "19ItHe0j9MEu6kst3PuXKY",
+   "2mPZqmi7XNVA$OjbwVwzxd"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A008",
+  "chave": "5e43fabd28b7",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "5º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1172.065,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   11.465,
+   -0.0
+  ],
+  "descricao": "AF ponto 5º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0A9jpHjgfMheuvwVF58$dm",
+   "3oP7FMGYXSs9viugEfyJCJ"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A009",
+  "chave": "9f7eb82f7eca",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "6º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1174.7,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   14.1,
+   2.5
+  ],
+  "descricao": "AF ramal 6º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1Qhix6Q0bPWPr4bR0g7y4P",
+   "1hD$BtfxrMvgIunHydxGAf"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A010",
+  "chave": "cc4842b862a3",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "6º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1174.785,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   14.185,
+   -0.0
+  ],
+  "descricao": "AF ponto 6º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1FkN3kmmvTyu6mB5VrEmYw",
+   "19ycxFIwjVv9G1trB1uWAa"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A011",
+  "chave": "0fdc63fede86",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "7º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1177.4,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   16.8,
+   2.5
+  ],
+  "descricao": "AF ramal 7º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "01hn__rbvHhwMNxVwm$eRr",
+   "2by$Tc3VrOG9xeF7MTEV25"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A012",
+  "chave": "f3e2f7e23c4e",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "7º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1177.485,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   16.885,
+   -0.0
+  ],
+  "descricao": "AF ponto 7º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "359ozLU7zVP9ULNVnQcO_P",
+   "2PwpqKPtjS0Ou35UwdY$OX"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A013",
+  "chave": "b3c60e22c6ad",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "8º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1180.1,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   19.5,
+   2.5
+  ],
+  "descricao": "AF ramal 8º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1KujAvi9jMbfXPSVRzEJrJ",
+   "1BEvSLB8vK9OEtIfVqFN9j"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A014",
+  "chave": "a31da18446c6",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "8º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1180.185,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   19.585,
+   -0.0
+  ],
+  "descricao": "AF ponto 8º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0t1UAU8mLUkhZD9agADXxp",
+   "0QLe0bYQ9Toh4MV9S6Djvp"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A015",
+  "chave": "cea0d5936777",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "9º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1182.885,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   22.285,
+   -0.0
+  ],
+  "descricao": "AF ponto 9º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ROjCJ8NHSiQdIqysCxgvI",
+   "18TCA$qPTKRgy4gDxHYtYi"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A016",
+  "chave": "e3b9aa7145cb",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "9º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1182.8,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   22.2,
+   2.5
+  ],
+  "descricao": "AF ramal 9º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2JKTHkej5KxBOI1OnbSPIt",
+   "0qH$nW_X9PM9GPIgyNJRy1"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A017",
+  "chave": "8d3c4f843af2",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "10º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1185.565,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   24.965,
+   -0.0
+  ],
+  "descricao": "AF ponto 10º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2_PZE4eNvVfh9ZvJCGFAPB",
+   "3csKDjDRfT8eJn0vCAJ91e"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A018",
+  "chave": "e3df55edcd6b",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "10º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1185.5,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   24.9,
+   2.5
+  ],
+  "descricao": "AF ramal 10º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3WexxpT$bT8gaTC$2ZOZxr",
+   "1XeOsj10LIQ8mnorhZfEGw"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A019",
+  "chave": "617e39226d01",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "11º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1188.2,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   27.6,
+   2.5
+  ],
+  "descricao": "AF ramal 11º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1NpL869gnGEP_S4pF6MjlL",
+   "3bWVMYHO9T6u8ESB645JsC"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A020",
+  "chave": "9f4fc4f4fbcb",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "11º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1188.265,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   27.665,
+   -0.0
+  ],
+  "descricao": "AF ponto 11º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2Z8enh5unTNfre5nDDZPJ2",
+   "1Yo9M6219VLuylgjsk4Tsl"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A021",
+  "chave": "b13bd404f919",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "12º Pav",
+  "E": 806124.592,
+  "N": 8255304.717,
+  "cota": 1190.965,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -7.0,
+   30.365,
+   -0.0
+  ],
+  "descricao": "AF ponto 12º Pav Ø25 embutido na parede de concreto por 1.08 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3fl2yinxzHIQBw6RhpmINT",
+   "2KoUOiMHfH6BWzYSilT9NE"
+  ],
+  "valor": 1.08
+ },
+ {
+  "id": "A022",
+  "chave": "23cb43007e0c",
+  "regra": "furo_parede",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "12º Pav",
+  "E": 806121.883,
+  "N": 8255311.644,
+  "cota": 1190.9,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   0.005,
+   30.3,
+   2.5
+  ],
+  "descricao": "AF ramal 12º Pav Ø25 atravessa a parede de concreto: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1keylzAn9HrQt55mmvL9Sh",
+   "3q85BUzFLN4uva5wvZBrUY"
+  ],
+  "valor": 25.0
+ },
+ {
+  "id": "A023",
+  "chave": "7b9ab12f05e8",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "Térreo",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1160.64,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   0.04,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "1K7EDN7U1SAhT7spsYSpCO"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A024",
+  "chave": "8e0ebbfa92b3",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1163.34,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   2.74,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "3MgeQ_1a5NwudawbJsSjAr"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A025",
+  "chave": "76d1612f0ab1",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "3º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1166.04,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   5.44,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "3cSp5vkjvVQxFKFlzhsV2g"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A026",
+  "chave": "4af9431d1c02",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "4º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1168.74,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   8.14,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "1TioxI9vTMCAzRIehPd0ND"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A027",
+  "chave": "2bda02eabcc0",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "5º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1171.44,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   10.84,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "22QF38JuzJ$wOd2ESuK2dr"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A028",
+  "chave": "923ad9d7a4ae",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "6º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1174.14,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   13.54,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "2z8pqMeXfMngZgshZGSTUL"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A029",
+  "chave": "3e671f33b777",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "7º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1176.84,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   16.24,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "1cB5nA4eHP6ezdil7coxIq"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A030",
+  "chave": "4468bb7577d0",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "8º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1179.54,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   18.94,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "3fZo6sBvHSfut3k$vh3Vz5"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A031",
+  "chave": "58393864fcaf",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "9º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1182.24,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   21.64,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "3pMfHiboXV0gaNEAAdCWDp"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A032",
+  "chave": "12ea9683eb06",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "10º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1184.94,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   24.34,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "3saIR2gC9IkvKJtZCoCuEc"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A033",
+  "chave": "20bde9af4884",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "11º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1187.64,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   27.04,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "0RoWcIy8HQkwtmG9SIRwLb"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A034",
+  "chave": "be6f43f118d6",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "12º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1190.34,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   29.74,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "1iceJrzfHGtOaOBFbg4TvC"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A035",
+  "chave": "adb0c54488db",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "Cobertura",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1193.04,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -2.0,
+   32.44,
+   3.0
+  ],
+  "descricao": "Esgoto TQ1 Ø100 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "1JI2Gy7U5S0OrKdXREoqJR"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A036",
+  "chave": "7a9f68fa41cd",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "Térreo",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1160.64,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   0.04,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "1K7EDN7U1SAhT7spsYSpCO"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A037",
+  "chave": "cd10b4ebd008",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1163.34,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   2.74,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "3MgeQ_1a5NwudawbJsSjAr"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A038",
+  "chave": "99bddc1b4869",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "3º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1166.04,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   5.44,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "3cSp5vkjvVQxFKFlzhsV2g"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A039",
+  "chave": "536171ec4c35",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "4º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1168.74,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   8.14,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "1TioxI9vTMCAzRIehPd0ND"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A040",
+  "chave": "74688bd9deae",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "5º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1171.44,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   10.84,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "22QF38JuzJ$wOd2ESuK2dr"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A041",
+  "chave": "50be93213985",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "6º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1174.14,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   13.54,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "2z8pqMeXfMngZgshZGSTUL"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A042",
+  "chave": "c97e18bb4a06",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "7º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1176.84,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   16.24,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "1cB5nA4eHP6ezdil7coxIq"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A043",
+  "chave": "d1da8bd1e1f3",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "8º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1179.54,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   18.94,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "3fZo6sBvHSfut3k$vh3Vz5"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A044",
+  "chave": "708c9da0763b",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "9º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1182.24,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   21.64,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "3pMfHiboXV0gaNEAAdCWDp"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A045",
+  "chave": "57d0ad9f23e9",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "10º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1184.94,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   24.34,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "3saIR2gC9IkvKJtZCoCuEc"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A046",
+  "chave": "0ee16fc89114",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "11º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1187.64,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   27.04,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "0RoWcIy8HQkwtmG9SIRwLb"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A047",
+  "chave": "6f6b75115484",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "12º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1190.34,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   29.74,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "1iceJrzfHGtOaOBFbg4TvC"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A048",
+  "chave": "ce4899c2e729",
+  "regra": "furo_laje",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "Cobertura",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1193.04,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.91,
+   32.44,
+   3.0
+  ],
+  "descricao": "AF-1 Ø50 atravessa a laje: furo/passagem necessária.",
+  "sugestao": "Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela ao redor do furo.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2ceSij6MPKJREQfjBiLOvE",
+   "1JI2Gy7U5S0OrKdXREoqJR"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A049",
+  "chave": "d702a26c1a54",
+  "regra": "folga_prumadas",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Hidrossanitária"
+  ],
+  "gravidade": "média",
+  "pavimento": "Térreo",
+  "E": 806123.547,
+  "N": 8255310.493,
+  "cota": 1160.1,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "hidrossanitaria",
+  "cena": [
+   -1.955,
+   -0.5,
+   3.0
+  ],
+  "descricao": "Prumadas próximas: Esgoto TQ1 Ø100 × AF-1 Ø50: folga de 15 mm, abaixo de 30 mm.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0mg6geM0XJCw8FbSrXbLZz",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": 0.015
+ },
+ {
+  "id": "A050",
+  "chave": "c0bae9ab3d5e",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1163.565,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   2.965,
+   -0.0
+  ],
+  "descricao": "ELD-C 2º Pav (Tipo) PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "10XINQ671ICeYX$Nvfxfz$",
+   "2VxXkvTYXQbQVd0fJFDG0R"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A051",
+  "chave": "4951e0308c2f",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "3º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1166.285,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   5.685,
+   -0.0
+  ],
+  "descricao": "ELD-C 3º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2_fp6ziI5UZgzY5Jncmy2s",
+   "0oj6dG9mPTUv323DzmjB5e"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A052",
+  "chave": "7d8a431e3332",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "4º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1168.985,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   8.385,
+   -0.0
+  ],
+  "descricao": "ELD-C 4º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3DdBSowVbMyRbT6HKDFRIG",
+   "17yzl5d49Np8D2e32GVpdt"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A053",
+  "chave": "2fb5449fb224",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "5º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1171.685,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   11.085,
+   -0.0
+  ],
+  "descricao": "ELD-C 5º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2q_4s_0DjRyg5ZEnHR0VN7",
+   "3oP7FMGYXSs9viugEfyJCJ"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A054",
+  "chave": "7d28fdbf9c4e",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "6º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1174.385,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   13.785,
+   -0.0
+  ],
+  "descricao": "ELD-C 6º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3T9FtKkgzVlukwy4LmFb5R",
+   "19ycxFIwjVv9G1trB1uWAa"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A055",
+  "chave": "d2bda51663d5",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "7º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1177.085,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   16.485,
+   -0.0
+  ],
+  "descricao": "ELD-C 7º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3nfxgMKm9VvvObhmRZMJGO",
+   "2PwpqKPtjS0Ou35UwdY$OX"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A056",
+  "chave": "76a1659f8fad",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "8º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1179.785,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   19.185,
+   -0.0
+  ],
+  "descricao": "ELD-C 8º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2mkWgAqQrNO9eBs6DkaWL1",
+   "0QLe0bYQ9Toh4MV9S6Djvp"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A057",
+  "chave": "5bb924b311d3",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "9º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1182.485,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   21.885,
+   -0.0
+  ],
+  "descricao": "ELD-C 9º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0qf7s6Q3bLGgpoKudrXZvA",
+   "18TCA$qPTKRgy4gDxHYtYi"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A058",
+  "chave": "6a51952e216e",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "10º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1185.185,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   24.585,
+   -0.0
+  ],
+  "descricao": "ELD-C 10º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0ZIJjIk1jVHPZH$7TnI5ht",
+   "3csKDjDRfT8eJn0vCAJ91e"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A059",
+  "chave": "3ce63c554b0d",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "11º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1187.885,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   27.285,
+   -0.0
+  ],
+  "descricao": "ELD-C 11º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1yy0F_zA9OARpGzRjh6G1t",
+   "1Yo9M6219VLuylgjsk4Tsl"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A060",
+  "chave": "7c491019c0f8",
+  "regra": "embutido_parede",
+  "disciplinas": [
+   "Elétrica",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "12º Pav",
+  "E": 806118.032,
+  "N": 8255312.264,
+  "cota": 1190.585,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   3.0,
+   29.985,
+   -0.0
+  ],
+  "descricao": "ELD-C 12º Pav PVC flexível Ø25 embutido na parede de concreto por 0.28 m (termina dentro do concreto).",
+  "sugestao": "Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura se o embutimento é admissível (cobrimento e diâmetro máximo).",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2SmLE6s$jItOl4GBAG$xO2",
+   "2KoUOiMHfH6BWzYSilT9NE"
+  ],
+  "valor": 0.28
+ },
+ {
+  "id": "A061",
+  "chave": "f705958ef4c3",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1163.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   2.75,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 2º Pav (Tipo) PVC flexível Ø25 × ELD-B 2º Pav (Tipo) PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "386i3xfxnV9PxYcJYegpzc",
+   "2Gmb0MQljKEAXUsws722wX"
+  ],
+  "valor": -0.029
+ },
+ {
+  "id": "A062",
+  "chave": "e00d73c5da9d",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "3º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1166.05,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   5.45,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 3º Pav PVC flexível Ø25 × ELD-B 3º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0MlZ4YqgXNsw5W5WItk2uW",
+   "3z5xVocNvMyBhsphiMnGdO"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A063",
+  "chave": "b2ce5c79ae2b",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "4º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1168.75,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   8.15,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 4º Pav PVC flexível Ø25 × ELD-B 4º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ZJfiChYDMzf6s_2_W3Lvp",
+   "1NBvYf_zTI8vFMbsRhm2YK"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A064",
+  "chave": "75a170c27c11",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "5º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1171.45,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   10.85,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 5º Pav PVC flexível Ø25 × ELD-B 5º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "20vaC3RUjQ9uP3Ci$mq84m",
+   "2xPAVr$51KCgG26MTQ1vdu"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A065",
+  "chave": "8c01bca8e830",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "6º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1174.15,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   13.55,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 6º Pav PVC flexível Ø25 × ELD-B 6º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2VSK0BwSHRAe9iPUuw6dst",
+   "0VDAB9r6rGvAPV_0SUgGA$"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A066",
+  "chave": "8133c00cb5a2",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "7º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1176.85,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   16.25,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 7º Pav PVC flexível Ø25 × ELD-B 7º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1yZ$wb$XzLWOdE2ejSw1Jv",
+   "3mNJXXPN1H4xm0onDp5J4s"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A067",
+  "chave": "d42e65118aba",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "8º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1179.55,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   18.95,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 8º Pav PVC flexível Ø25 × ELD-B 8º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2wJBAm07PIjR$cTmW06yTB",
+   "39rqFK3Y9MavV7Yry6voa4"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A068",
+  "chave": "3f65d2d53305",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "9º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1182.25,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   21.65,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-B 9º Pav PVC flexível Ø32 × ELD-A 9º Pav PVC flexível Ø25: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0UOQTli05NN8GVFi0qse08",
+   "3V1D4E9NHN8P4DUoUYiPya"
+  ],
+  "valor": -0.029
+ },
+ {
+  "id": "A069",
+  "chave": "6d465ce69e86",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "10º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1184.95,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   24.35,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-B 10º Pav PVC flexível Ø32 × ELD-A 10º Pav PVC flexível Ø25: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2c2W7nty1QIwPIw0ITJy23",
+   "35XZYHX1XTcgn6Of4i1aBn"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A070",
+  "chave": "23c552cef49e",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "11º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1187.65,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   27.05,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 11º Pav PVC flexível Ø25 × ELD-B 11º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "05IZ3Sgm5VoOq2V0pVBmaa",
+   "0gcr_U8tXPcv9yZtf8oAAQ"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A071",
+  "chave": "5dc7d6f2225e",
+  "regra": "cruzamento_laje",
+  "disciplinas": [
+   "Elétrica",
+   "Elétrica"
+  ],
+  "gravidade": "alta",
+  "pavimento": "12º Pav",
+  "E": 806126.2,
+  "N": 8255307.44,
+  "cota": 1190.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -6.0,
+   29.75,
+   3.0
+  ],
+  "descricao": "Cruzamento de eletrodutos dentro da laje: ELD-A 12º Pav PVC flexível Ø25 × ELD-B 12º Pav PVC flexível Ø32: colisão física.",
+  "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ShIoAVa9JHvngiUTrq53i",
+   "3kezdEYyrKA89L$lR1iq0L"
+  ],
+  "valor": -0.028
+ },
+ {
+  "id": "A072",
+  "chave": "5d0e4e87b55f",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1163.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   2.75,
+   3.0
+  ],
+  "descricao": "ELD-A 2º Pav (Tipo) PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "386i3xfxnV9PxYcJYegpzc",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A073",
+  "chave": "7d44975a206b",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1163.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   2.75,
+   3.0
+  ],
+  "descricao": "ELD-A 2º Pav (Tipo) PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "386i3xfxnV9PxYcJYegpzc",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A074",
+  "chave": "334429b20f5c",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1163.9,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   3.3,
+   2.5
+  ],
+  "descricao": "ELD-D 2º Pav (Tipo) PVC flexível Ø25 × AF ramal 2º Pav (Tipo) Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2AtyFTgyjV9hIAGvulwSb_",
+   "17ktaWc_9Q_OHI2EGqH3GC"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A075",
+  "chave": "b8c7f4a0a40a",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "3º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1166.05,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   5.45,
+   3.0
+  ],
+  "descricao": "ELD-A 3º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0MlZ4YqgXNsw5W5WItk2uW",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A076",
+  "chave": "3d015af56d51",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "3º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1166.05,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   5.45,
+   3.0
+  ],
+  "descricao": "ELD-A 3º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0MlZ4YqgXNsw5W5WItk2uW",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A077",
+  "chave": "c47e7cd9954d",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "3º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1166.6,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   6.0,
+   2.5
+  ],
+  "descricao": "ELD-D 3º Pav PVC flexível Ø25 × AF ramal 3º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1z49uK_irUJB1o39Kzz4WJ",
+   "1$Vyl1AWbPqvD_fhRZX4oe"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A078",
+  "chave": "38a7bc9abb78",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "4º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1168.75,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   8.15,
+   3.0
+  ],
+  "descricao": "ELD-A 4º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ZJfiChYDMzf6s_2_W3Lvp",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A079",
+  "chave": "667ac907be67",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "4º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1168.75,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   8.15,
+   3.0
+  ],
+  "descricao": "ELD-A 4º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ZJfiChYDMzf6s_2_W3Lvp",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A080",
+  "chave": "9e1d9c55d71e",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "4º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1169.3,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   8.7,
+   2.5
+  ],
+  "descricao": "ELD-D 4º Pav PVC flexível Ø25 × AF ramal 4º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ah00K0HTLdQ2YwWRSXOX3",
+   "2wg67uvYfM8fb6CGao365S"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A081",
+  "chave": "9e7ab02ff3d5",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "5º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1171.45,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   10.85,
+   3.0
+  ],
+  "descricao": "ELD-A 5º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "20vaC3RUjQ9uP3Ci$mq84m",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A082",
+  "chave": "a795f7a6d05b",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "5º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1171.45,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   10.85,
+   3.0
+  ],
+  "descricao": "ELD-A 5º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "20vaC3RUjQ9uP3Ci$mq84m",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A083",
+  "chave": "d88924881bd1",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "5º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1172.0,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   11.4,
+   2.5
+  ],
+  "descricao": "ELD-D 5º Pav PVC flexível Ø25 × AF ramal 5º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "12GsKAtbLK1hhJj7IWI244",
+   "19ItHe0j9MEu6kst3PuXKY"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A084",
+  "chave": "931d28e29344",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "6º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1174.15,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   13.55,
+   3.0
+  ],
+  "descricao": "ELD-A 6º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2VSK0BwSHRAe9iPUuw6dst",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A085",
+  "chave": "bd8770f60ffd",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "6º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1174.15,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   13.55,
+   3.0
+  ],
+  "descricao": "ELD-A 6º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2VSK0BwSHRAe9iPUuw6dst",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A086",
+  "chave": "9275fefbacee",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "6º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1174.7,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   14.1,
+   2.5
+  ],
+  "descricao": "ELD-D 6º Pav PVC flexível Ø25 × AF ramal 6º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1EEWnNNbjNw8n$vNy1_nVs",
+   "1Qhix6Q0bPWPr4bR0g7y4P"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A087",
+  "chave": "39fbc05198f3",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "7º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1176.85,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   16.25,
+   3.0
+  ],
+  "descricao": "ELD-A 7º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1yZ$wb$XzLWOdE2ejSw1Jv",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A088",
+  "chave": "ec4678796369",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "7º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1176.85,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   16.25,
+   3.0
+  ],
+  "descricao": "ELD-A 7º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1yZ$wb$XzLWOdE2ejSw1Jv",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A089",
+  "chave": "deadfe462bb9",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "7º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1177.4,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   16.8,
+   2.5
+  ],
+  "descricao": "ELD-D 7º Pav PVC flexível Ø25 × AF ramal 7º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3tTTni9iPOmOCSjFu8RjBw",
+   "01hn__rbvHhwMNxVwm$eRr"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A090",
+  "chave": "72b262419ee4",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "8º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1179.55,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   18.95,
+   3.0
+  ],
+  "descricao": "ELD-A 8º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2wJBAm07PIjR$cTmW06yTB",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A091",
+  "chave": "9d93a022156f",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "8º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1179.55,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   18.95,
+   3.0
+  ],
+  "descricao": "ELD-A 8º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2wJBAm07PIjR$cTmW06yTB",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A092",
+  "chave": "d269f30b00f9",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "8º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1180.1,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   19.5,
+   2.5
+  ],
+  "descricao": "ELD-D 8º Pav PVC flexível Ø25 × AF ramal 8º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "01HJ_fh$TMtBhsHftfWxi2",
+   "1KujAvi9jMbfXPSVRzEJrJ"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A093",
+  "chave": "56ca1da4f013",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "9º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1182.8,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   22.2,
+   2.5
+  ],
+  "descricao": "ELD-D 9º Pav PVC flexível Ø25 × AF ramal 9º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "0qzbzAGtrMoQGOEdTAg5zd",
+   "2JKTHkej5KxBOI1OnbSPIt"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A094",
+  "chave": "8446725c9bce",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "9º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1182.25,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   21.65,
+   3.0
+  ],
+  "descricao": "ELD-A 9º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3V1D4E9NHN8P4DUoUYiPya",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A095",
+  "chave": "9ecf42a2d170",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "9º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1182.25,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   21.65,
+   3.0
+  ],
+  "descricao": "ELD-A 9º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "3V1D4E9NHN8P4DUoUYiPya",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A096",
+  "chave": "32ce98873069",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "10º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1184.95,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   24.35,
+   3.0
+  ],
+  "descricao": "ELD-A 10º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "35XZYHX1XTcgn6Of4i1aBn",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A097",
+  "chave": "d272ebfb3c3d",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "10º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1184.95,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   24.35,
+   3.0
+  ],
+  "descricao": "ELD-A 10º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "35XZYHX1XTcgn6Of4i1aBn",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A098",
+  "chave": "209c5f2d21f3",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "10º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1185.5,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   24.9,
+   2.5
+  ],
+  "descricao": "ELD-D 10º Pav PVC flexível Ø25 × AF ramal 10º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "37$KMzdRrUMeSDGfaSa885",
+   "3WexxpT$bT8gaTC$2ZOZxr"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A099",
+  "chave": "c5687f7df10f",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "11º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1187.65,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   27.05,
+   3.0
+  ],
+  "descricao": "ELD-A 11º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "05IZ3Sgm5VoOq2V0pVBmaa",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A100",
+  "chave": "d8523f64a02a",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "11º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1187.65,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   27.05,
+   3.0
+  ],
+  "descricao": "ELD-A 11º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "05IZ3Sgm5VoOq2V0pVBmaa",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A101",
+  "chave": "102ecfb4da4a",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "11º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1188.2,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   27.6,
+   2.5
+  ],
+  "descricao": "ELD-D 11º Pav PVC flexível Ø25 × AF ramal 11º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "2FXPBqwGzS48DwYkKPu_Eo",
+   "1NpL869gnGEP_S4pF6MjlL"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A102",
+  "chave": "1bd251584a0d",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "12º Pav",
+  "E": 806123.576,
+  "N": 8255310.459,
+  "cota": 1190.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -2.0,
+   29.75,
+   3.0
+  ],
+  "descricao": "ELD-A 12º Pav PVC flexível Ø25 × Esgoto TQ1 Ø100: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ShIoAVa9JHvngiUTrq53i",
+   "0mg6geM0XJCw8FbSrXbLZz"
+  ],
+  "valor": -0.062
+ },
+ {
+  "id": "A103",
+  "chave": "929794c8d0cc",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "12º Pav",
+  "E": 806123.517,
+  "N": 8255310.527,
+  "cota": 1190.35,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   -1.91,
+   29.75,
+   3.0
+  ],
+  "descricao": "ELD-A 12º Pav PVC flexível Ø25 × AF-1 Ø50: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1ShIoAVa9JHvngiUTrq53i",
+   "2ceSij6MPKJREQfjBiLOvE"
+  ],
+  "valor": -0.037
+ },
+ {
+  "id": "A104",
+  "chave": "c9f0d98c3c74",
+  "regra": "ele_x_hid",
+  "disciplinas": [
+   "Elétrica",
+   "Hidrossanitária"
+  ],
+  "gravidade": "alta",
+  "pavimento": "12º Pav",
+  "E": 806121.231,
+  "N": 8255312.395,
+  "cota": 1190.9,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "eletrica",
+  "cena": [
+   1.0,
+   30.3,
+   2.5
+  ],
+  "descricao": "ELD-D 12º Pav PVC flexível Ø25 × AF ramal 12º Pav Ø25: colisão física.",
+  "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [
+   "1OvrxICbTGyf5flfYAtHsu",
+   "1keylzAn9HrQt55mmvL9Sh"
+  ],
+  "valor": -0.025
+ },
+ {
+  "id": "A105",
+  "chave": "2b04dd267104",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "média",
+  "pavimento": "Térreo",
+  "E": 806150.0,
+  "N": 8255345.0,
+  "cota": 1160.9,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   -37.143,
+   0.9,
+   -18.571
+  ],
+  "descricao": "Bloco 02: piso da arquitetura 1160.90 m e terraplanagem 1160.82 m (diferença +8 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.08
+ },
+ {
+  "id": "A106",
+  "chave": "d868cbbb409c",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "Térreo",
+  "E": 806230.0,
+  "N": 8255330.0,
+  "cota": 1161.0,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   42.857,
+   1.0,
+   -3.571
+  ],
+  "descricao": "Bloco 04: piso da arquitetura 1161.00 m e terraplanagem 1160.75 m (diferença +25 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.25
+ },
+ {
+  "id": "A107",
+  "chave": "6cb632de204f",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "Térreo",
+  "E": 806200.0,
+  "N": 8255295.0,
+  "cota": 1160.7,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   12.857,
+   0.7,
+   31.429
+  ],
+  "descricao": "Bloco 05: piso da arquitetura 1160.70 m e terraplanagem 1160.68 m (diferença +2 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.02
+ },
+ {
+  "id": "A108",
+  "chave": "3a683f16800d",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "Térreo",
+  "E": 806260.0,
+  "N": 8255365.0,
+  "cota": 1161.3,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   72.857,
+   1.3,
+   -38.571
+  ],
+  "descricao": "Bloco 07: piso da arquitetura 1161.30 m e terraplanagem 1161.10 m (diferença +20 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.2
+ },
+ {
+  "id": "A109",
+  "chave": "c34274f2decc",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "alta",
+  "pavimento": "Térreo",
+  "E": 806240.0,
+  "N": 8255280.0,
+  "cota": 1160.8,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   52.857,
+   0.8,
+   46.429
+  ],
+  "descricao": "Piscinas: piso da arquitetura 1160.80 m e terraplanagem 1160.55 m (diferença +25 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.25
+ },
+ {
+  "id": "A110",
+  "chave": "f813a9bc3f5c",
+  "regra": "cota_terraplanagem",
+  "disciplinas": [
+   "Implantação",
+   "Arquitetura"
+  ],
+  "gravidade": "baixa",
+  "pavimento": "Térreo",
+  "E": 806255.0,
+  "N": 8255300.0,
+  "cota": 1160.9,
+  "torre": "",
+  "aba": "implantacao",
+  "cena": [
+   67.857,
+   0.9,
+   26.429
+  ],
+  "descricao": "Gourmet: piso da arquitetura 1160.90 m e terraplanagem 1160.88 m (diferença +2 cm).",
+  "sugestao": "Compatibilizar a cota do platô (cota bruta = piso − 0,40) com o piso acabado da arquitetura.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-14",
+  "elementos": [],
+  "valor": 0.02
+ }
+]
