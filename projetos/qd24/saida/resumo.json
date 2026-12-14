@@ -6,15 +6,15 @@
   "hidrossanitaria": 58,
   "eletrica": 89
  },
- "gerado_em": "2026-12-14 13:57",
- "apontamentos": 110,
+ "gerado_em": "2026-12-14 15:45",
+ "deteccoes": 98,
+ "apontamentos": 14,
  "por_regra": {
-  "furo_parede": 11,
-  "embutido_parede": 22,
-  "furo_laje": 26,
-  "folga_prumadas": 1,
-  "cruzamento_laje": 11,
-  "ele_x_hid": 33,
-  "cota_terraplanagem": 6
+  "cota_terraplanagem": 6,
+  "furo_parede": 1,
+  "embutido_parede": 1,
+  "furo_laje": 2,
+  "cruzamento_laje": 1,
+  "ele_x_hid": 3
  }
 }

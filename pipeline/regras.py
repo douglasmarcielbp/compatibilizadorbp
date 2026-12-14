@@ -35,6 +35,19 @@ def _malha(el: Elemento):
     return el._tm
 
 
+def contem(sol: Elemento, pts: np.ndarray) -> np.ndarray:
+    """Pontos dentro do sólido: teste 2D + faixa de z para prismas, malha (trimesh) para o resto."""
+    if sol.prisma is not None:
+        from shapely import contains_xy
+        poly, z0, z1 = sol.prisma
+        dentro_z = (pts[:, 2] > z0) & (pts[:, 2] < z1)
+        res = np.zeros(len(pts), bool)
+        if dentro_z.any():
+            res[dentro_z] = contains_xy(poly, pts[dentro_z, 0], pts[dentro_z, 1])
+        return res
+    return _malha(sol).contains(pts)
+
+
 def _aabb(v: np.ndarray, folga=0.0):
     return v.min(axis=0) - folga, v.max(axis=0) + folga
 
@@ -45,16 +58,21 @@ def _sobrepoe(a, b) -> bool:
 
 def _rotulo(el: Elemento) -> str:
     r = el.nome or el.classe
+    if r.count(":") >= 2 and el.tipo:  # Revit: "Família:Tipo:id" -> tipo
+        r = el.tipo
     return r if "Ø" in r else f"{r} Ø{el.diametro_mm}"
 
 
-def distancia_segmentos(a: np.ndarray, b: np.ndarray) -> tuple[float, np.ndarray]:
-    """Menor distância entre dois segmentos 3D e o ponto médio entre os pontos mais próximos."""
+def distancia_segmentos(a: np.ndarray, b: np.ndarray, com_parametros: bool = False):
+    """Menor distância entre dois segmentos 3D e o ponto médio entre os pontos mais próximos.
+
+    Com `com_parametros`, devolve também s e t (0..1) dos pontos mais próximos em a e b.
+    """
     p1, q1, p2, q2 = a[0], a[1], b[0], b[1]
     d1, d2, r = q1 - p1, q2 - p2, p1 - p2
     aa, ee, ff = d1 @ d1, d2 @ d2, d2 @ r
     if aa < 1e-12 and ee < 1e-12:
-        return float(np.linalg.norm(r)), (p1 + p2) / 2
+        return (float(np.linalg.norm(r)), (p1 + p2) / 2) + ((0.0, 0.0) if com_parametros else ())
     if aa < 1e-12:
         s, t = 0.0, np.clip(ff / ee, 0, 1)
     else:
@@ -71,7 +89,14 @@ def distancia_segmentos(a: np.ndarray, b: np.ndarray) -> tuple[float, np.ndarray
             elif t > 1:
                 t, s = 1.0, np.clip((bb - c) / aa, 0, 1)
     c1, c2 = p1 + d1 * s, p2 + d2 * t
+    if com_parametros:
+        return float(np.linalg.norm(c1 - c2)), (c1 + c2) / 2, float(s), float(t)
     return float(np.linalg.norm(c1 - c2)), (c1 + c2) / 2
+
+
+def _na_ponta(eixo: np.ndarray, u: float, tol: float = 0.06) -> bool:
+    comp = float(np.linalg.norm(eixo[1] - eixo[0]))
+    return min(u, 1 - u) * comp <= tol
 
 
 def amostrar(eixo: np.ndarray, passo=PASSO_AMOSTRA) -> np.ndarray:
@@ -121,7 +146,7 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                 continue
             if pts is None:
                 pts = amostrar(seg.eixo)
-            dentro = _malha(sol).contains(pts)
+            dentro = contem(sol, pts)
             if not dentro.any():
                 continue
             for i0, i1 in _trechos_dentro(dentro):
@@ -129,9 +154,7 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                 meio = pts[(i0 + i1) // 2]
                 vert = _verticalidade(seg.eixo)
                 d = seg.diametro_mm or 0
-                ident = seg.nome or seg.classe
-                if "Ø" not in ident:
-                    ident += f" Ø{d}"
+                ident = _rotulo(seg)
                 termina_dentro = i0 == 0 or i1 == len(pts) - 1
                 if (comp >= embutido_min or termina_dentro) and not (tipo_solido == "laje" and vert > 0.7):
                     res.append(Interferencia(
@@ -155,10 +178,12 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
 
 
 def segmentos_x_segmentos(a: list[Elemento], b: list[Elemento], disc_a: str, disc_b: str,
-                          folga: float = 0.02, regra="cruzamento") -> list[Interferencia]:
+                          folga: float = 0.02, regra="cruzamento", ignorar_conectados: bool = False) -> list[Interferencia]:
     """Colisão / folga insuficiente entre segmentos (ex.: elétrica × hidráulica).
 
     Pré-seleção por cKDTree de amostras dos eixos e distância exata segmento-segmento.
+    `ignorar_conectados` (mesma disciplina): trechos que se tocam pela ponta de um deles são
+    ligações da mesma rede (luva, tê, curva), não interferência.
     """
     res: list[Interferencia] = []
     a = [s for s in a if s.eixo is not None and not s.nao_usar]
@@ -186,8 +211,10 @@ def segmentos_x_segmentos(a: list[Elemento], b: list[Elemento], disc_a: str, dis
             if o is s:
                 continue
             rb = (o.diametro_mm or 0) / 2000
-            dist, meio = distancia_segmentos(s.eixo, o.eixo)
+            dist, meio, us, uo = distancia_segmentos(s.eixo, o.eixo, True)
             livre = dist - ra - rb
+            if livre < folga and ignorar_conectados and (_na_ponta(s.eixo, us) or _na_ponta(o.eixo, uo)):
+                continue
             if livre < folga:
                 colide = livre < 0
                 res.append(Interferencia(
@@ -210,10 +237,11 @@ def cruzamentos_na_laje(eletrodutos: list[Elemento], lajes: list[Elemento]) -> l
             continue
         meio = e.eixo.mean(axis=0)
         for l in lajes:
-            if _sobrepoe(_aabb(e.eixo), _aabb(l.verts)) and _malha(l).contains([meio])[0]:
+            if _sobrepoe(_aabb(e.eixo), _aabb(l.verts)) and contem(l, np.array([meio]))[0]:
                 dentro.append(e)
                 break
-    res = segmentos_x_segmentos(dentro, dentro, "Elétrica", "Elétrica", folga=0.0, regra="cruzamento_laje")
+    res = segmentos_x_segmentos(dentro, dentro, "Elétrica", "Elétrica", folga=0.0, regra="cruzamento_laje",
+                                ignorar_conectados=True)
     # remove pares simétricos e auto-cruzamentos
     unicos, vistos = [], set()
     for r in res:
@@ -229,7 +257,8 @@ def cruzamentos_na_laje(eletrodutos: list[Elemento], lajes: list[Elemento]) -> l
 
 def folga_prumadas(segmentos: list[Elemento], folga: float = 0.03) -> list[Interferencia]:
     vert = [s for s in segmentos if s.eixo is not None and _verticalidade(s.eixo) > 0.95 and not s.nao_usar]
-    res = segmentos_x_segmentos(vert, vert, "Hidrossanitária", "Hidrossanitária", folga, "folga_prumadas")
+    res = segmentos_x_segmentos(vert, vert, "Hidrossanitária", "Hidrossanitária", folga, "folga_prumadas",
+                                ignorar_conectados=True)
     unicos, vistos = [], set()
     for r in res:
         chave = tuple(sorted(r.elementos))
@@ -292,3 +321,47 @@ def vaos_x_esquadrias(vaos: list[dict], esquadrias: list[Elemento], tol: float =
                                      "Ajustar a fôrma do vão ou a esquadria (considerar folga de instalação).",
                                      [e.guid]))
     return res
+
+
+def agrupar_repetidos(itens: list[Interferencia], pavimentos: list[dict], tol_xy: float = 0.10) -> list[Interferencia]:
+    """Junta a mesma interferência repetida em vários pavimentos (pavimento tipo) ou ao longo de uma prumada.
+
+    Chave: regra, disciplinas e posição em planta (grade de `tol_xy`). Fica o registro do pavimento mais
+    baixo, com a lista de pavimentos na descrição e os elementos de todos (até 40).
+    """
+    from .coordenadas import indice_pavimento, pavimento_por_cota
+    for it in itens:
+        if it.regra != "cota_terraplanagem" and pavimentos:
+            it.pavimento = pavimento_por_cota(it.ponto[2], pavimentos)
+    ordem_grav = {"baixa": 0, "média": 1, "alta": 2, "crítica": 3}
+    grupos: dict = {}
+    saida = []
+    for it in itens:
+        if it.regra in ("cota_terraplanagem",):
+            saida.append(it)
+            continue
+        ch = (it.regra, tuple(it.disciplinas), round(it.ponto[0] / tol_xy), round(it.ponto[1] / tol_xy))
+        grupos.setdefault(ch, []).append(it)
+    for lista in grupos.values():
+        lista.sort(key=lambda i: (indice_pavimento(i.pavimento, pavimentos), i.ponto[2]))
+        base = lista[0]
+        if len(lista) > 1:
+            pavs = []
+            for i in lista:
+                if i.pavimento not in pavs:
+                    pavs.append(i.pavimento)
+            elems = []
+            for i in lista:
+                elems += [e for e in i.elementos if e not in elems]
+            base.gravidade = max((i.gravidade for i in lista), key=lambda g: ordem_grav.get(g, 0))
+            base.elementos = elems[:40]
+            if len(pavs) > 1:
+                base.descricao += f" Repete em {len(pavs)} pavimentos ({_faixa(pavs)})."
+            else:
+                base.descricao += f" ({len(lista)} ocorrências no mesmo ponto.)"
+        saida.append(base)
+    return saida
+
+
+def _faixa(pavs: list[str]) -> str:
+    return pavs[0] if len(pavs) == 1 else (", ".join(pavs) if len(pavs) <= 3 else f"{pavs[0]} a {pavs[-1]}")

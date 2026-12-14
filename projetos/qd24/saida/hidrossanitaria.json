@@ -129,14 +129,14 @@
     [
      0,
      1,
-     "AF ponto 3º Pav Ø25",
-     "27vcChqGjQlguiQaxM2GFd"
+     "AF ramal 3º Pav Ø25",
+     "1$Vyl1AWbPqvD_fhRZX4oe"
     ],
     [
      1,
      1,
-     "AF ramal 3º Pav Ø25",
-     "1$Vyl1AWbPqvD_fhRZX4oe"
+     "AF ponto 3º Pav Ø25",
+     "27vcChqGjQlguiQaxM2GFd"
     ]
    ]
   },
@@ -185,14 +185,14 @@
     [
      0,
      1,
-     "AF ramal 4º Pav Ø25",
-     "2wg67uvYfM8fb6CGao365S"
+     "AF ponto 4º Pav Ø25",
+     "1WUDiTnX1NdBVGdnVOiF59"
     ],
     [
      1,
      1,
-     "AF ponto 4º Pav Ø25",
-     "1WUDiTnX1NdBVGdnVOiF59"
+     "AF ramal 4º Pav Ø25",
+     "2wg67uvYfM8fb6CGao365S"
     ]
    ]
   },
@@ -241,14 +241,14 @@
     [
      0,
      1,
-     "AF ramal 5º Pav Ø25",
-     "19ItHe0j9MEu6kst3PuXKY"
+     "AF ponto 5º Pav Ø25",
+     "0A9jpHjgfMheuvwVF58$dm"
     ],
     [
      1,
      1,
-     "AF ponto 5º Pav Ø25",
-     "0A9jpHjgfMheuvwVF58$dm"
+     "AF ramal 5º Pav Ø25",
+     "19ItHe0j9MEu6kst3PuXKY"
     ]
    ]
   },
@@ -465,14 +465,14 @@
     [
      0,
      1,
-     "AF ponto 9º Pav Ø25",
-     "1ROjCJ8NHSiQdIqysCxgvI"
+     "AF ramal 9º Pav Ø25",
+     "2JKTHkej5KxBOI1OnbSPIt"
     ],
     [
      1,
      1,
-     "AF ramal 9º Pav Ø25",
-     "2JKTHkej5KxBOI1OnbSPIt"
+     "AF ponto 9º Pav Ø25",
+     "1ROjCJ8NHSiQdIqysCxgvI"
     ]
    ]
   },
@@ -521,14 +521,14 @@
     [
      0,
      1,
-     "AF ponto 10º Pav Ø25",
-     "2_PZE4eNvVfh9ZvJCGFAPB"
+     "AF ramal 10º Pav Ø25",
+     "3WexxpT$bT8gaTC$2ZOZxr"
     ],
     [
      1,
      1,
-     "AF ramal 10º Pav Ø25",
-     "3WexxpT$bT8gaTC$2ZOZxr"
+     "AF ponto 10º Pav Ø25",
+     "2_PZE4eNvVfh9ZvJCGFAPB"
     ]
    ]
   },
@@ -577,14 +577,14 @@
     [
      0,
      1,
-     "AF ramal 11º Pav Ø25",
-     "1NpL869gnGEP_S4pF6MjlL"
+     "AF ponto 11º Pav Ø25",
+     "2Z8enh5unTNfre5nDDZPJ2"
     ],
     [
      1,
      1,
-     "AF ponto 11º Pav Ø25",
-     "2Z8enh5unTNfre5nDDZPJ2"
+     "AF ramal 11º Pav Ø25",
+     "1NpL869gnGEP_S4pF6MjlL"
     ]
    ]
   },
@@ -614,14 +614,45 @@
    ]
   },
   {
-   "id": "esgoto|12º Pav",
+   "id": "água|12º Pav",
    "tipo": "tubos",
    "seg": [
     896,
+    48
+   ],
+   "raio": [
+    944,
+    8
+   ],
+   "n": 2,
+   "categoria": "água",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#2f80ed",
+   "elementos": [
+    [
+     0,
+     1,
+     "AF ramal 12º Pav Ø25",
+     "1keylzAn9HrQt55mmvL9Sh"
+    ],
+    [
+     1,
+     1,
+     "AF ponto 12º Pav Ø25",
+     "3fl2yinxzHIQBw6RhpmINT"
+    ]
+   ]
+  },
+  {
+   "id": "esgoto|12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    952,
     24
    ],
    "raio": [
-    920,
+    976,
     4
    ],
    "n": 1,
@@ -635,37 +666,6 @@
      1,
      "ESG ramal 12º Pav Ø40",
      "1quWthSw1UABKsHimXVGqB"
-    ]
-   ]
-  },
-  {
-   "id": "água|12º Pav",
-   "tipo": "tubos",
-   "seg": [
-    924,
-    48
-   ],
-   "raio": [
-    972,
-    8
-   ],
-   "n": 2,
-   "categoria": "água",
-   "pavimento": "12º Pav",
-   "pav_idx": 11,
-   "cor": "#2f80ed",
-   "elementos": [
-    [
-     0,
-     1,
-     "AF ponto 12º Pav Ø25",
-     "3fl2yinxzHIQBw6RhpmINT"
-    ],
-    [
-     1,
-     1,
-     "AF ramal 12º Pav Ø25",
-     "1keylzAn9HrQt55mmvL9Sh"
     ]
    ]
   },

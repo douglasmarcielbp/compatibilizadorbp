@@ -4,40 +4,304 @@
   "descricao": "Royal / Gran Caribe, GA 018 — Águas Lindas de Goiás",
   "sistema_construtivo": "Paredes de concreto moldadas no local (parede-laje); fundação em radier com estacas",
   "num_torres": 7,
-  "piso_a_piso": 2.70,
+  "piso_a_piso": 2.7,
   "cota_referencia": 1160.0,
-  "centro_local_ifc": [-1.1229, 0.2713],
-  "pavimentos": [
-    {"nome": "Térreo", "elevacao": 0.10},
-    {"nome": "2º Pav (Tipo)", "elevacao": 2.80},
-    {"nome": "3º Pav", "elevacao": 5.50},
-    {"nome": "4º Pav", "elevacao": 8.20},
-    {"nome": "5º Pav", "elevacao": 10.90},
-    {"nome": "6º Pav", "elevacao": 13.60},
-    {"nome": "7º Pav", "elevacao": 16.30},
-    {"nome": "8º Pav", "elevacao": 19.00},
-    {"nome": "9º Pav", "elevacao": 21.70},
-    {"nome": "10º Pav", "elevacao": 24.40},
-    {"nome": "11º Pav", "elevacao": 27.10},
-    {"nome": "12º Pav", "elevacao": 29.80},
-    {"nome": "Cobertura", "elevacao": 32.50}
+  "centro_local_ifc": [
+    -1.1229,
+    0.2713
   ],
-  "corte_altura": 1.20,
+  "pavimentos": [
+    {
+      "nome": "Térreo",
+      "elevacao": 0.1
+    },
+    {
+      "nome": "2º Pav (Tipo)",
+      "elevacao": 2.8
+    },
+    {
+      "nome": "3º Pav",
+      "elevacao": 5.5
+    },
+    {
+      "nome": "4º Pav",
+      "elevacao": 8.2
+    },
+    {
+      "nome": "5º Pav",
+      "elevacao": 10.9
+    },
+    {
+      "nome": "6º Pav",
+      "elevacao": 13.6
+    },
+    {
+      "nome": "7º Pav",
+      "elevacao": 16.3
+    },
+    {
+      "nome": "8º Pav",
+      "elevacao": 19.0
+    },
+    {
+      "nome": "9º Pav",
+      "elevacao": 21.7
+    },
+    {
+      "nome": "10º Pav",
+      "elevacao": 24.4
+    },
+    {
+      "nome": "11º Pav",
+      "elevacao": 27.1
+    },
+    {
+      "nome": "12º Pav",
+      "elevacao": 29.8
+    },
+    {
+      "nome": "Cobertura",
+      "elevacao": 32.5
+    }
+  ],
+  "corte_altura": 1.2,
   "tolerancias": {
-    "cota_terraplanagem_arquitetura": {"leve": 0.05, "media": 0.15},
+    "cota_terraplanagem_arquitetura": {
+      "leve": 0.05,
+      "media": 0.15
+    },
     "folga_prumadas": 0.03,
     "folga_ele_hid": 0.02,
-    "embutido_min_comprimento": 0.30
+    "embutido_min_comprimento": 0.3,
+    "folga_glp_eletrica": 0.05,
+    "folga_glp_outros": 0.03,
+    "_glp": "Afastamentos da tubulação de GLP (m). Conferir com a NBR 15526 e o projetista antes de usar como critério."
   },
   "correcoes_cota_dxf": {
     "_comentario": "Erros de digitação de cota no DXF de terraplanagem: valor lido -> valor correto",
-    "116.20": 1161.20
+    "116.20": 1161.2
   },
   "arquivos": {
-    "arquitetura": "entrada/P02_P03_P04_P05_CAR_ARQ_PL_EDI_R00.ifc",
     "hidrossanitaria": "entrada/BP-MOD-HDS-12PAV-GOIÁS - FED_02.ifc",
     "eletrica": "entrada/PRESS134-MOD-FED-ELE-BLOCO 12PAV_GO_BP_02.ifc",
-    "terraplanagem": "entrada/terraplanagem.dxf"
+    "climatizacao": "entrada/BP-MOD-CLI-12PAV-GOIÁS.ifc",
+    "glp": "entrada/PRES134-MOD-FED-GLP.ifc",
+    "implantacao_dwg": "entrada/PRJ_PAV_EXE_ROYAL-CARIBE.dwg",
+    "implantacao_pdf": "entrada/P01_CAR_ARQ_PL_CON_URB_R00.pdf",
+    "fundacao_dxf": "entrada/MF 2186-001-R02.DXF"
   },
-  "unidade_area_hidro": "pes2"
+  "unidade_area_hidro": "pes2",
+  "estrutura": {
+    "_comentario": "Plantas de fôrma em DWG (paredes de concreto). Desenho em cm com origem no canto do bloco; alinhamento leva ao IFC local (centro do bloco em centro_local_ifc), conferido com as prumadas do IFC de hidro passando nos shafts.",
+    "escala_desenho_m": 0.01,
+    "camada_paredes": "FO-PAREDE",
+    "camada_vazios": "FO-VAZIO",
+    "espessura_laje": 0.1,
+    "cota_estrutura_para_arquitetura": 0.1,
+    "contorno_laje": {
+      "arquivo": "entrada/CAR_EST_EX_LAJTIP_V02_P09.dwg",
+      "camada": "DT-Cotas"
+    },
+    "alinhamento": {
+      "dx": -9.4079,
+      "dy": -7.2237,
+      "rotacao": 0
+    },
+    "niveis": [
+      {
+        "nome": "Térreo",
+        "cota": 0.0
+      },
+      {
+        "nome": "2º Pav (Tipo)",
+        "cota": 2.7
+      },
+      {
+        "nome": "3º Pav",
+        "cota": 5.4
+      },
+      {
+        "nome": "4º Pav",
+        "cota": 8.1
+      },
+      {
+        "nome": "5º Pav",
+        "cota": 10.8
+      },
+      {
+        "nome": "6º Pav",
+        "cota": 13.5
+      },
+      {
+        "nome": "7º Pav",
+        "cota": 16.2
+      },
+      {
+        "nome": "8º Pav",
+        "cota": 18.9
+      },
+      {
+        "nome": "9º Pav",
+        "cota": 21.6
+      },
+      {
+        "nome": "10º Pav",
+        "cota": 24.3
+      },
+      {
+        "nome": "11º Pav",
+        "cota": 27.0
+      },
+      {
+        "nome": "12º Pav",
+        "cota": 29.7
+      },
+      {
+        "nome": "Cobertura",
+        "cota": 32.4
+      },
+      {
+        "nome": "Platibanda",
+        "cota": 33.5,
+        "laje": false
+      }
+    ],
+    "plantas": [
+      {
+        "arquivo": "entrada/CAR_EST_EX_2PAV_V03_P05.dwg",
+        "pavimentos": [
+          "Térreo"
+        ]
+      },
+      {
+        "arquivo": "entrada/CAR_EST_EX_3PAV_V03_P06.dwg",
+        "pavimentos": [
+          "2º Pav (Tipo)",
+          "3º Pav",
+          "4º Pav",
+          "5º Pav",
+          "6º Pav",
+          "7º Pav",
+          "8º Pav",
+          "9º Pav",
+          "10º Pav",
+          "11º Pav"
+        ]
+      },
+      {
+        "arquivo": "entrada/CAR_EST_EX_COBE_V03_P07.dwg",
+        "pavimentos": [
+          "12º Pav"
+        ]
+      },
+      {
+        "arquivo": "entrada/CAR_EST_EX_PLAT_V03_P08.dwg",
+        "pavimentos": [
+          "Cobertura"
+        ]
+      }
+    ],
+    "tabela_concreto_m3": {
+      "_fonte": "Prancha CAR_EST_EX_CONV_V02_P03: volume de concreto das paredes e das lajes por pavimento (por torre)",
+      "itens": [
+        {
+          "item": "Paredes térreo",
+          "m3": 45.6,
+          "paredes": "Térreo"
+        },
+        {
+          "item": "Paredes tipo (cada)",
+          "m3": 45.6,
+          "paredes": "2º Pav (Tipo)"
+        },
+        {
+          "item": "Paredes 12º (sob a cobertura)",
+          "m3": 45.9,
+          "paredes": "12º Pav"
+        },
+        {
+          "item": "Paredes platibanda e elevador",
+          "m3": 16.0,
+          "paredes": "Cobertura"
+        },
+        {
+          "item": "Paredes, total da torre",
+          "m3": 563.5,
+          "paredes": "*"
+        },
+        {
+          "item": "Laje do 2º pavimento",
+          "m3": 21.5,
+          "laje": "2º Pav (Tipo)"
+        },
+        {
+          "item": "Laje tipo (cada)",
+          "m3": 21.8,
+          "laje": "3º Pav"
+        },
+        {
+          "item": "Laje da cobertura",
+          "m3": 20.8,
+          "laje": "Cobertura"
+        },
+        {
+          "item": "Lajes, total da torre",
+          "m3": 260.9,
+          "laje": "*"
+        }
+      ]
+    },
+    "pavimento_arquitetura": {
+      "Platibanda": "Cobertura"
+    }
+  },
+  "arquitetura_pdf": {
+    "_comentario": "Sem IFC de arquitetura: ambientes e esquadrias lidos da planta baixa em PDF (P02, 1:50). 'regiao' = retângulo da planta na folha, em pt (x0, y0, x1, y1).",
+    "arquivo": "entrada/P02_CAR_ARQ_PL_B2Q_EDI_R00.pdf",
+    "escala": 50,
+    "plantas": [
+      {
+        "nome": "Planta baixa térreo",
+        "regiao": [
+          100,
+          80,
+          1250,
+          1150
+        ],
+        "pavimentos": [
+          "Térreo"
+        ]
+      },
+      {
+        "nome": "Planta baixa tipo",
+        "regiao": [
+          100,
+          1260,
+          1250,
+          2290
+        ],
+        "pavimentos": [
+          "2º Pav (Tipo)",
+          "3º Pav",
+          "4º Pav",
+          "5º Pav",
+          "6º Pav",
+          "7º Pav",
+          "8º Pav",
+          "9º Pav",
+          "10º Pav",
+          "11º Pav",
+          "12º Pav"
+        ]
+      }
+    ],
+    "folga_vao_porta": [
+      0.04,
+      0.1
+    ],
+    "folga_vao_janela": [
+      -0.01,
+      0.04
+    ]
+  }
 }

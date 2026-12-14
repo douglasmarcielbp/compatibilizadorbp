@@ -7,13 +7,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
 <style>
-  :root { --azul:#1f2a44; --azul2:#2e3c5e; --cinza:#f4f5f7; --borda:#d9dde4; --texto:#1c2230; --sub:#5d6778;
+  :root { --azul:#0b1f6b; --azul2:#1c3290; --cinza:#f4f5f7; --borda:#d9dde4; --texto:#1c2230; --sub:#5d6778;
           --baixa:#2d9cdb; --media:#f2c94c; --alta:#eb5757; --critica:#9b1c1c; }
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; font-family:"IBM Plex Sans",system-ui,sans-serif; color:var(--texto); background:#fff; overflow:hidden; }
   header { height:48px; display:flex; align-items:center; gap:14px; padding:0 14px; border-bottom:1px solid var(--borda); background:#fff; }
   .marca { display:flex; align-items:center; gap:8px; font-weight:600; color:var(--azul); white-space:nowrap; }
-  .marca .simbolo { width:26px; height:26px; border-radius:6px; background:var(--azul); color:#fff; display:grid; place-items:center; font-size:12px; letter-spacing:.5px; }
+  .marca .simbolo { display:grid; place-items:center; }
   nav.abas { display:flex; gap:2px; overflow-x:auto; }
   nav.abas button { border:0; background:none; padding:14px 12px 12px; font:inherit; font-size:14px; color:var(--sub); cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; }
   nav.abas button.ativa { color:var(--azul); border-bottom-color:var(--azul); font-weight:600; }
@@ -58,7 +58,7 @@
 </head>
 <body>
 <header>
-  <div class="marca"><span class="simbolo">BP</span><span>Compatibilizador</span><span id="nomeEmp" style="font-weight:400;color:var(--sub)"></span></div>
+  <div class="marca"><span class="simbolo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 40.75 42.52" width="20" height="22" aria-hidden="true"><g fill="#0b1f6b"><polygon points="15.33 42.52 21.09 39.2 21.09 3.32 15.33 0 15.33 42.52"/><polygon points="7.67 39.18 13.42 42.51 13.42 .01 7.67 3.34 7.67 39.18"/><polygon points="23 38.09 28.75 34.77 28.75 7.75 23 4.43 23 38.09"/><polygon points="0 34.76 5.75 38.08 5.75 4.44 0 7.76 0 34.76"/></g></svg></span><span>Compatibilizador</span><span id="nomeEmp" style="font-weight:400;color:var(--sub)"></span></div>
   <nav class="abas" id="abas"></nav>
 </header>
 <main>
@@ -128,6 +128,7 @@ const ABAS = [
   { id:"hidrossanitaria", nome:"Hidrossanitária" },
   { id:"eletrica", nome:"Elétrica" },
   { id:"climatizacao", nome:"Climatização" },
+  { id:"glp", nome:"GLP" },
   { id:"quantitativos", nome:"Quantitativos" },
 ];
 const COR_GRAV = { "baixa":"#2d9cdb", "média":"#c9a227", "alta":"#eb5757", "crítica":"#9b1c1c" };
@@ -263,11 +264,15 @@ for (const a of ABAS) {
   b.onclick = () => trocarAba(a.id); abasEl.appendChild(b);
 }
 
+// base de contexto das instalações: IFC de arquitetura ou, sem ele, a estrutura dos DWG
+const BASE = () => grupos.arquitetura ? "arquitetura" : "estrutura";
+const INSTAL = ["hidrossanitaria","eletrica","climatizacao","glp"];
+
 function pavElev(i) { return estado.pavimentos[i] ? estado.pavimentos[i].elevacao : 0; }
 
 function categoriasDaAba(aba) {
   const set = new Map();
-  const fontes = aba === "implantacao" ? [] : aba === "estrutura" ? ["arquitetura"] : aba === "arquitetura" ? ["arquitetura"] : [aba];
+  const fontes = aba === "implantacao" ? [] : aba === "estrutura" ? [grupos.estrutura ? "estrutura" : BASE()] : aba === "arquitetura" ? [BASE()] : [aba];
   for (const f of fontes) if (grupos[f]) grupos[f].children.forEach(m => {
     if (aba === "estrutura" && !["parede","laje"].includes(m.userData.categoria)) return;
     set.set(m.userData.categoria, m.userData.cor);
@@ -288,17 +293,18 @@ function montarCategorias() {
 
 function aplicarVisibilidade() {
   const aba = estado.aba, pav = estado.pav;
-  const corteAtivo = estado.corte || (["hidrossanitaria","eletrica","climatizacao"].includes(aba) && pav >= 0);
+  const corteAtivo = estado.corte || (INSTAL.includes(aba) && pav >= 0);
   planoCorte.constant = corteAtivo && pav >= 0 ? pavElev(pav) + 1.20 : (estado.corte ? pavElev(Math.max(pav, 0)) + 1.20 : 1e6);
   for (const [nome, g] of Object.entries(grupos)) {
     if (!g || nome === "implantacao") continue;
-    const ehBase = nome === "arquitetura";
-    const instal = ["hidrossanitaria","eletrica"].includes(aba);
-    g.visible = (nome === aba) || (ehBase && ["arquitetura","estrutura","hidrossanitaria","eletrica","climatizacao"].includes(aba));
+    const ehBase = nome === BASE();
+    const instal = INSTAL.includes(aba);
+    const baseVisivel = ehBase && (aba === "arquitetura" || INSTAL.includes(aba) || (aba === "estrutura" && !grupos.estrutura));
+    g.visible = (nome === aba) || baseVisivel;
     g.children.forEach(m => {
       const c = m.userData;
       let vis = true;
-      if (nome === aba || (ehBase && aba === "estrutura")) vis = estado.visiveisCat[c.categoria] !== false;
+      if (nome === aba || (ehBase && ["estrutura","arquitetura"].includes(aba))) vis = estado.visiveisCat[c.categoria] !== false;
       if (aba === "estrutura" && ehBase) vis = vis && ["parede","laje"].includes(c.categoria);
       if (instal && ehBase) vis = ["parede","laje"].includes(c.categoria);
       if (pav >= 0) vis = vis && (instal ? c.pav_idx === pav : c.pav_idx <= pav);
@@ -328,9 +334,12 @@ function trocarAba(id) {
   document.getElementById("painelQuant").style.display = quant ? "block" : "none";
   const vazio = document.getElementById("vazio");
   const aviso = document.getElementById("avisoAba"); aviso.innerHTML = "";
-  let semDados = !quant && id !== "implantacao" && !grupos[id] && !["estrutura"].includes(id);
+  let semDados = !quant && id !== "implantacao" && !grupos[id] && !(["estrutura","arquitetura"].includes(id) && grupos[BASE()]);
   if (id === "implantacao" && !grupos.implantacao) semDados = true;
-  if (id === "estrutura" && grupos.arquitetura) aviso.innerHTML = `<div class="aviso">Paredes e lajes vindas do IFC de arquitetura. Fôrmas, telas e fundação entram quando os DWG/DXF da estrutura (P05–P33, MF2186) forem processados.</div>`;
+  const fonteEst = estado.camadas.estrutura && estado.camadas.estrutura.fonte;
+  if (id === "estrutura" && !grupos.estrutura && grupos.arquitetura) aviso.innerHTML = `<div class="aviso">Paredes e lajes vindas do IFC de arquitetura.</div>`;
+  if (id === "estrutura" && grupos.estrutura && fonteEst) aviso.innerHTML = `<div class="aviso">Paredes e lajes das plantas de fôrma (DWG). Vergas e peitoris completados com as alturas das esquadrias da arquitetura.</div>`;
+  if (id === "arquitetura" && !grupos.arquitetura && grupos.estrutura) aviso.innerHTML = `<div class="aviso">Sem IFC de arquitetura: o bloco é mostrado pela estrutura de concreto (plantas de fôrma).</div>`;
   if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${estado.implantacao.aviso}</div>`;
   vazio.style.display = semDados ? "grid" : "none";
   vazio.innerHTML = semDados ? `<div><b>Sem dados processados para ${ABAS.find(a=>a.id===id).nome}.</b><br>Envie os arquivos do projetista em Arquivos e rode o processamento.</div>` : "";
@@ -377,17 +386,24 @@ function montarImplantacao(imp) {
       ln.userData = { categoria:"curvas de nível", cor:"#a0886a", nome:`Curva ${fmt(c.cota)}` }; g.add(ln);
     }
   }
-  const bloco = grupos.arquitetura;
+  const bloco = grupos[BASE()];
   for (const t of imp.torres) {
     const pos = P(t.E, t.N, t.cota_arquitetura);
-    let obj;
-    if (bloco) { obj = bloco.clone(true); obj.visible = true; obj.children.forEach(m => { m.visible = true; m.material = m.material.clone(); m.material.clippingPlanes = []; }); }
-    else obj = new THREE.Mesh(new THREE.BoxGeometry(20, 33, 12).translate(0, 16.5, 0), material("#e8e4dc"));
+    const obj = new THREE.Group();
+    let interno;
+    if (bloco) { interno = bloco.clone(true); interno.visible = true; interno.children.forEach(m => { m.visible = true; m.material = m.material.clone(); m.material.clippingPlanes = []; }); }
+    else interno = new THREE.Mesh(new THREE.BoxGeometry(20, 33, 12).translate(0, 16.5, 0), material("#e8e4dc"));
+    // inserção na origem do IFC (QD24) ou no centro do bloco; a cota é a do piso do térreo
+    const c0 = imp.centro_local_ifc || [0, 0];
+    if (t.referencia === "origem_ifc") interno.position.set(c0[0], -(t.z_piso_local || 0), -c0[1]);
+    else interno.position.y = -(t.z_piso_local || 0);
+    obj.add(interno);
     obj.position.copy(pos); obj.rotation.y = THREE.MathUtils.degToRad(t.angulo || 0);
     obj.userData = { categoria:"torres", cor:"#e8e4dc", nome:`Bloco ${t.bloco}` };
     g.add(obj);
     // platô: cota bruta = piso − 0,40
     const pl = new THREE.Mesh(new THREE.BoxGeometry(26, 0.4, 18), new THREE.MeshStandardMaterial({ color:"#cbbf9f", roughness:1 }));
+    if (t.cota_terraplanagem == null) continue;
     pl.position.copy(P(t.E, t.N, t.cota_terraplanagem - 0.2)); pl.rotation.y = obj.rotation.y;
     pl.userData = { categoria:"platôs", cor:"#cbbf9f", nome:`Platô bloco ${t.bloco} (terraplanagem ${fmt(t.cota_terraplanagem)})` };
     g.add(pl);
@@ -408,6 +424,10 @@ function desenharEtiquetas() {
     const o = estado.implantacao.origem;
     const itens = [...estado.implantacao.torres.map(t => ({ ...t, nome:`Bloco ${t.bloco}` })), ...(estado.implantacao.lazer || [])];
     for (const t of itens) {
+      if (t.cota_terraplanagem == null) {
+        addEtiqueta(new THREE.Vector3(t.E - o.E, t.cota_arquitetura - o.cota + (t.bloco ? 36 : 2), -(t.N - o.N)), `${t.nome} · piso ${fmt(t.cota_arquitetura)}`, "#0b1f6b");
+        continue;
+      }
       const dif = (t.cota_arquitetura - t.cota_terraplanagem);
       const g = Math.abs(dif) <= .005 ? null : Math.abs(dif) <= .05 ? "baixa" : Math.abs(dif) <= .15 ? "média" : "alta";
       addEtiqueta(new THREE.Vector3(t.E - o.E, t.cota_arquitetura - o.cota + (t.bloco ? 36 : 2), -(t.N - o.N)),
@@ -469,13 +489,13 @@ function animarCamera(pos, alvo) {
 function mostrarQuantitativos() {
   const q = estado.quant, box = document.getElementById("painelQuant");
   if (!q) { box.innerHTML = "<p>Sem quantitativos processados.</p>"; return; }
-  const nomes = { estrutura:"Estrutura (concreto, fôrma)", hidrossanitaria:"Hidrossanitária", eletrica:"Elétrica" };
-  const arq = { estrutura:"Estrutura", hidrossanitaria:"Hidrossanitaria", eletrica:"Eletrica" };
+  const nomes = { arquitetura:"Arquitetura (esquadrias e ambientes)", estrutura:"Estrutura (concreto, fôrma)", hidrossanitaria:"Hidrossanitária", eletrica:"Elétrica", climatizacao:"Climatização", glp:"GLP" };
+  const arq = { arquitetura:"Arquitetura", estrutura:"Estrutura", hidrossanitaria:"Hidrossanitaria", eletrica:"Eletrica", climatizacao:"Climatizacao", glp:"GLP" };
   box.innerHTML = `<h2 style="color:var(--azul);margin-top:0">Quantitativos — por torre e ${q.num_torres} torres</h2>` +
     Object.entries(q.disciplinas).map(([d, linhas]) => `
       <h3>${nomes[d] || d} <a class="btn" style="font-size:12px;margin-left:8px" href="${DADOS}Quantitativos_${arq[d] || d}_QD24.xlsx" download>Baixar xlsx</a></h3>
       <table><tr><th>Grupo</th><th>Item</th><th>Un.</th><th style="text-align:right">Por torre</th><th style="text-align:right">${q.num_torres} torres</th></tr>
-      ${linhas.map(l => `<tr><td>${l.grupo}</td><td>${l.item}</td><td>${l.unidade}</td><td class="num">${fmt(l.por_torre)}</td><td class="num">${fmt(l.por_torre * q.num_torres)}</td></tr>`).join("")}
+      ${linhas.map(l => `<tr><td>${l.grupo}</td><td>${l.item}</td><td>${l.unidade}</td><td class="num">${fmt(l.por_torre, l.unidade === "un" ? 0 : 2)}</td><td class="num">${fmt(l.por_torre * q.num_torres, l.unidade === "un" ? 0 : 2)}</td></tr>`).join("")}
       </table>`).join("");
 }
 
@@ -551,7 +571,7 @@ window.addEventListener("keydown", (e) => { if (e.key === "Escape") { estado.fer
 // ------------------------------------------------------------------ câmera
 function vistaGeral() {
   const box = new THREE.Box3();
-  const alvo = estado.aba === "implantacao" ? grupos.implantacao : (grupos[estado.aba] || grupos.arquitetura);
+  const alvo = estado.aba === "implantacao" ? grupos.implantacao : (grupos[estado.aba] || grupos[BASE()]);
   if (!alvo) return;
   if (estado.aba === "implantacao") alvo.children.filter(o => o.userData.categoria === "torres").forEach(o => box.expandByObject(o));
   else box.setFromObject(alvo);
@@ -585,7 +605,7 @@ function loop() {
   redimensionar(); loop();
   const st = document.getElementById("status");
   try { const r = await json(DADOS + "resumo.json"); document.getElementById("nomeEmp").textContent = "· " + r.empreendimento + (r.exemplo ? " (dados de exemplo)" : ""); } catch (e) {}
-  for (const d of ["arquitetura", "hidrossanitaria", "eletrica", "climatizacao"]) {
+  for (const d of ["arquitetura", "estrutura", ...INSTAL]) {
     st.textContent = "Carregando " + d + "…";
     const g = await carregarDisciplina(d);
     if (g) { g.visible = false; grupos[d] = g; cena.add(g); }

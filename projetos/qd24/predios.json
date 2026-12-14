@@ -1,18 +1,78 @@
 {
-  "_aviso": "COORDENADAS DE EXEMPLO. Substituir pelos pontos de inserção reais (UTM SIRGAS 2000, fuso 22S) do projeto de implantação.",
-  "_convencao_angulo": "graus, anti-horário a partir do eixo E (leste), aplicado ao eixo X local do bloco tipo",
+  "_fonte": "Pontos de inserção do bloco 'BLOCO 12 PAV GO' (origem do modelo Revit = origem do IFC) no DWG de pavimentação PRJ_PAV_EXE_ROYAL-CARIBE e no de drenagem ACAD-DRN; cota de piso do térreo pelos textos da camada NUMERAÇÃO BLOCOS (Ruas, Vagas e Platôs).",
+  "_sistema": "UTM SIRGAS 2000, fuso 22S (E, N em metros). Ângulo em graus, anti-horário a partir do leste, aplicado ao eixo X do IFC.",
   "torres": [
-    {"bloco": "01", "E": 806120.0, "N": 8255310.0, "angulo": 131, "cota_arquitetura": 1160.60, "cota_terraplanagem": 1160.60},
-    {"bloco": "02", "E": 806150.0, "N": 8255345.0, "angulo": 131, "cota_arquitetura": 1160.90, "cota_terraplanagem": 1160.82},
-    {"bloco": "03", "E": 806180.0, "N": 8255380.0, "angulo": 131, "cota_arquitetura": 1161.20, "cota_terraplanagem": 1161.20},
-    {"bloco": "04", "E": 806230.0, "N": 8255330.0, "angulo": 311, "cota_arquitetura": 1161.00, "cota_terraplanagem": 1160.75},
-    {"bloco": "05", "E": 806200.0, "N": 8255295.0, "angulo": 311, "cota_arquitetura": 1160.70, "cota_terraplanagem": 1160.68},
-    {"bloco": "06", "E": 806170.0, "N": 8255260.0, "angulo": 311, "cota_arquitetura": 1160.40, "cota_terraplanagem": 1160.40},
-    {"bloco": "07", "E": 806260.0, "N": 8255365.0, "angulo": 131, "cota_arquitetura": 1161.30, "cota_terraplanagem": 1161.10}
+    {
+      "bloco": "01",
+      "E": 793329.624,
+      "N": 8255983.764,
+      "angulo": 131.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1165.2,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "02",
+      "E": 793352.71,
+      "N": 8255957.22,
+      "angulo": 131.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1164.6,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "03",
+      "E": 793335.51,
+      "N": 8255939.28,
+      "angulo": 311.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1164.0,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "04",
+      "E": 793375.8,
+      "N": 8255930.68,
+      "angulo": 131.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1164.0,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "05",
+      "E": 793358.6,
+      "N": 8255912.74,
+      "angulo": 311.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1163.2,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "06",
+      "E": 793398.89,
+      "N": 8255904.13,
+      "angulo": 131.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1163.0,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    },
+    {
+      "bloco": "07",
+      "E": 793381.69,
+      "N": 8255886.2,
+      "angulo": 311.02,
+      "cota_terraplanagem": null,
+      "cota_arquitetura": 1162.4,
+      "referencia": "origem_ifc",
+      "z_piso_local": 0.1
+    }
   ],
-  "lazer": [
-    {"nome": "Quadra", "E": 806210.0, "N": 8255400.0, "cota_arquitetura": 1161.50, "cota_terraplanagem": 1161.50},
-    {"nome": "Piscinas", "E": 806240.0, "N": 8255280.0, "cota_arquitetura": 1160.80, "cota_terraplanagem": 1160.55},
-    {"nome": "Gourmet", "E": 806255.0, "N": 8255300.0, "cota_arquitetura": 1160.90, "cota_terraplanagem": 1160.88}
-  ]
+  "lazer": [],
+  "_referencia": "Inserção do bloco = origem do IFC (x=0, y=0). z_piso_local = cota do piso do térreo no IFC (0,10)."
 }

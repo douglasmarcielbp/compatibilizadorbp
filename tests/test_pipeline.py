@@ -93,3 +93,44 @@ def test_diferenca_cotas():
              {"nome": "Bloco 02", "E": 0, "N": 0, "cota_arquitetura": 1161.0, "cota_terraplanagem": 1160.75}]
     r = regras.diferenca_cotas(itens, {"leve": 0.05, "media": 0.15})
     assert len(r) == 1 and r[0].gravidade == "alta" and "+25 cm" in r[0].descricao
+
+
+def test_local_para_utm_insercao_na_origem_do_ifc():
+    # QD24: o bloco do DWG de implantação é inserido na origem do IFC; cota = piso do térreo
+    torre = {"E": 1000.0, "N": 2000.0, "angulo": 90, "cota_arquitetura": 1165.2,
+             "referencia": "origem_ifc", "z_piso_local": 0.10}
+    p = co.local_para_utm(np.array([[1.0, 0.0, 0.10]]), (-1.1229, 0.2713), torre)[0]
+    assert p == pytest.approx([1000.0, 2001.0, 1165.2])
+
+
+def test_paredes_por_pares_e_borda_da_regiao():
+    from pipeline.paredes_dwg import planta_paredes
+    # parede de 11 cm (em cm, como na fôrma) com a face externa exatamente na borda da região
+    ents = [{"tipo": "linha", "pts": [(0, 0), (303, 0)]}, {"tipo": "linha", "pts": [(11, 11), (303, 11)]}]
+    planta, esps = planta_paredes(ents, 0.01, [0, 0, 303, 11])
+    assert planta is not None and planta.area == pytest.approx(2.92 * 0.11, rel=0.02)
+    assert esps[0] == pytest.approx(0.11)
+
+
+def test_vao_da_esquadria_na_parede():
+    from shapely.geometry import box
+    from shapely.ops import unary_union
+    from pipeline.arquitetura_pdf import _vao_da_esquadria
+    # parede horizontal com vão de 87 cm e uma parede vertical perto (ambiente estreito não pode virar vão)
+    paredes = unary_union([box(0, 0, 2.0, 0.11), box(2.87, 0, 5.0, 0.11), box(0, 0, 0.11, 3), box(1.2, 0, 1.31, 3)])
+    g, larg, d = _vao_da_esquadria(paredes, (2.4, -0.3), 0.80)
+    assert larg == pytest.approx(0.87, abs=0.01)
+    assert g.bounds[0] == pytest.approx(2.0, abs=0.01)
+
+
+def test_comparar_concreto_com_tabela():
+    from pipeline.quantitativos import comparar_concreto
+    from pipeline.estrutura import _extrudar
+    from shapely.geometry import box
+    v, f = _extrudar(box(0, 0, 10, 1), 0, 2)  # 20 m³
+    par = Elemento(guid="p", classe="DWG", nome="p", categoria="parede", verts=v, faces=f, pavimento="Térreo")
+    linhas = comparar_concreto([par], {"itens": [{"item": "Térreo", "m3": 25.0, "paredes": "Térreo"},
+                                                   {"item": "Torre", "m3": 20.0, "paredes": "*"}]}, PAVS)
+    assert linhas[1]["por_torre"] == pytest.approx(20.0) and "+0%" in linhas[1]["item"]
+    assert linhas[0]["por_torre"] == pytest.approx(20.0)
+    assert "-20%" in linhas[0]["item"]

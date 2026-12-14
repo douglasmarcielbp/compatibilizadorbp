@@ -85,25 +85,25 @@
     "por_torre": 44.0
    },
    {
-    "grupo": "Pontos e quadros",
+    "grupo": "Pontos, quadros e equipamentos",
     "item": "comando",
     "unidade": "un",
     "por_torre": 11
    },
    {
-    "grupo": "Pontos e quadros",
+    "grupo": "Pontos, quadros e equipamentos",
     "item": "quadro",
     "unidade": "un",
     "por_torre": 11
    },
    {
-    "grupo": "Pontos e quadros",
+    "grupo": "Pontos, quadros e equipamentos",
     "item": "tomada",
     "unidade": "un",
     "por_torre": 11
    },
    {
-    "grupo": "Pontos e quadros",
+    "grupo": "Pontos, quadros e equipamentos",
     "item": "tomada 20A",
     "unidade": "un",
     "por_torre": 11
@@ -113,6 +113,12 @@
     "item": "Eletroduto embutido na laje",
     "unidade": "m",
     "por_torre": 132.56
+   },
+   {
+    "grupo": "Indicadores",
+    "item": "Eletroduto embutido nas paredes de concreto",
+    "unidade": "m",
+    "por_torre": 3.08
    }
   ]
  }
