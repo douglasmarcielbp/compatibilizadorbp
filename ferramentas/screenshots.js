@@ -10,7 +10,7 @@ const fs = require("fs");
 const path = require("path");
 
 const URL = process.env.URL_VIEWER || "http://localhost:8765/viewer/index.html?dados=../projetos/qd24/saida/";
-const ABAS = ["implantacao", "arquitetura", "estrutura", "hidrossanitaria", "eletrica", "climatizacao", "quantitativos"];
+const ABAS = (process.env.ABAS || "implantacao,arquitetura,estrutura,hidrossanitaria,eletrica,climatizacao,glp,quantitativos").split(",");
 const SAIDA = path.join(__dirname, "..", "capturas");
 
 (async () => {

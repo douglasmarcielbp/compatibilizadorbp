@@ -15,6 +15,8 @@ def cliente(tmp_path_factory):
     os.environ["COMPAT_SENHA"] = "teste"
     import app.main as m
     importlib.reload(m)
+    # a saída versionada traz os apontamentos do projeto real; o teste começa do zero com o exemplo
+    (m.SAIDA / "apontamentos.json").write_text("[]", encoding="utf-8")
     return TestClient(m.app), m
 
 

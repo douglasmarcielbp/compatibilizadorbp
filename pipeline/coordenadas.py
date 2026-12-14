@@ -34,15 +34,18 @@ def local_para_utm(pontos: np.ndarray, centro: tuple[float, float], torre: dict)
     """Ponto IFC local do bloco tipo -> (E, N, cota) da torre.
 
     O ângulo (graus, anti-horário a partir do leste) gira o eixo X local do bloco.
-    A cota soma a cota de piso da arquitetura da torre.
+    O ponto de inserção (E, N) da torre é o centro do bloco, ou a origem do IFC quando
+    `referencia` = "origem_ifc" (caso do QD24: bloco do DWG de implantação inserido na origem do modelo).
+    A cota soma a cota de piso da arquitetura da torre, descontando `z_piso_local` (cota do piso do
+    térreo no IFC).
     """
     p = np.asarray(pontos, dtype=float).reshape(-1, 3)
-    cx, cy = centro
+    cx, cy = (0.0, 0.0) if torre.get("referencia") == "origem_ifc" else centro
     a = math.radians(float(torre.get("angulo", 0.0)))
     dx, dy = p[:, 0] - cx, p[:, 1] - cy
     e = torre["E"] + dx * math.cos(a) - dy * math.sin(a)
     n = torre["N"] + dx * math.sin(a) + dy * math.cos(a)
-    z = torre.get("cota_arquitetura", 0.0) + p[:, 2]
+    z = torre.get("cota_arquitetura", 0.0) + p[:, 2] - float(torre.get("z_piso_local", 0.0))
     return np.column_stack([e, n, z])
 
 

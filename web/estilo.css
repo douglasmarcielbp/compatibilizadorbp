@@ -1,14 +1,14 @@
 /* Identidade visual BP: IBM Plex, interface clara e sóbria, botões em azul-marinho.
-   Substitua web/marca.svg pelo logo oficial da BP. */
+   Logo: web/logo-bp.svg (cores originais), web/logo-bp-branca.svg (fundo escuro), web/marca.svg (símbolo). */
 @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap");
-:root { --azul:#1f2a44; --azul2:#2e3c5e; --fundo:#f6f7f9; --borda:#dde1e7; --texto:#1c2230; --sub:#5d6778;
+:root { --azul:#0b1f6b; --azul2:#1c3290; --fundo:#f6f7f9; --borda:#dde1e7; --texto:#1c2230; --sub:#5d6778;
         --baixa:#2d9cdb; --media:#c9a227; --alta:#eb5757; --critica:#9b1c1c; --ok:#27ae60; }
 * { box-sizing:border-box; }
 body { margin:0; font-family:"IBM Plex Sans",system-ui,sans-serif; color:var(--texto); background:var(--fundo); font-size:14px; }
 .app { display:grid; grid-template-columns:220px 1fr; min-height:100vh; }
 .lateral { background:#fff; border-right:1px solid var(--borda); padding:16px 12px; display:flex; flex-direction:column; gap:4px; position:sticky; top:0; height:100vh; }
 .marca { display:flex; align-items:center; gap:10px; padding:4px 8px 18px; font-weight:600; color:var(--azul); }
-.marca img { width:32px; height:32px; }
+.marca img { width:58px; height:auto; }
 .marca small { display:block; font-weight:400; color:var(--sub); font-size:12px; }
 .lateral a { padding:9px 10px; border-radius:6px; color:var(--texto); text-decoration:none; }
 .lateral a:hover { background:var(--fundo); }

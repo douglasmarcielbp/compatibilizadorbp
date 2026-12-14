@@ -1,0 +1,7370 @@
+{
+ "disciplina": "climatizacao",
+ "bytes": 1907020,
+ "arquivo": "climatizacao.b64.txt",
+ "camadas": [
+  {
+   "id": "frigorígena|2º Pav (Tipo)",
+   "tipo": "tubos",
+   "seg": [
+    0,
+    288
+   ],
+   "raio": [
+    288,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1315403 Ø60",
+     "3zRITiPDnAxv168D2RjGoT"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1315560 Ø60",
+     "3zRITiPDnAxv168D2RjGm_"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1315615 Ø60",
+     "3zRITiPDnAxv168D2RjGt9"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1328405 Ø60",
+     "3HUkfQprD9HgBQTNHPFPAU"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1328985 Ø60",
+     "3HUkfQprD9HgBQTNHPFP3I"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1331369 Ø60",
+     "3HUkfQprD9HgBQTNHPFOSY"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1331855 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EDS"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1331972 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EBN"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1332034 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EAH"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1332310 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EM5"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1332313 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EMA"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1332315 Ø60",
+     "3g2lQ2zbj7x855nZ5c1EM8"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|Térreo",
+   "tipo": "tubos",
+   "seg": [
+    336,
+    288
+   ],
+   "raio": [
+    624,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334571 Ø60",
+     "26o5mYYxjFD8FP6ExpNG2E"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334583 Ø60",
+     "26o5mYYxjFD8FP6ExpNG2I"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334596 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3X"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334601 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3i"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334604 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3f"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334626 Ø60",
+     "26o5mYYxjFD8FP6ExpNG37"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334639 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3A"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334651 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3U"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334653 Ø60",
+     "26o5mYYxjFD8FP6ExpNG3O"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334669 Ø60",
+     "26o5mYYxjFD8FP6ExpNG0e"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334671 Ø60",
+     "26o5mYYxjFD8FP6ExpNG0g"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334673 Ø60",
+     "26o5mYYxjFD8FP6ExpNG0q"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|3º Pav",
+   "tipo": "tubos",
+   "seg": [
+    672,
+    288
+   ],
+   "raio": [
+    960,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334711 Ø60",
+     "26o5mYYxjFD8FP6ExpNG0I"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334723 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1c"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334736 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1r"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334741 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1m"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334744 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1z"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334766 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1B"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334779 Ø60",
+     "26o5mYYxjFD8FP6ExpNG1U"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334791 Ø60",
+     "26o5mYYxjFD8FP6ExpNGEY"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334793 Ø60",
+     "26o5mYYxjFD8FP6ExpNGEi"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334809 Ø60",
+     "26o5mYYxjFD8FP6ExpNGEy"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334811 Ø60",
+     "26o5mYYxjFD8FP6ExpNGE_"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334813 Ø60",
+     "26o5mYYxjFD8FP6ExpNGEu"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|4º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1008,
+    288
+   ],
+   "raio": [
+    1296,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334851 Ø60",
+     "26o5mYYxjFD8FP6ExpNGFc"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334863 Ø60",
+     "26o5mYYxjFD8FP6ExpNGFg"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334876 Ø60",
+     "26o5mYYxjFD8FP6ExpNGFv"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334881 Ø60",
+     "26o5mYYxjFD8FP6ExpNGF4"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334884 Ø60",
+     "26o5mYYxjFD8FP6ExpNGF1"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334906 Ø60",
+     "26o5mYYxjFD8FP6ExpNGFV"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334919 Ø60",
+     "26o5mYYxjFD8FP6ExpNGCY"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334931 Ø60",
+     "26o5mYYxjFD8FP6ExpNGCs"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334933 Ø60",
+     "26o5mYYxjFD8FP6ExpNGCm"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334949 Ø60",
+     "26o5mYYxjFD8FP6ExpNGC0"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334951 Ø60",
+     "26o5mYYxjFD8FP6ExpNGC2"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334953 Ø60",
+     "26o5mYYxjFD8FP6ExpNGCC"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|5º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1344,
+    288
+   ],
+   "raio": [
+    1632,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1334991 Ø60",
+     "26o5mYYxjFD8FP6ExpNGDg"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335003 Ø60",
+     "26o5mYYxjFD8FP6ExpNGD_"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335016 Ø60",
+     "26o5mYYxjFD8FP6ExpNGDD"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335021 Ø60",
+     "26o5mYYxjFD8FP6ExpNGD8"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335024 Ø60",
+     "26o5mYYxjFD8FP6ExpNGDL"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335046 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAZ"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335059 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAs"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335071 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAw"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335073 Ø60",
+     "26o5mYYxjFD8FP6ExpNGA4"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335089 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAK"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335091 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAM"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335093 Ø60",
+     "26o5mYYxjFD8FP6ExpNGAG"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|6º Pav",
+   "tipo": "tubos",
+   "seg": [
+    1680,
+    288
+   ],
+   "raio": [
+    1968,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335131 Ø60",
+     "26o5mYYxjFD8FP6ExpNGB_"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335143 Ø60",
+     "26o5mYYxjFD8FP6ExpNGB2"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335156 Ø60",
+     "26o5mYYxjFD8FP6ExpNGBH"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335161 Ø60",
+     "26o5mYYxjFD8FP6ExpNGBS"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335164 Ø60",
+     "26o5mYYxjFD8FP6ExpNGBP"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335186 Ø60",
+     "26o5mYYxjFD8FP6ExpNG8t"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335199 Ø60",
+     "26o5mYYxjFD8FP6ExpNG8w"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335211 Ø60",
+     "26o5mYYxjFD8FP6ExpNG8E"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335213 Ø60",
+     "26o5mYYxjFD8FP6ExpNG88"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335229 Ø60",
+     "26o5mYYxjFD8FP6ExpNG8O"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335231 Ø60",
+     "26o5mYYxjFD8FP6ExpNG8Q"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335233 Ø60",
+     "26o5mYYxjFD8FP6ExpNG9a"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|7º Pav",
+   "tipo": "tubos",
+   "seg": [
+    2016,
+    288
+   ],
+   "raio": [
+    2304,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335271 Ø60",
+     "26o5mYYxjFD8FP6ExpNG92"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335283 Ø60",
+     "26o5mYYxjFD8FP6ExpNG9M"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335296 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsb"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335301 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsW"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335304 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsj"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335326 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsx"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335339 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsE"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335351 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsI"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335353 Ø60",
+     "26o5mYYxjFD8FP6ExpNJsS"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335369 Ø60",
+     "26o5mYYxjFD8FP6ExpNJti"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335371 Ø60",
+     "26o5mYYxjFD8FP6ExpNJtk"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335373 Ø60",
+     "26o5mYYxjFD8FP6ExpNJte"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|8º Pav",
+   "tipo": "tubos",
+   "seg": [
+    2352,
+    288
+   ],
+   "raio": [
+    2640,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335411 Ø60",
+     "26o5mYYxjFD8FP6ExpNJtM"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335423 Ø60",
+     "26o5mYYxjFD8FP6ExpNJtQ"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335436 Ø60",
+     "26o5mYYxjFD8FP6ExpNJqf"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335441 Ø60",
+     "26o5mYYxjFD8FP6ExpNJqq"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335444 Ø60",
+     "26o5mYYxjFD8FP6ExpNJqn"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335466 Ø60",
+     "26o5mYYxjFD8FP6ExpNJqF"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335479 Ø60",
+     "26o5mYYxjFD8FP6ExpNJqI"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335491 Ø60",
+     "26o5mYYxjFD8FP6ExpNJrc"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335493 Ø60",
+     "26o5mYYxjFD8FP6ExpNJrW"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335509 Ø60",
+     "26o5mYYxjFD8FP6ExpNJrm"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335511 Ø60",
+     "26o5mYYxjFD8FP6ExpNJro"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335513 Ø60",
+     "26o5mYYxjFD8FP6ExpNJry"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|9º Pav",
+   "tipo": "tubos",
+   "seg": [
+    2688,
+    288
+   ],
+   "raio": [
+    2976,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335551 Ø60",
+     "26o5mYYxjFD8FP6ExpNJrQ"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335563 Ø60",
+     "26o5mYYxjFD8FP6ExpNJok"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335576 Ø60",
+     "26o5mYYxjFD8FP6ExpNJoz"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335581 Ø60",
+     "26o5mYYxjFD8FP6ExpNJou"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335584 Ø60",
+     "26o5mYYxjFD8FP6ExpNJo5"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335606 Ø60",
+     "26o5mYYxjFD8FP6ExpNJoJ"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335619 Ø60",
+     "26o5mYYxjFD8FP6ExpNJpc"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335631 Ø60",
+     "26o5mYYxjFD8FP6ExpNJpg"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335633 Ø60",
+     "26o5mYYxjFD8FP6ExpNJpq"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335649 Ø60",
+     "26o5mYYxjFD8FP6ExpNJp4"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335653 Ø60",
+     "26o5mYYxjFD8FP6ExpNJp0"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335651 Ø60",
+     "26o5mYYxjFD8FP6ExpNJp6"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|10º Pav",
+   "tipo": "tubos",
+   "seg": [
+    3024,
+    288
+   ],
+   "raio": [
+    3312,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335691 Ø60",
+     "26o5mYYxjFD8FP6ExpNJmk"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335703 Ø60",
+     "26o5mYYxjFD8FP6ExpNJmo"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335716 Ø60",
+     "26o5mYYxjFD8FP6ExpNJm1"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335721 Ø60",
+     "26o5mYYxjFD8FP6ExpNJmC"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335724 Ø60",
+     "26o5mYYxjFD8FP6ExpNJm9"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335746 Ø60",
+     "26o5mYYxjFD8FP6ExpNJnd"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335759 Ø60",
+     "26o5mYYxjFD8FP6ExpNJng"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335771 Ø60",
+     "26o5mYYxjFD8FP6ExpNJn_"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335773 Ø60",
+     "26o5mYYxjFD8FP6ExpNJnu"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335789 Ø60",
+     "26o5mYYxjFD8FP6ExpNJn8"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335791 Ø60",
+     "26o5mYYxjFD8FP6ExpNJnA"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335793 Ø60",
+     "26o5mYYxjFD8FP6ExpNJnK"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|11º Pav",
+   "tipo": "tubos",
+   "seg": [
+    3360,
+    288
+   ],
+   "raio": [
+    3648,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335831 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ_o"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335843 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ_6"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335856 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ_L"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335861 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ_G"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335864 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ_T"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335886 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$h"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335899 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$_"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335911 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$2"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335913 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$C"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335929 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$S"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335931 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$U"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335933 Ø60",
+     "26o5mYYxjFD8FP6ExpNJ$O"
+    ]
+   ]
+  },
+  {
+   "id": "frigorígena|12º Pav",
+   "tipo": "tubos",
+   "seg": [
+    3696,
+    288
+   ],
+   "raio": [
+    3984,
+    48
+   ],
+   "n": 12,
+   "categoria": "frigorígena",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#2d9cdb",
+   "elementos": [
+    [
+     0,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335971 Ø60",
+     "26o5mYYxjFD8FP6ExpNJy6"
+    ],
+    [
+     1,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335983 Ø60",
+     "26o5mYYxjFD8FP6ExpNJyA"
+    ],
+    [
+     2,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1335996 Ø60",
+     "26o5mYYxjFD8FP6ExpNJyP"
+    ],
+    [
+     3,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336001 Ø60",
+     "26o5mYYxjFD8FP6ExpNJza"
+    ],
+    [
+     4,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336004 Ø60",
+     "26o5mYYxjFD8FP6ExpNJzX"
+    ],
+    [
+     5,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336026 Ø60",
+     "26o5mYYxjFD8FP6ExpNJz$"
+    ],
+    [
+     6,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336039 Ø60",
+     "26o5mYYxjFD8FP6ExpNJz2"
+    ],
+    [
+     7,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336051 Ø60",
+     "26o5mYYxjFD8FP6ExpNJzM"
+    ],
+    [
+     8,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336053 Ø60",
+     "26o5mYYxjFD8FP6ExpNJzG"
+    ],
+    [
+     9,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336069 Ø60",
+     "26o5mYYxjFD8FP6ExpNJwW"
+    ],
+    [
+     10,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336071 Ø60",
+     "26o5mYYxjFD8FP6ExpNJwY"
+    ],
+    [
+     11,
+     1,
+     "Tipos de tubos:Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5):1336073 Ø60",
+     "26o5mYYxjFD8FP6ExpNJwi"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|Térreo",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760354,
+    2.4474052911032347,
+    -2.9751860650026885
+   ],
+   "max": [
+    4.443904569728831,
+    2.513346362090072,
+    -2.4520153198795924
+   ],
+   "pos": [
+    4032,
+    336
+   ],
+   "idx": [
+    4368,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334655",
+     "26o5mYYxjFD8FP6ExpNG3Q"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334657",
+     "26o5mYYxjFD8FP6ExpNG0a"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334675",
+     "26o5mYYxjFD8FP6ExpNG0s"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334677",
+     "26o5mYYxjFD8FP6ExpNG0m"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760354,
+    5.147405291100189,
+    -2.9751860650026902
+   ],
+   "max": [
+    4.443904569728831,
+    5.2133463620870275,
+    -2.452015319879591
+   ],
+   "pos": [
+    4944,
+    336
+   ],
+   "idx": [
+    5280,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1332079",
+     "3g2lQ2zbj7x855nZ5c1EAy"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1332081",
+     "3g2lQ2zbj7x855nZ5c1EAY"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1332317",
+     "3g2lQ2zbj7x855nZ5c1EME"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1332319",
+     "3g2lQ2zbj7x855nZ5c1EMC"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760358,
+    7.847405291102874,
+    -2.9751860650026893
+   ],
+   "max": [
+    4.44390456972883,
+    7.913346362089712,
+    -2.4520153198795898
+   ],
+   "pos": [
+    5856,
+    336
+   ],
+   "idx": [
+    6192,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334795",
+     "26o5mYYxjFD8FP6ExpNGEk"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334797",
+     "26o5mYYxjFD8FP6ExpNGEe"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334815",
+     "26o5mYYxjFD8FP6ExpNGEw"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334817",
+     "26o5mYYxjFD8FP6ExpNGE4"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760345,
+    10.547405291102871,
+    -2.9751860650026907
+   ],
+   "max": [
+    4.443904569728836,
+    10.613346362089711,
+    -2.4520153198795946
+   ],
+   "pos": [
+    6768,
+    336
+   ],
+   "idx": [
+    7104,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334935",
+     "26o5mYYxjFD8FP6ExpNGCo"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334937",
+     "26o5mYYxjFD8FP6ExpNGCy"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334955",
+     "26o5mYYxjFD8FP6ExpNGCE"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1334957",
+     "26o5mYYxjFD8FP6ExpNGC8"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760342,
+    13.247405291102876,
+    -2.9751860650026907
+   ],
+   "max": [
+    4.443904569728835,
+    13.313346362089712,
+    -2.452015319879594
+   ],
+   "pos": [
+    7680,
+    336
+   ],
+   "idx": [
+    8016,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335075",
+     "26o5mYYxjFD8FP6ExpNGA6"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335077",
+     "26o5mYYxjFD8FP6ExpNGA0"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335097",
+     "26o5mYYxjFD8FP6ExpNGAS"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335095",
+     "26o5mYYxjFD8FP6ExpNGAI"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760347,
+    15.947405291102875,
+    -2.975186065002694
+   ],
+   "max": [
+    4.443904569728836,
+    16.013346362089717,
+    -2.4520153198795938
+   ],
+   "pos": [
+    8592,
+    336
+   ],
+   "idx": [
+    8928,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335215",
+     "26o5mYYxjFD8FP6ExpNG8A"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335217",
+     "26o5mYYxjFD8FP6ExpNG8K"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335235",
+     "26o5mYYxjFD8FP6ExpNG9c"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335237",
+     "26o5mYYxjFD8FP6ExpNG9W"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760359,
+    18.647405291102874,
+    -2.975186065002688
+   ],
+   "max": [
+    4.443904569728831,
+    18.71334636208971,
+    -2.452015319879593
+   ],
+   "pos": [
+    9504,
+    336
+   ],
+   "idx": [
+    9840,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335355",
+     "26o5mYYxjFD8FP6ExpNJsU"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335357",
+     "26o5mYYxjFD8FP6ExpNJsO"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335375",
+     "26o5mYYxjFD8FP6ExpNJtg"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335377",
+     "26o5mYYxjFD8FP6ExpNJtq"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760365,
+    21.347405291103232,
+    -2.9751860650026902
+   ],
+   "max": [
+    4.443904569728827,
+    21.413346362090063,
+    -2.45201531987959
+   ],
+   "pos": [
+    10416,
+    336
+   ],
+   "idx": [
+    10752,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335495",
+     "26o5mYYxjFD8FP6ExpNJrY"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335497",
+     "26o5mYYxjFD8FP6ExpNJri"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335515",
+     "26o5mYYxjFD8FP6ExpNJr_"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335517",
+     "26o5mYYxjFD8FP6ExpNJru"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760345,
+    24.047405291102876,
+    -2.9751860650026885
+   ],
+   "max": [
+    4.443904569728827,
+    24.113346362089715,
+    -2.4520153198795915
+   ],
+   "pos": [
+    11328,
+    336
+   ],
+   "idx": [
+    11664,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335635",
+     "26o5mYYxjFD8FP6ExpNJps"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335637",
+     "26o5mYYxjFD8FP6ExpNJpm"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335657",
+     "26o5mYYxjFD8FP6ExpNJpC"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335655",
+     "26o5mYYxjFD8FP6ExpNJp2"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760354,
+    26.74740529110288,
+    -2.9751860650026885
+   ],
+   "max": [
+    4.443904569728823,
+    26.813346362089714,
+    -2.4520153198795924
+   ],
+   "pos": [
+    12240,
+    336
+   ],
+   "idx": [
+    12576,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335775",
+     "26o5mYYxjFD8FP6ExpNJnw"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335777",
+     "26o5mYYxjFD8FP6ExpNJn4"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335795",
+     "26o5mYYxjFD8FP6ExpNJnM"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335797",
+     "26o5mYYxjFD8FP6ExpNJnG"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760365,
+    29.44740529110288,
+    -2.975186065002691
+   ],
+   "max": [
+    4.443904569728823,
+    29.513346362089724,
+    -2.4520153198795915
+   ],
+   "pos": [
+    13152,
+    336
+   ],
+   "idx": [
+    13488,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335915",
+     "26o5mYYxjFD8FP6ExpNJ$E"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335917",
+     "26o5mYYxjFD8FP6ExpNJ$8"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335935",
+     "26o5mYYxjFD8FP6ExpNJ$Q"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1335937",
+     "26o5mYYxjFD8FP6ExpNJya"
+    ]
+   ]
+  },
+  {
+   "id": "peca:conexão|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -4.444879261760349,
+    32.14740529110288,
+    -2.9751860650026893
+   ],
+   "max": [
+    4.443904569728833,
+    32.213346362089716,
+    -2.4520153198795924
+   ],
+   "pos": [
+    14064,
+    336
+   ],
+   "idx": [
+    14400,
+    576,
+    "Uint16"
+   ],
+   "nVert": 56,
+   "nTri": 96,
+   "categoria": "conexão",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#9aa0a6",
+   "elementos": [
+    [
+     0,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1336055",
+     "26o5mYYxjFD8FP6ExpNJzI"
+    ],
+    [
+     24,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1336057",
+     "26o5mYYxjFD8FP6ExpNJzS"
+    ],
+    [
+     48,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1336075",
+     "26o5mYYxjFD8FP6ExpNJwk"
+    ],
+    [
+     72,
+     24,
+     "Curva Rede Frigorígena:Curva Rede Frigorígena:1336077",
+     "26o5mYYxjFD8FP6ExpNJwe"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|Térreo",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287679,
+    2.224608015062355,
+    -3.7817809323169085
+   ],
+   "max": [
+    6.463567320545607,
+    2.9196787725192683,
+    6.592707503541513
+   ],
+   "pos": [
+    14976,
+    53742
+   ],
+   "idx": [
+    68720,
+    103812,
+    "Uint16"
+   ],
+   "nVert": 8957,
+   "nTri": 17302,
+   "categoria": "equipamento",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334564",
+     "26o5mYYxjFD8FP6ExpNG21"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334565",
+     "26o5mYYxjFD8FP6ExpNG20"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334566",
+     "26o5mYYxjFD8FP6ExpNG23"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334567",
+     "26o5mYYxjFD8FP6ExpNG22"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334568",
+     "26o5mYYxjFD8FP6ExpNG2D"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334569",
+     "26o5mYYxjFD8FP6ExpNG2C"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334570",
+     "26o5mYYxjFD8FP6ExpNG2F"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334574",
+     "26o5mYYxjFD8FP6ExpNG2B"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334575",
+     "26o5mYYxjFD8FP6ExpNG2A"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334576",
+     "26o5mYYxjFD8FP6ExpNG2L"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334577",
+     "26o5mYYxjFD8FP6ExpNG2K"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334578",
+     "26o5mYYxjFD8FP6ExpNG2N"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334579",
+     "26o5mYYxjFD8FP6ExpNG2M"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334580",
+     "26o5mYYxjFD8FP6ExpNG2H"
+    ],
+    [
+     1400,
+     1122,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334563",
+     "26o5mYYxjFD8FP6ExpNG26"
+    ],
+    [
+     2522,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334581",
+     "26o5mYYxjFD8FP6ExpNG2G"
+    ],
+    [
+     2768,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334587",
+     "26o5mYYxjFD8FP6ExpNG2U"
+    ],
+    [
+     2868,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334588",
+     "26o5mYYxjFD8FP6ExpNG2P"
+    ],
+    [
+     2968,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334589",
+     "26o5mYYxjFD8FP6ExpNG2O"
+    ],
+    [
+     3068,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334590",
+     "26o5mYYxjFD8FP6ExpNG2R"
+    ],
+    [
+     3168,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334591",
+     "26o5mYYxjFD8FP6ExpNG2Q"
+    ],
+    [
+     3268,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334592",
+     "26o5mYYxjFD8FP6ExpNG3b"
+    ],
+    [
+     3368,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334593",
+     "26o5mYYxjFD8FP6ExpNG3a"
+    ],
+    [
+     3468,
+     1052,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334573",
+     "26o5mYYxjFD8FP6ExpNG28"
+    ],
+    [
+     4520,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334586",
+     "26o5mYYxjFD8FP6ExpNG2V"
+    ],
+    [
+     5634,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334594",
+     "26o5mYYxjFD8FP6ExpNG3d"
+    ],
+    [
+     6152,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334607",
+     "26o5mYYxjFD8FP6ExpNG3g"
+    ],
+    [
+     6398,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334611",
+     "26o5mYYxjFD8FP6ExpNG3s"
+    ],
+    [
+     6498,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334612",
+     "26o5mYYxjFD8FP6ExpNG3n"
+    ],
+    [
+     6598,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334613",
+     "26o5mYYxjFD8FP6ExpNG3m"
+    ],
+    [
+     6698,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334614",
+     "26o5mYYxjFD8FP6ExpNG3p"
+    ],
+    [
+     6798,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334615",
+     "26o5mYYxjFD8FP6ExpNG3o"
+    ],
+    [
+     6898,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334616",
+     "26o5mYYxjFD8FP6ExpNG3z"
+    ],
+    [
+     6998,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334617",
+     "26o5mYYxjFD8FP6ExpNG3y"
+    ],
+    [
+     7098,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334609",
+     "26o5mYYxjFD8FP6ExpNG3q"
+    ],
+    [
+     7616,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334619",
+     "26o5mYYxjFD8FP6ExpNG3_"
+    ],
+    [
+     7716,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334620",
+     "26o5mYYxjFD8FP6ExpNG3v"
+    ],
+    [
+     7816,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334621",
+     "26o5mYYxjFD8FP6ExpNG3u"
+    ],
+    [
+     7916,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334622",
+     "26o5mYYxjFD8FP6ExpNG3x"
+    ],
+    [
+     8016,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334623",
+     "26o5mYYxjFD8FP6ExpNG3w"
+    ],
+    [
+     8116,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334624",
+     "26o5mYYxjFD8FP6ExpNG35"
+    ],
+    [
+     8216,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334625",
+     "26o5mYYxjFD8FP6ExpNG34"
+    ],
+    [
+     8316,
+     1122,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334610",
+     "26o5mYYxjFD8FP6ExpNG3t"
+    ],
+    [
+     9438,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334629",
+     "26o5mYYxjFD8FP6ExpNG30"
+    ],
+    [
+     9538,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334630",
+     "26o5mYYxjFD8FP6ExpNG33"
+    ],
+    [
+     9638,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334631",
+     "26o5mYYxjFD8FP6ExpNG32"
+    ],
+    [
+     9738,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334632",
+     "26o5mYYxjFD8FP6ExpNG3D"
+    ],
+    [
+     9838,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334633",
+     "26o5mYYxjFD8FP6ExpNG3C"
+    ],
+    [
+     9938,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334634",
+     "26o5mYYxjFD8FP6ExpNG3F"
+    ],
+    [
+     10038,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334635",
+     "26o5mYYxjFD8FP6ExpNG3E"
+    ],
+    [
+     10138,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334618",
+     "26o5mYYxjFD8FP6ExpNG3$"
+    ],
+    [
+     11182,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334636",
+     "26o5mYYxjFD8FP6ExpNG39"
+    ],
+    [
+     11428,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334642",
+     "26o5mYYxjFD8FP6ExpNG3N"
+    ],
+    [
+     11528,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334643",
+     "26o5mYYxjFD8FP6ExpNG3M"
+    ],
+    [
+     11628,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334628",
+     "26o5mYYxjFD8FP6ExpNG31"
+    ],
+    [
+     12662,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334645",
+     "26o5mYYxjFD8FP6ExpNG3G"
+    ],
+    [
+     12762,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334644",
+     "26o5mYYxjFD8FP6ExpNG3H"
+    ],
+    [
+     12862,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334646",
+     "26o5mYYxjFD8FP6ExpNG3J"
+    ],
+    [
+     12962,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334647",
+     "26o5mYYxjFD8FP6ExpNG3I"
+    ],
+    [
+     13062,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334648",
+     "26o5mYYxjFD8FP6ExpNG3T"
+    ],
+    [
+     13162,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334659",
+     "26o5mYYxjFD8FP6ExpNG0c"
+    ],
+    [
+     13408,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334641",
+     "26o5mYYxjFD8FP6ExpNG3K"
+    ],
+    [
+     14522,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334662",
+     "26o5mYYxjFD8FP6ExpNG0Z"
+    ],
+    [
+     14622,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334663",
+     "26o5mYYxjFD8FP6ExpNG0Y"
+    ],
+    [
+     14722,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334664",
+     "26o5mYYxjFD8FP6ExpNG0j"
+    ],
+    [
+     14822,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334665",
+     "26o5mYYxjFD8FP6ExpNG0i"
+    ],
+    [
+     14922,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334666",
+     "26o5mYYxjFD8FP6ExpNG0l"
+    ],
+    [
+     15022,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334667",
+     "26o5mYYxjFD8FP6ExpNG0k"
+    ],
+    [
+     15122,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334668",
+     "26o5mYYxjFD8FP6ExpNG0f"
+    ],
+    [
+     15222,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334649",
+     "26o5mYYxjFD8FP6ExpNG3S"
+    ],
+    [
+     15740,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334679",
+     "26o5mYYxjFD8FP6ExpNG0o"
+    ],
+    [
+     16258,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334661",
+     "26o5mYYxjFD8FP6ExpNG0W"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287681,
+    4.924608015059281,
+    -3.7817809323169085
+   ],
+   "max": [
+    6.463567320545604,
+    5.619678772516222,
+    6.592707503541511
+   ],
+   "pos": [
+    172532,
+    53718
+   ],
+   "idx": [
+    226252,
+    103788,
+    "Uint16"
+   ],
+   "nVert": 8953,
+   "nTri": 17298,
+   "categoria": "equipamento",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315395",
+     "3zRITiPDnAxv168D2RjGoL"
+    ],
+    [
+     100,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1315394",
+     "3zRITiPDnAxv168D2RjGoK"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315396",
+     "3zRITiPDnAxv168D2RjGoI"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315397",
+     "3zRITiPDnAxv168D2RjGoJ"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315398",
+     "3zRITiPDnAxv168D2RjGoG"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315399",
+     "3zRITiPDnAxv168D2RjGoH"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315400",
+     "3zRITiPDnAxv168D2RjGoU"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1315551",
+     "3zRITiPDnAxv168D2RjGm9"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315552",
+     "3zRITiPDnAxv168D2RjGms"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315553",
+     "3zRITiPDnAxv168D2RjGmt"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315554",
+     "3zRITiPDnAxv168D2RjGmq"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315555",
+     "3zRITiPDnAxv168D2RjGmr"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315556",
+     "3zRITiPDnAxv168D2RjGmo"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315557",
+     "3zRITiPDnAxv168D2RjGmp"
+    ],
+    [
+     1400,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1315558",
+     "3zRITiPDnAxv168D2RjGmm"
+    ],
+    [
+     1646,
+     1124,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1315393",
+     "3zRITiPDnAxv168D2RjGoN"
+    ],
+    [
+     2770,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1315606",
+     "3zRITiPDnAxv168D2RjGt0"
+    ],
+    [
+     2870,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315607",
+     "3zRITiPDnAxv168D2RjGt1"
+    ],
+    [
+     2970,
+     1048,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1315550",
+     "3zRITiPDnAxv168D2RjGm8"
+    ],
+    [
+     4018,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315608",
+     "3zRITiPDnAxv168D2RjGtE"
+    ],
+    [
+     4118,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315609",
+     "3zRITiPDnAxv168D2RjGtF"
+    ],
+    [
+     4218,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315610",
+     "3zRITiPDnAxv168D2RjGtC"
+    ],
+    [
+     4318,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315612",
+     "3zRITiPDnAxv168D2RjGtA"
+    ],
+    [
+     4418,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1315611",
+     "3zRITiPDnAxv168D2RjGtD"
+    ],
+    [
+     4518,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1315613",
+     "3zRITiPDnAxv168D2RjGtB"
+    ],
+    [
+     5036,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1329473",
+     "3HUkfQprD9HgBQTNHPFPxA"
+    ],
+    [
+     5282,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1315605",
+     "3zRITiPDnAxv168D2RjGt3"
+    ],
+    [
+     6396,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1329817",
+     "3HUkfQprD9HgBQTNHPFPqI"
+    ],
+    [
+     6496,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329818",
+     "3HUkfQprD9HgBQTNHPFPqH"
+    ],
+    [
+     6596,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329819",
+     "3HUkfQprD9HgBQTNHPFPqG"
+    ],
+    [
+     6696,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329820",
+     "3HUkfQprD9HgBQTNHPFPqN"
+    ],
+    [
+     6796,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329821",
+     "3HUkfQprD9HgBQTNHPFPqM"
+    ],
+    [
+     6896,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329822",
+     "3HUkfQprD9HgBQTNHPFPqL"
+    ],
+    [
+     6996,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1329823",
+     "3HUkfQprD9HgBQTNHPFPqK"
+    ],
+    [
+     7096,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1329724",
+     "3HUkfQprD9HgBQTNHPFPst"
+    ],
+    [
+     7614,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1331295",
+     "3HUkfQprD9HgBQTNHPFOVK"
+    ],
+    [
+     7714,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331296",
+     "3HUkfQprD9HgBQTNHPFOVh"
+    ],
+    [
+     7814,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331297",
+     "3HUkfQprD9HgBQTNHPFOVg"
+    ],
+    [
+     7914,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331298",
+     "3HUkfQprD9HgBQTNHPFOVf"
+    ],
+    [
+     8014,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331299",
+     "3HUkfQprD9HgBQTNHPFOVe"
+    ],
+    [
+     8114,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331300",
+     "3HUkfQprD9HgBQTNHPFOVl"
+    ],
+    [
+     8214,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331301",
+     "3HUkfQprD9HgBQTNHPFOVk"
+    ],
+    [
+     8314,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1329816",
+     "3HUkfQprD9HgBQTNHPFPqJ"
+    ],
+    [
+     9428,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1331372",
+     "3HUkfQprD9HgBQTNHPFOSd"
+    ],
+    [
+     9528,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331373",
+     "3HUkfQprD9HgBQTNHPFOSc"
+    ],
+    [
+     9628,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331374",
+     "3HUkfQprD9HgBQTNHPFOSb"
+    ],
+    [
+     9728,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331375",
+     "3HUkfQprD9HgBQTNHPFOSa"
+    ],
+    [
+     9828,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331376",
+     "3HUkfQprD9HgBQTNHPFOSx"
+    ],
+    [
+     9928,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331377",
+     "3HUkfQprD9HgBQTNHPFOSw"
+    ],
+    [
+     10028,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331378",
+     "3HUkfQprD9HgBQTNHPFOSv"
+    ],
+    [
+     10128,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1331294",
+     "3HUkfQprD9HgBQTNHPFOVL"
+    ],
+    [
+     11162,
+     1052,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1331371",
+     "3HUkfQprD9HgBQTNHPFOSW"
+    ],
+    [
+     12214,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1331858",
+     "3g2lQ2zbj7x855nZ5c1ED1"
+    ],
+    [
+     12314,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331859",
+     "3g2lQ2zbj7x855nZ5c1ED0"
+    ],
+    [
+     12414,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331860",
+     "3g2lQ2zbj7x855nZ5c1ED7"
+    ],
+    [
+     12514,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331861",
+     "3g2lQ2zbj7x855nZ5c1ED6"
+    ],
+    [
+     12614,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331862",
+     "3g2lQ2zbj7x855nZ5c1ED5"
+    ],
+    [
+     12714,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331863",
+     "3g2lQ2zbj7x855nZ5c1ED4"
+    ],
+    [
+     12814,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1331864",
+     "3g2lQ2zbj7x855nZ5c1EDB"
+    ],
+    [
+     12914,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1331406",
+     "3HUkfQprD9HgBQTNHPFOT5"
+    ],
+    [
+     13160,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1331857",
+     "3g2lQ2zbj7x855nZ5c1ED2"
+    ],
+    [
+     14274,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1331865",
+     "3g2lQ2zbj7x855nZ5c1EDA"
+    ],
+    [
+     14792,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1332303",
+     "3g2lQ2zbj7x855nZ5c1EMS"
+    ],
+    [
+     14892,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332304",
+     "3g2lQ2zbj7x855nZ5c1EM3"
+    ],
+    [
+     14992,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332305",
+     "3g2lQ2zbj7x855nZ5c1EM2"
+    ],
+    [
+     15092,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332306",
+     "3g2lQ2zbj7x855nZ5c1EM1"
+    ],
+    [
+     15192,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332307",
+     "3g2lQ2zbj7x855nZ5c1EM0"
+    ],
+    [
+     15292,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332308",
+     "3g2lQ2zbj7x855nZ5c1EM7"
+    ],
+    [
+     15392,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1332309",
+     "3g2lQ2zbj7x855nZ5c1EM6"
+    ],
+    [
+     15492,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1332098",
+     "3g2lQ2zbj7x855nZ5c1E9H"
+    ],
+    [
+     15738,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1332321",
+     "3g2lQ2zbj7x855nZ5c1EMo"
+    ],
+    [
+     16256,
+     1042,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1332302",
+     "3g2lQ2zbj7x855nZ5c1EMT"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287681,
+    7.624608015061967,
+    -3.7817809323169085
+   ],
+   "max": [
+    6.463567320545604,
+    8.319678772518905,
+    6.592707503541512
+   ],
+   "pos": [
+    330040,
+    53604
+   ],
+   "idx": [
+    383644,
+    103608,
+    "Uint16"
+   ],
+   "nVert": 8934,
+   "nTri": 17268,
+   "categoria": "equipamento",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334704",
+     "26o5mYYxjFD8FP6ExpNG0L"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334705",
+     "26o5mYYxjFD8FP6ExpNG0K"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334706",
+     "26o5mYYxjFD8FP6ExpNG0N"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334707",
+     "26o5mYYxjFD8FP6ExpNG0M"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334708",
+     "26o5mYYxjFD8FP6ExpNG0H"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334709",
+     "26o5mYYxjFD8FP6ExpNG0G"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334710",
+     "26o5mYYxjFD8FP6ExpNG0J"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334714",
+     "26o5mYYxjFD8FP6ExpNG0V"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334715",
+     "26o5mYYxjFD8FP6ExpNG0U"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334716",
+     "26o5mYYxjFD8FP6ExpNG0P"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334717",
+     "26o5mYYxjFD8FP6ExpNG0O"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334718",
+     "26o5mYYxjFD8FP6ExpNG0R"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334719",
+     "26o5mYYxjFD8FP6ExpNG0Q"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334720",
+     "26o5mYYxjFD8FP6ExpNG1b"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334703",
+     "26o5mYYxjFD8FP6ExpNG0A"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334721",
+     "26o5mYYxjFD8FP6ExpNG1a"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334727",
+     "26o5mYYxjFD8FP6ExpNG1Y"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334728",
+     "26o5mYYxjFD8FP6ExpNG1j"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334729",
+     "26o5mYYxjFD8FP6ExpNG1i"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334730",
+     "26o5mYYxjFD8FP6ExpNG1l"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334731",
+     "26o5mYYxjFD8FP6ExpNG1k"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334732",
+     "26o5mYYxjFD8FP6ExpNG1f"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334733",
+     "26o5mYYxjFD8FP6ExpNG1e"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334713",
+     "26o5mYYxjFD8FP6ExpNG0S"
+    ],
+    [
+     4494,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334726",
+     "26o5mYYxjFD8FP6ExpNG1Z"
+    ],
+    [
+     5608,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334734",
+     "26o5mYYxjFD8FP6ExpNG1h"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334747",
+     "26o5mYYxjFD8FP6ExpNG1_"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334751",
+     "26o5mYYxjFD8FP6ExpNG1w"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334752",
+     "26o5mYYxjFD8FP6ExpNG15"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334753",
+     "26o5mYYxjFD8FP6ExpNG14"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334754",
+     "26o5mYYxjFD8FP6ExpNG17"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334755",
+     "26o5mYYxjFD8FP6ExpNG16"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334756",
+     "26o5mYYxjFD8FP6ExpNG11"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334757",
+     "26o5mYYxjFD8FP6ExpNG10"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334749",
+     "26o5mYYxjFD8FP6ExpNG1u"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334759",
+     "26o5mYYxjFD8FP6ExpNG12"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334760",
+     "26o5mYYxjFD8FP6ExpNG1D"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334761",
+     "26o5mYYxjFD8FP6ExpNG1C"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334762",
+     "26o5mYYxjFD8FP6ExpNG1F"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334763",
+     "26o5mYYxjFD8FP6ExpNG1E"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334764",
+     "26o5mYYxjFD8FP6ExpNG19"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334765",
+     "26o5mYYxjFD8FP6ExpNG18"
+    ],
+    [
+     8290,
+     1124,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334750",
+     "26o5mYYxjFD8FP6ExpNG1x"
+    ],
+    [
+     9414,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334769",
+     "26o5mYYxjFD8FP6ExpNG1K"
+    ],
+    [
+     9514,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334770",
+     "26o5mYYxjFD8FP6ExpNG1N"
+    ],
+    [
+     9614,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334771",
+     "26o5mYYxjFD8FP6ExpNG1M"
+    ],
+    [
+     9714,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334772",
+     "26o5mYYxjFD8FP6ExpNG1H"
+    ],
+    [
+     9814,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334773",
+     "26o5mYYxjFD8FP6ExpNG1G"
+    ],
+    [
+     9914,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334774",
+     "26o5mYYxjFD8FP6ExpNG1J"
+    ],
+    [
+     10014,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334775",
+     "26o5mYYxjFD8FP6ExpNG1I"
+    ],
+    [
+     10114,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334758",
+     "26o5mYYxjFD8FP6ExpNG13"
+    ],
+    [
+     11148,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334768",
+     "26o5mYYxjFD8FP6ExpNG1L"
+    ],
+    [
+     12192,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334782",
+     "26o5mYYxjFD8FP6ExpNG1R"
+    ],
+    [
+     12292,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334783",
+     "26o5mYYxjFD8FP6ExpNG1Q"
+    ],
+    [
+     12392,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334784",
+     "26o5mYYxjFD8FP6ExpNGEb"
+    ],
+    [
+     12492,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334785",
+     "26o5mYYxjFD8FP6ExpNGEa"
+    ],
+    [
+     12592,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334786",
+     "26o5mYYxjFD8FP6ExpNGEd"
+    ],
+    [
+     12692,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334787",
+     "26o5mYYxjFD8FP6ExpNGEc"
+    ],
+    [
+     12792,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334788",
+     "26o5mYYxjFD8FP6ExpNGEX"
+    ],
+    [
+     12892,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334776",
+     "26o5mYYxjFD8FP6ExpNG1T"
+    ],
+    [
+     13138,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334789",
+     "26o5mYYxjFD8FP6ExpNGEW"
+    ],
+    [
+     13656,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334781",
+     "26o5mYYxjFD8FP6ExpNG1O"
+    ],
+    [
+     14770,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334802",
+     "26o5mYYxjFD8FP6ExpNGEt"
+    ],
+    [
+     14870,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334803",
+     "26o5mYYxjFD8FP6ExpNGEs"
+    ],
+    [
+     14970,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334804",
+     "26o5mYYxjFD8FP6ExpNGEn"
+    ],
+    [
+     15070,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334805",
+     "26o5mYYxjFD8FP6ExpNGEm"
+    ],
+    [
+     15170,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334806",
+     "26o5mYYxjFD8FP6ExpNGEp"
+    ],
+    [
+     15270,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334807",
+     "26o5mYYxjFD8FP6ExpNGEo"
+    ],
+    [
+     15370,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334808",
+     "26o5mYYxjFD8FP6ExpNGEz"
+    ],
+    [
+     15470,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334799",
+     "26o5mYYxjFD8FP6ExpNGEg"
+    ],
+    [
+     15716,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334819",
+     "26o5mYYxjFD8FP6ExpNGE6"
+    ],
+    [
+     16234,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334801",
+     "26o5mYYxjFD8FP6ExpNGEq"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287681,
+    10.324608015062019,
+    -3.781780932316904
+   ],
+   "max": [
+    6.463567320545604,
+    11.019678772518906,
+    6.592707503541515
+   ],
+   "pos": [
+    487252,
+    53562
+   ],
+   "idx": [
+    540816,
+    103548,
+    "Uint16"
+   ],
+   "nVert": 8927,
+   "nTri": 17258,
+   "categoria": "equipamento",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334844",
+     "26o5mYYxjFD8FP6ExpNGEP"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334845",
+     "26o5mYYxjFD8FP6ExpNGEO"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334846",
+     "26o5mYYxjFD8FP6ExpNGER"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334848",
+     "26o5mYYxjFD8FP6ExpNGFb"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334847",
+     "26o5mYYxjFD8FP6ExpNGEQ"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334849",
+     "26o5mYYxjFD8FP6ExpNGFa"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334850",
+     "26o5mYYxjFD8FP6ExpNGFd"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334854",
+     "26o5mYYxjFD8FP6ExpNGFZ"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334855",
+     "26o5mYYxjFD8FP6ExpNGFY"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334856",
+     "26o5mYYxjFD8FP6ExpNGFj"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334857",
+     "26o5mYYxjFD8FP6ExpNGFi"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334858",
+     "26o5mYYxjFD8FP6ExpNGFl"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334859",
+     "26o5mYYxjFD8FP6ExpNGFk"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334860",
+     "26o5mYYxjFD8FP6ExpNGFf"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334843",
+     "26o5mYYxjFD8FP6ExpNGEU"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334861",
+     "26o5mYYxjFD8FP6ExpNGFe"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334867",
+     "26o5mYYxjFD8FP6ExpNGFs"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334868",
+     "26o5mYYxjFD8FP6ExpNGFn"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334869",
+     "26o5mYYxjFD8FP6ExpNGFm"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334870",
+     "26o5mYYxjFD8FP6ExpNGFp"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334871",
+     "26o5mYYxjFD8FP6ExpNGFo"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334872",
+     "26o5mYYxjFD8FP6ExpNGFz"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334873",
+     "26o5mYYxjFD8FP6ExpNGFy"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334853",
+     "26o5mYYxjFD8FP6ExpNGFW"
+    ],
+    [
+     4494,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334874",
+     "26o5mYYxjFD8FP6ExpNGF$"
+    ],
+    [
+     5012,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334866",
+     "26o5mYYxjFD8FP6ExpNGFt"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334887",
+     "26o5mYYxjFD8FP6ExpNGF2"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334891",
+     "26o5mYYxjFD8FP6ExpNGFE"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334892",
+     "26o5mYYxjFD8FP6ExpNGF9"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334893",
+     "26o5mYYxjFD8FP6ExpNGF8"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334894",
+     "26o5mYYxjFD8FP6ExpNGFB"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334895",
+     "26o5mYYxjFD8FP6ExpNGFA"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334896",
+     "26o5mYYxjFD8FP6ExpNGFL"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334897",
+     "26o5mYYxjFD8FP6ExpNGFK"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334889",
+     "26o5mYYxjFD8FP6ExpNGFC"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334899",
+     "26o5mYYxjFD8FP6ExpNGFM"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334900",
+     "26o5mYYxjFD8FP6ExpNGFH"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334901",
+     "26o5mYYxjFD8FP6ExpNGFG"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334902",
+     "26o5mYYxjFD8FP6ExpNGFJ"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334903",
+     "26o5mYYxjFD8FP6ExpNGFI"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334904",
+     "26o5mYYxjFD8FP6ExpNGFT"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334905",
+     "26o5mYYxjFD8FP6ExpNGFS"
+    ],
+    [
+     8290,
+     1124,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334890",
+     "26o5mYYxjFD8FP6ExpNGFF"
+    ],
+    [
+     9414,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334909",
+     "26o5mYYxjFD8FP6ExpNGFO"
+    ],
+    [
+     9514,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334910",
+     "26o5mYYxjFD8FP6ExpNGFR"
+    ],
+    [
+     9614,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334911",
+     "26o5mYYxjFD8FP6ExpNGFQ"
+    ],
+    [
+     9714,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334912",
+     "26o5mYYxjFD8FP6ExpNGCb"
+    ],
+    [
+     9814,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334913",
+     "26o5mYYxjFD8FP6ExpNGCa"
+    ],
+    [
+     9914,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334914",
+     "26o5mYYxjFD8FP6ExpNGCd"
+    ],
+    [
+     10014,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334915",
+     "26o5mYYxjFD8FP6ExpNGCc"
+    ],
+    [
+     10114,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334898",
+     "26o5mYYxjFD8FP6ExpNGFN"
+    ],
+    [
+     11148,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334908",
+     "26o5mYYxjFD8FP6ExpNGFP"
+    ],
+    [
+     12182,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334922",
+     "26o5mYYxjFD8FP6ExpNGCl"
+    ],
+    [
+     12282,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334923",
+     "26o5mYYxjFD8FP6ExpNGCk"
+    ],
+    [
+     12382,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334924",
+     "26o5mYYxjFD8FP6ExpNGCf"
+    ],
+    [
+     12482,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334925",
+     "26o5mYYxjFD8FP6ExpNGCe"
+    ],
+    [
+     12582,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334926",
+     "26o5mYYxjFD8FP6ExpNGCh"
+    ],
+    [
+     12682,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334927",
+     "26o5mYYxjFD8FP6ExpNGCg"
+    ],
+    [
+     12782,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334928",
+     "26o5mYYxjFD8FP6ExpNGCr"
+    ],
+    [
+     12882,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334916",
+     "26o5mYYxjFD8FP6ExpNGCX"
+    ],
+    [
+     13128,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334929",
+     "26o5mYYxjFD8FP6ExpNGCq"
+    ],
+    [
+     13646,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334921",
+     "26o5mYYxjFD8FP6ExpNGCi"
+    ],
+    [
+     14760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334942",
+     "26o5mYYxjFD8FP6ExpNGCx"
+    ],
+    [
+     14860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334943",
+     "26o5mYYxjFD8FP6ExpNGCw"
+    ],
+    [
+     14960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334944",
+     "26o5mYYxjFD8FP6ExpNGC5"
+    ],
+    [
+     15060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334945",
+     "26o5mYYxjFD8FP6ExpNGC4"
+    ],
+    [
+     15160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334946",
+     "26o5mYYxjFD8FP6ExpNGC7"
+    ],
+    [
+     15260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334947",
+     "26o5mYYxjFD8FP6ExpNGC6"
+    ],
+    [
+     15360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334948",
+     "26o5mYYxjFD8FP6ExpNGC1"
+    ],
+    [
+     15460,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334939",
+     "26o5mYYxjFD8FP6ExpNGC_"
+    ],
+    [
+     15706,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1334959",
+     "26o5mYYxjFD8FP6ExpNGCA"
+    ],
+    [
+     16224,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334941",
+     "26o5mYYxjFD8FP6ExpNGCu"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287681,
+    13.024608015062025,
+    -3.781780932316905
+   ],
+   "max": [
+    6.463567320545604,
+    13.719678772518904,
+    6.592707503541513
+   ],
+   "pos": [
+    644364,
+    53568
+   ],
+   "idx": [
+    697932,
+    103560,
+    "Uint16"
+   ],
+   "nVert": 8928,
+   "nTri": 17260,
+   "categoria": "equipamento",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334984",
+     "26o5mYYxjFD8FP6ExpNGDj"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334985",
+     "26o5mYYxjFD8FP6ExpNGDi"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334986",
+     "26o5mYYxjFD8FP6ExpNGDl"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334987",
+     "26o5mYYxjFD8FP6ExpNGDk"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334988",
+     "26o5mYYxjFD8FP6ExpNGDf"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334989",
+     "26o5mYYxjFD8FP6ExpNGDe"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334990",
+     "26o5mYYxjFD8FP6ExpNGDh"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1334994",
+     "26o5mYYxjFD8FP6ExpNGDt"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334995",
+     "26o5mYYxjFD8FP6ExpNGDs"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334996",
+     "26o5mYYxjFD8FP6ExpNGDn"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334997",
+     "26o5mYYxjFD8FP6ExpNGDm"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334998",
+     "26o5mYYxjFD8FP6ExpNGDp"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1334999",
+     "26o5mYYxjFD8FP6ExpNGDo"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335000",
+     "26o5mYYxjFD8FP6ExpNGDz"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334983",
+     "26o5mYYxjFD8FP6ExpNGDY"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335001",
+     "26o5mYYxjFD8FP6ExpNGDy"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335007",
+     "26o5mYYxjFD8FP6ExpNGDw"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335008",
+     "26o5mYYxjFD8FP6ExpNGD5"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335009",
+     "26o5mYYxjFD8FP6ExpNGD4"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335010",
+     "26o5mYYxjFD8FP6ExpNGD7"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335011",
+     "26o5mYYxjFD8FP6ExpNGD6"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335012",
+     "26o5mYYxjFD8FP6ExpNGD1"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335013",
+     "26o5mYYxjFD8FP6ExpNGD0"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1334993",
+     "26o5mYYxjFD8FP6ExpNGDq"
+    ],
+    [
+     4494,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335014",
+     "26o5mYYxjFD8FP6ExpNGD3"
+    ],
+    [
+     5012,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335006",
+     "26o5mYYxjFD8FP6ExpNGDx"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335027",
+     "26o5mYYxjFD8FP6ExpNGDM"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335031",
+     "26o5mYYxjFD8FP6ExpNGDI"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335032",
+     "26o5mYYxjFD8FP6ExpNGDT"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335033",
+     "26o5mYYxjFD8FP6ExpNGDS"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335034",
+     "26o5mYYxjFD8FP6ExpNGDV"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335035",
+     "26o5mYYxjFD8FP6ExpNGDU"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335036",
+     "26o5mYYxjFD8FP6ExpNGDP"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335037",
+     "26o5mYYxjFD8FP6ExpNGDO"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335029",
+     "26o5mYYxjFD8FP6ExpNGDG"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335039",
+     "26o5mYYxjFD8FP6ExpNGDQ"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335040",
+     "26o5mYYxjFD8FP6ExpNGAb"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335041",
+     "26o5mYYxjFD8FP6ExpNGAa"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335042",
+     "26o5mYYxjFD8FP6ExpNGAd"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335043",
+     "26o5mYYxjFD8FP6ExpNGAc"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335044",
+     "26o5mYYxjFD8FP6ExpNGAX"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335045",
+     "26o5mYYxjFD8FP6ExpNGAW"
+    ],
+    [
+     8290,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335030",
+     "26o5mYYxjFD8FP6ExpNGDJ"
+    ],
+    [
+     9404,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335049",
+     "26o5mYYxjFD8FP6ExpNGAi"
+    ],
+    [
+     9504,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335050",
+     "26o5mYYxjFD8FP6ExpNGAl"
+    ],
+    [
+     9604,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335051",
+     "26o5mYYxjFD8FP6ExpNGAk"
+    ],
+    [
+     9704,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335052",
+     "26o5mYYxjFD8FP6ExpNGAf"
+    ],
+    [
+     9804,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335053",
+     "26o5mYYxjFD8FP6ExpNGAe"
+    ],
+    [
+     9904,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335054",
+     "26o5mYYxjFD8FP6ExpNGAh"
+    ],
+    [
+     10004,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335055",
+     "26o5mYYxjFD8FP6ExpNGAg"
+    ],
+    [
+     10104,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335038",
+     "26o5mYYxjFD8FP6ExpNGDR"
+    ],
+    [
+     11138,
+     1046,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335048",
+     "26o5mYYxjFD8FP6ExpNGAj"
+    ],
+    [
+     12184,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335062",
+     "26o5mYYxjFD8FP6ExpNGAp"
+    ],
+    [
+     12284,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335063",
+     "26o5mYYxjFD8FP6ExpNGAo"
+    ],
+    [
+     12384,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335064",
+     "26o5mYYxjFD8FP6ExpNGAz"
+    ],
+    [
+     12484,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335065",
+     "26o5mYYxjFD8FP6ExpNGAy"
+    ],
+    [
+     12584,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335056",
+     "26o5mYYxjFD8FP6ExpNGAr"
+    ],
+    [
+     12830,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335066",
+     "26o5mYYxjFD8FP6ExpNGA$"
+    ],
+    [
+     12930,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335067",
+     "26o5mYYxjFD8FP6ExpNGA_"
+    ],
+    [
+     13030,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335068",
+     "26o5mYYxjFD8FP6ExpNGAv"
+    ],
+    [
+     13130,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335069",
+     "26o5mYYxjFD8FP6ExpNGAu"
+    ],
+    [
+     13648,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335061",
+     "26o5mYYxjFD8FP6ExpNGAm"
+    ],
+    [
+     14762,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335082",
+     "26o5mYYxjFD8FP6ExpNGAF"
+    ],
+    [
+     14862,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335083",
+     "26o5mYYxjFD8FP6ExpNGAE"
+    ],
+    [
+     14962,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335084",
+     "26o5mYYxjFD8FP6ExpNGA9"
+    ],
+    [
+     15062,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335085",
+     "26o5mYYxjFD8FP6ExpNGA8"
+    ],
+    [
+     15162,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335086",
+     "26o5mYYxjFD8FP6ExpNGAB"
+    ],
+    [
+     15262,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335087",
+     "26o5mYYxjFD8FP6ExpNGAA"
+    ],
+    [
+     15362,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335088",
+     "26o5mYYxjFD8FP6ExpNGAL"
+    ],
+    [
+     15462,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335079",
+     "26o5mYYxjFD8FP6ExpNGA2"
+    ],
+    [
+     15708,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335099",
+     "26o5mYYxjFD8FP6ExpNGAU"
+    ],
+    [
+     16226,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335081",
+     "26o5mYYxjFD8FP6ExpNGAC"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287681,
+    15.724608015062024,
+    -3.781780932316905
+   ],
+   "max": [
+    6.463567320545602,
+    16.419678772518903,
+    6.592707503541514
+   ],
+   "pos": [
+    801492,
+    53640
+   ],
+   "idx": [
+    855132,
+    103656,
+    "Uint16"
+   ],
+   "nVert": 8940,
+   "nTri": 17276,
+   "categoria": "equipamento",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335124",
+     "26o5mYYxjFD8FP6ExpNGBn"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335125",
+     "26o5mYYxjFD8FP6ExpNGBm"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335126",
+     "26o5mYYxjFD8FP6ExpNGBp"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335127",
+     "26o5mYYxjFD8FP6ExpNGBo"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335128",
+     "26o5mYYxjFD8FP6ExpNGBz"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335129",
+     "26o5mYYxjFD8FP6ExpNGBy"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335130",
+     "26o5mYYxjFD8FP6ExpNGB$"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335134",
+     "26o5mYYxjFD8FP6ExpNGBx"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335135",
+     "26o5mYYxjFD8FP6ExpNGBw"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335136",
+     "26o5mYYxjFD8FP6ExpNGB5"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335137",
+     "26o5mYYxjFD8FP6ExpNGB4"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335138",
+     "26o5mYYxjFD8FP6ExpNGB7"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335139",
+     "26o5mYYxjFD8FP6ExpNGB6"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335140",
+     "26o5mYYxjFD8FP6ExpNGB1"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335123",
+     "26o5mYYxjFD8FP6ExpNGBs"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335141",
+     "26o5mYYxjFD8FP6ExpNGB0"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335147",
+     "26o5mYYxjFD8FP6ExpNGBE"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335148",
+     "26o5mYYxjFD8FP6ExpNGB9"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335149",
+     "26o5mYYxjFD8FP6ExpNGB8"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335150",
+     "26o5mYYxjFD8FP6ExpNGBB"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335151",
+     "26o5mYYxjFD8FP6ExpNGBA"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335152",
+     "26o5mYYxjFD8FP6ExpNGBL"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335153",
+     "26o5mYYxjFD8FP6ExpNGBK"
+    ],
+    [
+     3460,
+     1042,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335133",
+     "26o5mYYxjFD8FP6ExpNGBu"
+    ],
+    [
+     4502,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335146",
+     "26o5mYYxjFD8FP6ExpNGBF"
+    ],
+    [
+     5616,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335154",
+     "26o5mYYxjFD8FP6ExpNGBN"
+    ],
+    [
+     6134,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335167",
+     "26o5mYYxjFD8FP6ExpNGBQ"
+    ],
+    [
+     6380,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335171",
+     "26o5mYYxjFD8FP6ExpNG8c"
+    ],
+    [
+     6480,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335172",
+     "26o5mYYxjFD8FP6ExpNG8X"
+    ],
+    [
+     6580,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335173",
+     "26o5mYYxjFD8FP6ExpNG8W"
+    ],
+    [
+     6680,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335174",
+     "26o5mYYxjFD8FP6ExpNG8Z"
+    ],
+    [
+     6780,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335175",
+     "26o5mYYxjFD8FP6ExpNG8Y"
+    ],
+    [
+     6880,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335176",
+     "26o5mYYxjFD8FP6ExpNG8j"
+    ],
+    [
+     6980,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335177",
+     "26o5mYYxjFD8FP6ExpNG8i"
+    ],
+    [
+     7080,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335169",
+     "26o5mYYxjFD8FP6ExpNG8a"
+    ],
+    [
+     7598,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335179",
+     "26o5mYYxjFD8FP6ExpNG8k"
+    ],
+    [
+     7698,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335180",
+     "26o5mYYxjFD8FP6ExpNG8f"
+    ],
+    [
+     7798,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335181",
+     "26o5mYYxjFD8FP6ExpNG8e"
+    ],
+    [
+     7898,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335182",
+     "26o5mYYxjFD8FP6ExpNG8h"
+    ],
+    [
+     7998,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335183",
+     "26o5mYYxjFD8FP6ExpNG8g"
+    ],
+    [
+     8098,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335184",
+     "26o5mYYxjFD8FP6ExpNG8r"
+    ],
+    [
+     8198,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335185",
+     "26o5mYYxjFD8FP6ExpNG8q"
+    ],
+    [
+     8298,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335170",
+     "26o5mYYxjFD8FP6ExpNG8d"
+    ],
+    [
+     9412,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335189",
+     "26o5mYYxjFD8FP6ExpNG8m"
+    ],
+    [
+     9512,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335190",
+     "26o5mYYxjFD8FP6ExpNG8p"
+    ],
+    [
+     9612,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335191",
+     "26o5mYYxjFD8FP6ExpNG8o"
+    ],
+    [
+     9712,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335192",
+     "26o5mYYxjFD8FP6ExpNG8z"
+    ],
+    [
+     9812,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335193",
+     "26o5mYYxjFD8FP6ExpNG8y"
+    ],
+    [
+     9912,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335194",
+     "26o5mYYxjFD8FP6ExpNG8$"
+    ],
+    [
+     10012,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335195",
+     "26o5mYYxjFD8FP6ExpNG8_"
+    ],
+    [
+     10112,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335178",
+     "26o5mYYxjFD8FP6ExpNG8l"
+    ],
+    [
+     11156,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335188",
+     "26o5mYYxjFD8FP6ExpNG8n"
+    ],
+    [
+     12200,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335202",
+     "26o5mYYxjFD8FP6ExpNG87"
+    ],
+    [
+     12300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335203",
+     "26o5mYYxjFD8FP6ExpNG86"
+    ],
+    [
+     12400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335204",
+     "26o5mYYxjFD8FP6ExpNG81"
+    ],
+    [
+     12500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335205",
+     "26o5mYYxjFD8FP6ExpNG80"
+    ],
+    [
+     12600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335206",
+     "26o5mYYxjFD8FP6ExpNG83"
+    ],
+    [
+     12700,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335207",
+     "26o5mYYxjFD8FP6ExpNG82"
+    ],
+    [
+     12800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335208",
+     "26o5mYYxjFD8FP6ExpNG8D"
+    ],
+    [
+     12900,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335196",
+     "26o5mYYxjFD8FP6ExpNG8v"
+    ],
+    [
+     13146,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335201",
+     "26o5mYYxjFD8FP6ExpNG84"
+    ],
+    [
+     14260,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335209",
+     "26o5mYYxjFD8FP6ExpNG8C"
+    ],
+    [
+     14778,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335222",
+     "26o5mYYxjFD8FP6ExpNG8J"
+    ],
+    [
+     14878,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335223",
+     "26o5mYYxjFD8FP6ExpNG8I"
+    ],
+    [
+     14978,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335224",
+     "26o5mYYxjFD8FP6ExpNG8T"
+    ],
+    [
+     15078,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335225",
+     "26o5mYYxjFD8FP6ExpNG8S"
+    ],
+    [
+     15178,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335226",
+     "26o5mYYxjFD8FP6ExpNG8V"
+    ],
+    [
+     15278,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335227",
+     "26o5mYYxjFD8FP6ExpNG8U"
+    ],
+    [
+     15378,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335228",
+     "26o5mYYxjFD8FP6ExpNG8P"
+    ],
+    [
+     15478,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335219",
+     "26o5mYYxjFD8FP6ExpNG8M"
+    ],
+    [
+     15724,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335239",
+     "26o5mYYxjFD8FP6ExpNG9Y"
+    ],
+    [
+     16242,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335221",
+     "26o5mYYxjFD8FP6ExpNG8G"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287684,
+    18.424608015061914,
+    -3.7817809323169067
+   ],
+   "max": [
+    6.4635673205456055,
+    19.104999999999638,
+    6.592707503541512
+   ],
+   "pos": [
+    958788,
+    53844
+   ],
+   "idx": [
+    1012632,
+    104088,
+    "Uint16"
+   ],
+   "nVert": 8974,
+   "nTri": 17348,
+   "categoria": "equipamento",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335264",
+     "26o5mYYxjFD8FP6ExpNG95"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335265",
+     "26o5mYYxjFD8FP6ExpNG94"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335266",
+     "26o5mYYxjFD8FP6ExpNG97"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335267",
+     "26o5mYYxjFD8FP6ExpNG96"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335268",
+     "26o5mYYxjFD8FP6ExpNG91"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335269",
+     "26o5mYYxjFD8FP6ExpNG90"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335270",
+     "26o5mYYxjFD8FP6ExpNG93"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335274",
+     "26o5mYYxjFD8FP6ExpNG9F"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335275",
+     "26o5mYYxjFD8FP6ExpNG9E"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335276",
+     "26o5mYYxjFD8FP6ExpNG99"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335277",
+     "26o5mYYxjFD8FP6ExpNG98"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335278",
+     "26o5mYYxjFD8FP6ExpNG9B"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335279",
+     "26o5mYYxjFD8FP6ExpNG9A"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335280",
+     "26o5mYYxjFD8FP6ExpNG9L"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335263",
+     "26o5mYYxjFD8FP6ExpNG9w"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335281",
+     "26o5mYYxjFD8FP6ExpNG9K"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335287",
+     "26o5mYYxjFD8FP6ExpNG9I"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335288",
+     "26o5mYYxjFD8FP6ExpNG9T"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335289",
+     "26o5mYYxjFD8FP6ExpNG9S"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335290",
+     "26o5mYYxjFD8FP6ExpNG9V"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335291",
+     "26o5mYYxjFD8FP6ExpNG9U"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335292",
+     "26o5mYYxjFD8FP6ExpNG9P"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335293",
+     "26o5mYYxjFD8FP6ExpNG9O"
+    ],
+    [
+     3460,
+     1108,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335273",
+     "26o5mYYxjFD8FP6ExpNG9C"
+    ],
+    [
+     4568,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335294",
+     "26o5mYYxjFD8FP6ExpNG9R"
+    ],
+    [
+     5086,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335286",
+     "26o5mYYxjFD8FP6ExpNG9J"
+    ],
+    [
+     6200,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335307",
+     "26o5mYYxjFD8FP6ExpNJsk"
+    ],
+    [
+     6446,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335311",
+     "26o5mYYxjFD8FP6ExpNJsg"
+    ],
+    [
+     6546,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335312",
+     "26o5mYYxjFD8FP6ExpNJsr"
+    ],
+    [
+     6646,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335313",
+     "26o5mYYxjFD8FP6ExpNJsq"
+    ],
+    [
+     6746,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335314",
+     "26o5mYYxjFD8FP6ExpNJst"
+    ],
+    [
+     6846,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335315",
+     "26o5mYYxjFD8FP6ExpNJss"
+    ],
+    [
+     6946,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335316",
+     "26o5mYYxjFD8FP6ExpNJsn"
+    ],
+    [
+     7046,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335317",
+     "26o5mYYxjFD8FP6ExpNJsm"
+    ],
+    [
+     7146,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335309",
+     "26o5mYYxjFD8FP6ExpNJse"
+    ],
+    [
+     7664,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335319",
+     "26o5mYYxjFD8FP6ExpNJso"
+    ],
+    [
+     7764,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335320",
+     "26o5mYYxjFD8FP6ExpNJsz"
+    ],
+    [
+     7864,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335321",
+     "26o5mYYxjFD8FP6ExpNJsy"
+    ],
+    [
+     7964,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335322",
+     "26o5mYYxjFD8FP6ExpNJs$"
+    ],
+    [
+     8064,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335323",
+     "26o5mYYxjFD8FP6ExpNJs_"
+    ],
+    [
+     8164,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335324",
+     "26o5mYYxjFD8FP6ExpNJsv"
+    ],
+    [
+     8264,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335325",
+     "26o5mYYxjFD8FP6ExpNJsu"
+    ],
+    [
+     8364,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335310",
+     "26o5mYYxjFD8FP6ExpNJsh"
+    ],
+    [
+     9478,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335329",
+     "26o5mYYxjFD8FP6ExpNJs4"
+    ],
+    [
+     9578,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335330",
+     "26o5mYYxjFD8FP6ExpNJs7"
+    ],
+    [
+     9678,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335331",
+     "26o5mYYxjFD8FP6ExpNJs6"
+    ],
+    [
+     9778,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335332",
+     "26o5mYYxjFD8FP6ExpNJs1"
+    ],
+    [
+     9878,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335333",
+     "26o5mYYxjFD8FP6ExpNJs0"
+    ],
+    [
+     9978,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335334",
+     "26o5mYYxjFD8FP6ExpNJs3"
+    ],
+    [
+     10078,
+     1050,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335318",
+     "26o5mYYxjFD8FP6ExpNJsp"
+    ],
+    [
+     11128,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335335",
+     "26o5mYYxjFD8FP6ExpNJs2"
+    ],
+    [
+     11228,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335328",
+     "26o5mYYxjFD8FP6ExpNJs5"
+    ],
+    [
+     12272,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335342",
+     "26o5mYYxjFD8FP6ExpNJsB"
+    ],
+    [
+     12372,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335343",
+     "26o5mYYxjFD8FP6ExpNJsA"
+    ],
+    [
+     12472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335344",
+     "26o5mYYxjFD8FP6ExpNJsL"
+    ],
+    [
+     12572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335345",
+     "26o5mYYxjFD8FP6ExpNJsK"
+    ],
+    [
+     12672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335346",
+     "26o5mYYxjFD8FP6ExpNJsN"
+    ],
+    [
+     12772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335347",
+     "26o5mYYxjFD8FP6ExpNJsM"
+    ],
+    [
+     12872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335348",
+     "26o5mYYxjFD8FP6ExpNJsH"
+    ],
+    [
+     12972,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335336",
+     "26o5mYYxjFD8FP6ExpNJsD"
+    ],
+    [
+     13218,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335341",
+     "26o5mYYxjFD8FP6ExpNJs8"
+    ],
+    [
+     14332,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335349",
+     "26o5mYYxjFD8FP6ExpNJsG"
+    ],
+    [
+     14850,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335362",
+     "26o5mYYxjFD8FP6ExpNJtd"
+    ],
+    [
+     14950,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335363",
+     "26o5mYYxjFD8FP6ExpNJtc"
+    ],
+    [
+     15050,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335364",
+     "26o5mYYxjFD8FP6ExpNJtX"
+    ],
+    [
+     15150,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335365",
+     "26o5mYYxjFD8FP6ExpNJtW"
+    ],
+    [
+     15250,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335366",
+     "26o5mYYxjFD8FP6ExpNJtZ"
+    ],
+    [
+     15350,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335367",
+     "26o5mYYxjFD8FP6ExpNJtY"
+    ],
+    [
+     15450,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335368",
+     "26o5mYYxjFD8FP6ExpNJtj"
+    ],
+    [
+     15550,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335359",
+     "26o5mYYxjFD8FP6ExpNJsQ"
+    ],
+    [
+     15796,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335379",
+     "26o5mYYxjFD8FP6ExpNJts"
+    ],
+    [
+     16314,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335361",
+     "26o5mYYxjFD8FP6ExpNJta"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287684,
+    21.124608015062265,
+    -3.781780932316906
+   ],
+   "max": [
+    6.4635673205456055,
+    21.81967877251926,
+    6.592707503541513
+   ],
+   "pos": [
+    1116720,
+    53832
+   ],
+   "idx": [
+    1170552,
+    104064,
+    "Uint16"
+   ],
+   "nVert": 8972,
+   "nTri": 17344,
+   "categoria": "equipamento",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335404",
+     "26o5mYYxjFD8FP6ExpNJt9"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335405",
+     "26o5mYYxjFD8FP6ExpNJt8"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335406",
+     "26o5mYYxjFD8FP6ExpNJtB"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335407",
+     "26o5mYYxjFD8FP6ExpNJtA"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335408",
+     "26o5mYYxjFD8FP6ExpNJtL"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335409",
+     "26o5mYYxjFD8FP6ExpNJtK"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335410",
+     "26o5mYYxjFD8FP6ExpNJtN"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335414",
+     "26o5mYYxjFD8FP6ExpNJtJ"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335415",
+     "26o5mYYxjFD8FP6ExpNJtI"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335416",
+     "26o5mYYxjFD8FP6ExpNJtT"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335417",
+     "26o5mYYxjFD8FP6ExpNJtS"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335418",
+     "26o5mYYxjFD8FP6ExpNJtV"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335419",
+     "26o5mYYxjFD8FP6ExpNJtU"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335420",
+     "26o5mYYxjFD8FP6ExpNJtP"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335403",
+     "26o5mYYxjFD8FP6ExpNJtE"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335421",
+     "26o5mYYxjFD8FP6ExpNJtO"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335427",
+     "26o5mYYxjFD8FP6ExpNJqc"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335428",
+     "26o5mYYxjFD8FP6ExpNJqX"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335429",
+     "26o5mYYxjFD8FP6ExpNJqW"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335430",
+     "26o5mYYxjFD8FP6ExpNJqZ"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335431",
+     "26o5mYYxjFD8FP6ExpNJqY"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335432",
+     "26o5mYYxjFD8FP6ExpNJqj"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335433",
+     "26o5mYYxjFD8FP6ExpNJqi"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335413",
+     "26o5mYYxjFD8FP6ExpNJtG"
+    ],
+    [
+     4494,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335426",
+     "26o5mYYxjFD8FP6ExpNJqd"
+    ],
+    [
+     5608,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335434",
+     "26o5mYYxjFD8FP6ExpNJql"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335447",
+     "26o5mYYxjFD8FP6ExpNJqo"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335451",
+     "26o5mYYxjFD8FP6ExpNJq_"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335452",
+     "26o5mYYxjFD8FP6ExpNJqv"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335453",
+     "26o5mYYxjFD8FP6ExpNJqu"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335454",
+     "26o5mYYxjFD8FP6ExpNJqx"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335455",
+     "26o5mYYxjFD8FP6ExpNJqw"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335456",
+     "26o5mYYxjFD8FP6ExpNJq5"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335457",
+     "26o5mYYxjFD8FP6ExpNJq4"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335449",
+     "26o5mYYxjFD8FP6ExpNJqy"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335459",
+     "26o5mYYxjFD8FP6ExpNJq6"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335460",
+     "26o5mYYxjFD8FP6ExpNJq1"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335461",
+     "26o5mYYxjFD8FP6ExpNJq0"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335462",
+     "26o5mYYxjFD8FP6ExpNJq3"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335463",
+     "26o5mYYxjFD8FP6ExpNJq2"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335464",
+     "26o5mYYxjFD8FP6ExpNJqD"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335465",
+     "26o5mYYxjFD8FP6ExpNJqC"
+    ],
+    [
+     8290,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335450",
+     "26o5mYYxjFD8FP6ExpNJq$"
+    ],
+    [
+     9404,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335469",
+     "26o5mYYxjFD8FP6ExpNJq8"
+    ],
+    [
+     9504,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335470",
+     "26o5mYYxjFD8FP6ExpNJqB"
+    ],
+    [
+     9604,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335471",
+     "26o5mYYxjFD8FP6ExpNJqA"
+    ],
+    [
+     9704,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335472",
+     "26o5mYYxjFD8FP6ExpNJqL"
+    ],
+    [
+     9804,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335473",
+     "26o5mYYxjFD8FP6ExpNJqK"
+    ],
+    [
+     9904,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335474",
+     "26o5mYYxjFD8FP6ExpNJqN"
+    ],
+    [
+     10004,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335475",
+     "26o5mYYxjFD8FP6ExpNJqM"
+    ],
+    [
+     10104,
+     1120,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335458",
+     "26o5mYYxjFD8FP6ExpNJq7"
+    ],
+    [
+     11224,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335468",
+     "26o5mYYxjFD8FP6ExpNJq9"
+    ],
+    [
+     12268,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335482",
+     "26o5mYYxjFD8FP6ExpNJqV"
+    ],
+    [
+     12368,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335483",
+     "26o5mYYxjFD8FP6ExpNJqU"
+    ],
+    [
+     12468,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335484",
+     "26o5mYYxjFD8FP6ExpNJqP"
+    ],
+    [
+     12568,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335485",
+     "26o5mYYxjFD8FP6ExpNJqO"
+    ],
+    [
+     12668,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335486",
+     "26o5mYYxjFD8FP6ExpNJqR"
+    ],
+    [
+     12768,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335487",
+     "26o5mYYxjFD8FP6ExpNJqQ"
+    ],
+    [
+     12868,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335488",
+     "26o5mYYxjFD8FP6ExpNJrb"
+    ],
+    [
+     12968,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335476",
+     "26o5mYYxjFD8FP6ExpNJqH"
+    ],
+    [
+     13214,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335489",
+     "26o5mYYxjFD8FP6ExpNJra"
+    ],
+    [
+     13732,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335481",
+     "26o5mYYxjFD8FP6ExpNJqS"
+    ],
+    [
+     14846,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335502",
+     "26o5mYYxjFD8FP6ExpNJrh"
+    ],
+    [
+     14946,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335503",
+     "26o5mYYxjFD8FP6ExpNJrg"
+    ],
+    [
+     15046,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335504",
+     "26o5mYYxjFD8FP6ExpNJrr"
+    ],
+    [
+     15146,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335505",
+     "26o5mYYxjFD8FP6ExpNJrq"
+    ],
+    [
+     15246,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335506",
+     "26o5mYYxjFD8FP6ExpNJrt"
+    ],
+    [
+     15346,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335507",
+     "26o5mYYxjFD8FP6ExpNJrs"
+    ],
+    [
+     15446,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335508",
+     "26o5mYYxjFD8FP6ExpNJrn"
+    ],
+    [
+     15546,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335499",
+     "26o5mYYxjFD8FP6ExpNJrk"
+    ],
+    [
+     15792,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335519",
+     "26o5mYYxjFD8FP6ExpNJrw"
+    ],
+    [
+     16310,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335501",
+     "26o5mYYxjFD8FP6ExpNJre"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287682,
+    23.824608015061926,
+    -3.781780932316906
+   ],
+   "max": [
+    6.4635673205456055,
+    24.519678772518912,
+    6.592707503541512
+   ],
+   "pos": [
+    1274616,
+    53940
+   ],
+   "idx": [
+    1328556,
+    104256,
+    "Uint16"
+   ],
+   "nVert": 8990,
+   "nTri": 17376,
+   "categoria": "equipamento",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335544",
+     "26o5mYYxjFD8FP6ExpNJrT"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335545",
+     "26o5mYYxjFD8FP6ExpNJrS"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335546",
+     "26o5mYYxjFD8FP6ExpNJrV"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335547",
+     "26o5mYYxjFD8FP6ExpNJrU"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335548",
+     "26o5mYYxjFD8FP6ExpNJrP"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335549",
+     "26o5mYYxjFD8FP6ExpNJrO"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335550",
+     "26o5mYYxjFD8FP6ExpNJrR"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335554",
+     "26o5mYYxjFD8FP6ExpNJod"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335555",
+     "26o5mYYxjFD8FP6ExpNJoc"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335556",
+     "26o5mYYxjFD8FP6ExpNJoX"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335557",
+     "26o5mYYxjFD8FP6ExpNJoW"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335558",
+     "26o5mYYxjFD8FP6ExpNJoZ"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335559",
+     "26o5mYYxjFD8FP6ExpNJoY"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335560",
+     "26o5mYYxjFD8FP6ExpNJoj"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335543",
+     "26o5mYYxjFD8FP6ExpNJrI"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335561",
+     "26o5mYYxjFD8FP6ExpNJoi"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335567",
+     "26o5mYYxjFD8FP6ExpNJog"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335568",
+     "26o5mYYxjFD8FP6ExpNJor"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335569",
+     "26o5mYYxjFD8FP6ExpNJoq"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335570",
+     "26o5mYYxjFD8FP6ExpNJot"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335571",
+     "26o5mYYxjFD8FP6ExpNJos"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335572",
+     "26o5mYYxjFD8FP6ExpNJon"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335573",
+     "26o5mYYxjFD8FP6ExpNJom"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335553",
+     "26o5mYYxjFD8FP6ExpNJoa"
+    ],
+    [
+     4494,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335566",
+     "26o5mYYxjFD8FP6ExpNJoh"
+    ],
+    [
+     5608,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335574",
+     "26o5mYYxjFD8FP6ExpNJop"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335587",
+     "26o5mYYxjFD8FP6ExpNJo6"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335591",
+     "26o5mYYxjFD8FP6ExpNJo2"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335592",
+     "26o5mYYxjFD8FP6ExpNJoD"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335593",
+     "26o5mYYxjFD8FP6ExpNJoC"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335594",
+     "26o5mYYxjFD8FP6ExpNJoF"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335595",
+     "26o5mYYxjFD8FP6ExpNJoE"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335596",
+     "26o5mYYxjFD8FP6ExpNJo9"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335597",
+     "26o5mYYxjFD8FP6ExpNJo8"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335589",
+     "26o5mYYxjFD8FP6ExpNJo0"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335599",
+     "26o5mYYxjFD8FP6ExpNJoA"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335600",
+     "26o5mYYxjFD8FP6ExpNJoL"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335601",
+     "26o5mYYxjFD8FP6ExpNJoK"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335602",
+     "26o5mYYxjFD8FP6ExpNJoN"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335603",
+     "26o5mYYxjFD8FP6ExpNJoM"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335604",
+     "26o5mYYxjFD8FP6ExpNJoH"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335605",
+     "26o5mYYxjFD8FP6ExpNJoG"
+    ],
+    [
+     8290,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335590",
+     "26o5mYYxjFD8FP6ExpNJo3"
+    ],
+    [
+     9404,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335609",
+     "26o5mYYxjFD8FP6ExpNJoS"
+    ],
+    [
+     9504,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335610",
+     "26o5mYYxjFD8FP6ExpNJoV"
+    ],
+    [
+     9604,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335611",
+     "26o5mYYxjFD8FP6ExpNJoU"
+    ],
+    [
+     9704,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335612",
+     "26o5mYYxjFD8FP6ExpNJoP"
+    ],
+    [
+     9804,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335613",
+     "26o5mYYxjFD8FP6ExpNJoO"
+    ],
+    [
+     9904,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335614",
+     "26o5mYYxjFD8FP6ExpNJoR"
+    ],
+    [
+     10004,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335615",
+     "26o5mYYxjFD8FP6ExpNJoQ"
+    ],
+    [
+     10104,
+     1046,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335598",
+     "26o5mYYxjFD8FP6ExpNJoB"
+    ],
+    [
+     11150,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335608",
+     "26o5mYYxjFD8FP6ExpNJoT"
+    ],
+    [
+     12194,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335622",
+     "26o5mYYxjFD8FP6ExpNJpZ"
+    ],
+    [
+     12294,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335623",
+     "26o5mYYxjFD8FP6ExpNJpY"
+    ],
+    [
+     12394,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335624",
+     "26o5mYYxjFD8FP6ExpNJpj"
+    ],
+    [
+     12494,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335625",
+     "26o5mYYxjFD8FP6ExpNJpi"
+    ],
+    [
+     12594,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335626",
+     "26o5mYYxjFD8FP6ExpNJpl"
+    ],
+    [
+     12694,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335627",
+     "26o5mYYxjFD8FP6ExpNJpk"
+    ],
+    [
+     12794,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335628",
+     "26o5mYYxjFD8FP6ExpNJpf"
+    ],
+    [
+     12894,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335616",
+     "26o5mYYxjFD8FP6ExpNJpb"
+    ],
+    [
+     13140,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335629",
+     "26o5mYYxjFD8FP6ExpNJpe"
+    ],
+    [
+     13658,
+     1136,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335621",
+     "26o5mYYxjFD8FP6ExpNJpW"
+    ],
+    [
+     14794,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335642",
+     "26o5mYYxjFD8FP6ExpNJp$"
+    ],
+    [
+     14894,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335643",
+     "26o5mYYxjFD8FP6ExpNJp_"
+    ],
+    [
+     14994,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335644",
+     "26o5mYYxjFD8FP6ExpNJpv"
+    ],
+    [
+     15094,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335645",
+     "26o5mYYxjFD8FP6ExpNJpu"
+    ],
+    [
+     15194,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335639",
+     "26o5mYYxjFD8FP6ExpNJpo"
+    ],
+    [
+     15440,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335646",
+     "26o5mYYxjFD8FP6ExpNJpx"
+    ],
+    [
+     15540,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335647",
+     "26o5mYYxjFD8FP6ExpNJpw"
+    ],
+    [
+     15640,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335648",
+     "26o5mYYxjFD8FP6ExpNJp5"
+    ],
+    [
+     15740,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335659",
+     "26o5mYYxjFD8FP6ExpNJpE"
+    ],
+    [
+     16258,
+     1118,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335641",
+     "26o5mYYxjFD8FP6ExpNJpy"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287682,
+    26.52460801506191,
+    -3.781780932316905
+   ],
+   "max": [
+    6.463567320545607,
+    27.204999999999647,
+    6.592707503541508
+   ],
+   "pos": [
+    1432812,
+    53838
+   ],
+   "idx": [
+    1486652,
+    104076,
+    "Uint16"
+   ],
+   "nVert": 8973,
+   "nTri": 17346,
+   "categoria": "equipamento",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335684",
+     "26o5mYYxjFD8FP6ExpNJmX"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335685",
+     "26o5mYYxjFD8FP6ExpNJmW"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335686",
+     "26o5mYYxjFD8FP6ExpNJmZ"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335687",
+     "26o5mYYxjFD8FP6ExpNJmY"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335688",
+     "26o5mYYxjFD8FP6ExpNJmj"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335689",
+     "26o5mYYxjFD8FP6ExpNJmi"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335690",
+     "26o5mYYxjFD8FP6ExpNJml"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335694",
+     "26o5mYYxjFD8FP6ExpNJmh"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335695",
+     "26o5mYYxjFD8FP6ExpNJmg"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335696",
+     "26o5mYYxjFD8FP6ExpNJmr"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335697",
+     "26o5mYYxjFD8FP6ExpNJmq"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335698",
+     "26o5mYYxjFD8FP6ExpNJmt"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335699",
+     "26o5mYYxjFD8FP6ExpNJms"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335700",
+     "26o5mYYxjFD8FP6ExpNJmn"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335683",
+     "26o5mYYxjFD8FP6ExpNJmc"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335701",
+     "26o5mYYxjFD8FP6ExpNJmm"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335707",
+     "26o5mYYxjFD8FP6ExpNJm_"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335708",
+     "26o5mYYxjFD8FP6ExpNJmv"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335709",
+     "26o5mYYxjFD8FP6ExpNJmu"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335710",
+     "26o5mYYxjFD8FP6ExpNJmx"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335711",
+     "26o5mYYxjFD8FP6ExpNJmw"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335712",
+     "26o5mYYxjFD8FP6ExpNJm5"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335713",
+     "26o5mYYxjFD8FP6ExpNJm4"
+    ],
+    [
+     3460,
+     1108,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335693",
+     "26o5mYYxjFD8FP6ExpNJme"
+    ],
+    [
+     4568,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335706",
+     "26o5mYYxjFD8FP6ExpNJm$"
+    ],
+    [
+     5682,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335714",
+     "26o5mYYxjFD8FP6ExpNJm7"
+    ],
+    [
+     6200,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335727",
+     "26o5mYYxjFD8FP6ExpNJmA"
+    ],
+    [
+     6446,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335731",
+     "26o5mYYxjFD8FP6ExpNJmM"
+    ],
+    [
+     6546,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335732",
+     "26o5mYYxjFD8FP6ExpNJmH"
+    ],
+    [
+     6646,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335733",
+     "26o5mYYxjFD8FP6ExpNJmG"
+    ],
+    [
+     6746,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335734",
+     "26o5mYYxjFD8FP6ExpNJmJ"
+    ],
+    [
+     6846,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335735",
+     "26o5mYYxjFD8FP6ExpNJmI"
+    ],
+    [
+     6946,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335736",
+     "26o5mYYxjFD8FP6ExpNJmT"
+    ],
+    [
+     7046,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335737",
+     "26o5mYYxjFD8FP6ExpNJmS"
+    ],
+    [
+     7146,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335729",
+     "26o5mYYxjFD8FP6ExpNJmK"
+    ],
+    [
+     7664,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335739",
+     "26o5mYYxjFD8FP6ExpNJmU"
+    ],
+    [
+     7764,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335740",
+     "26o5mYYxjFD8FP6ExpNJmP"
+    ],
+    [
+     7864,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335741",
+     "26o5mYYxjFD8FP6ExpNJmO"
+    ],
+    [
+     7964,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335742",
+     "26o5mYYxjFD8FP6ExpNJmR"
+    ],
+    [
+     8064,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335743",
+     "26o5mYYxjFD8FP6ExpNJmQ"
+    ],
+    [
+     8164,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335744",
+     "26o5mYYxjFD8FP6ExpNJnb"
+    ],
+    [
+     8264,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335745",
+     "26o5mYYxjFD8FP6ExpNJna"
+    ],
+    [
+     8364,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335730",
+     "26o5mYYxjFD8FP6ExpNJmN"
+    ],
+    [
+     9478,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335749",
+     "26o5mYYxjFD8FP6ExpNJnW"
+    ],
+    [
+     9578,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335750",
+     "26o5mYYxjFD8FP6ExpNJnZ"
+    ],
+    [
+     9678,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335751",
+     "26o5mYYxjFD8FP6ExpNJnY"
+    ],
+    [
+     9778,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335752",
+     "26o5mYYxjFD8FP6ExpNJnj"
+    ],
+    [
+     9878,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335753",
+     "26o5mYYxjFD8FP6ExpNJni"
+    ],
+    [
+     9978,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335754",
+     "26o5mYYxjFD8FP6ExpNJnl"
+    ],
+    [
+     10078,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335755",
+     "26o5mYYxjFD8FP6ExpNJnk"
+    ],
+    [
+     10178,
+     1048,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335738",
+     "26o5mYYxjFD8FP6ExpNJmV"
+    ],
+    [
+     11226,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335748",
+     "26o5mYYxjFD8FP6ExpNJnX"
+    ],
+    [
+     12270,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335762",
+     "26o5mYYxjFD8FP6ExpNJnt"
+    ],
+    [
+     12370,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335763",
+     "26o5mYYxjFD8FP6ExpNJns"
+    ],
+    [
+     12470,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335764",
+     "26o5mYYxjFD8FP6ExpNJnn"
+    ],
+    [
+     12570,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335765",
+     "26o5mYYxjFD8FP6ExpNJnm"
+    ],
+    [
+     12670,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335766",
+     "26o5mYYxjFD8FP6ExpNJnp"
+    ],
+    [
+     12770,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335767",
+     "26o5mYYxjFD8FP6ExpNJno"
+    ],
+    [
+     12870,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335768",
+     "26o5mYYxjFD8FP6ExpNJnz"
+    ],
+    [
+     12970,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335756",
+     "26o5mYYxjFD8FP6ExpNJnf"
+    ],
+    [
+     13216,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335769",
+     "26o5mYYxjFD8FP6ExpNJny"
+    ],
+    [
+     13734,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335761",
+     "26o5mYYxjFD8FP6ExpNJnq"
+    ],
+    [
+     14848,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335782",
+     "26o5mYYxjFD8FP6ExpNJn3"
+    ],
+    [
+     14948,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335783",
+     "26o5mYYxjFD8FP6ExpNJn2"
+    ],
+    [
+     15048,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335784",
+     "26o5mYYxjFD8FP6ExpNJnD"
+    ],
+    [
+     15148,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335785",
+     "26o5mYYxjFD8FP6ExpNJnC"
+    ],
+    [
+     15248,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335786",
+     "26o5mYYxjFD8FP6ExpNJnF"
+    ],
+    [
+     15348,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335787",
+     "26o5mYYxjFD8FP6ExpNJnE"
+    ],
+    [
+     15448,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335788",
+     "26o5mYYxjFD8FP6ExpNJn9"
+    ],
+    [
+     15548,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335779",
+     "26o5mYYxjFD8FP6ExpNJn6"
+    ],
+    [
+     15794,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335799",
+     "26o5mYYxjFD8FP6ExpNJnI"
+    ],
+    [
+     16312,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335781",
+     "26o5mYYxjFD8FP6ExpNJn0"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287684,
+    29.22460801506192,
+    -3.781780932316905
+   ],
+   "max": [
+    6.4635673205456055,
+    29.919678772518917,
+    6.592707503541512
+   ],
+   "pos": [
+    1590728,
+    53646
+   ],
+   "idx": [
+    1644376,
+    103692,
+    "Uint16"
+   ],
+   "nVert": 8941,
+   "nTri": 17282,
+   "categoria": "equipamento",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335824",
+     "26o5mYYxjFD8FP6ExpNJ_r"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335825",
+     "26o5mYYxjFD8FP6ExpNJ_q"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335826",
+     "26o5mYYxjFD8FP6ExpNJ_t"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335827",
+     "26o5mYYxjFD8FP6ExpNJ_s"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335828",
+     "26o5mYYxjFD8FP6ExpNJ_n"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335829",
+     "26o5mYYxjFD8FP6ExpNJ_m"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335830",
+     "26o5mYYxjFD8FP6ExpNJ_p"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335834",
+     "26o5mYYxjFD8FP6ExpNJ_$"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335835",
+     "26o5mYYxjFD8FP6ExpNJ__"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335836",
+     "26o5mYYxjFD8FP6ExpNJ_v"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335837",
+     "26o5mYYxjFD8FP6ExpNJ_u"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335838",
+     "26o5mYYxjFD8FP6ExpNJ_x"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335839",
+     "26o5mYYxjFD8FP6ExpNJ_w"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335840",
+     "26o5mYYxjFD8FP6ExpNJ_5"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335823",
+     "26o5mYYxjFD8FP6ExpNJ_g"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335841",
+     "26o5mYYxjFD8FP6ExpNJ_4"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335847",
+     "26o5mYYxjFD8FP6ExpNJ_2"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335848",
+     "26o5mYYxjFD8FP6ExpNJ_D"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335849",
+     "26o5mYYxjFD8FP6ExpNJ_C"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335850",
+     "26o5mYYxjFD8FP6ExpNJ_F"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335851",
+     "26o5mYYxjFD8FP6ExpNJ_E"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335852",
+     "26o5mYYxjFD8FP6ExpNJ_9"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335853",
+     "26o5mYYxjFD8FP6ExpNJ_8"
+    ],
+    [
+     3460,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335833",
+     "26o5mYYxjFD8FP6ExpNJ_y"
+    ],
+    [
+     4494,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335846",
+     "26o5mYYxjFD8FP6ExpNJ_3"
+    ],
+    [
+     5608,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335854",
+     "26o5mYYxjFD8FP6ExpNJ_B"
+    ],
+    [
+     6126,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335867",
+     "26o5mYYxjFD8FP6ExpNJ_U"
+    ],
+    [
+     6372,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335871",
+     "26o5mYYxjFD8FP6ExpNJ_Q"
+    ],
+    [
+     6472,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335872",
+     "26o5mYYxjFD8FP6ExpNJ$b"
+    ],
+    [
+     6572,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335873",
+     "26o5mYYxjFD8FP6ExpNJ$a"
+    ],
+    [
+     6672,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335874",
+     "26o5mYYxjFD8FP6ExpNJ$d"
+    ],
+    [
+     6772,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335875",
+     "26o5mYYxjFD8FP6ExpNJ$c"
+    ],
+    [
+     6872,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335876",
+     "26o5mYYxjFD8FP6ExpNJ$X"
+    ],
+    [
+     6972,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335877",
+     "26o5mYYxjFD8FP6ExpNJ$W"
+    ],
+    [
+     7072,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335869",
+     "26o5mYYxjFD8FP6ExpNJ_O"
+    ],
+    [
+     7590,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335879",
+     "26o5mYYxjFD8FP6ExpNJ$Y"
+    ],
+    [
+     7690,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335880",
+     "26o5mYYxjFD8FP6ExpNJ$j"
+    ],
+    [
+     7790,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335881",
+     "26o5mYYxjFD8FP6ExpNJ$i"
+    ],
+    [
+     7890,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335882",
+     "26o5mYYxjFD8FP6ExpNJ$l"
+    ],
+    [
+     7990,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335883",
+     "26o5mYYxjFD8FP6ExpNJ$k"
+    ],
+    [
+     8090,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335884",
+     "26o5mYYxjFD8FP6ExpNJ$f"
+    ],
+    [
+     8190,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335885",
+     "26o5mYYxjFD8FP6ExpNJ$e"
+    ],
+    [
+     8290,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335870",
+     "26o5mYYxjFD8FP6ExpNJ_R"
+    ],
+    [
+     9404,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335889",
+     "26o5mYYxjFD8FP6ExpNJ$q"
+    ],
+    [
+     9504,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335890",
+     "26o5mYYxjFD8FP6ExpNJ$t"
+    ],
+    [
+     9604,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335891",
+     "26o5mYYxjFD8FP6ExpNJ$s"
+    ],
+    [
+     9704,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335892",
+     "26o5mYYxjFD8FP6ExpNJ$n"
+    ],
+    [
+     9804,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335893",
+     "26o5mYYxjFD8FP6ExpNJ$m"
+    ],
+    [
+     9904,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335894",
+     "26o5mYYxjFD8FP6ExpNJ$p"
+    ],
+    [
+     10004,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335895",
+     "26o5mYYxjFD8FP6ExpNJ$o"
+    ],
+    [
+     10104,
+     1050,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335878",
+     "26o5mYYxjFD8FP6ExpNJ$Z"
+    ],
+    [
+     11154,
+     1034,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335888",
+     "26o5mYYxjFD8FP6ExpNJ$r"
+    ],
+    [
+     12188,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335902",
+     "26o5mYYxjFD8FP6ExpNJ$x"
+    ],
+    [
+     12288,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335903",
+     "26o5mYYxjFD8FP6ExpNJ$w"
+    ],
+    [
+     12388,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335904",
+     "26o5mYYxjFD8FP6ExpNJ$5"
+    ],
+    [
+     12488,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335905",
+     "26o5mYYxjFD8FP6ExpNJ$4"
+    ],
+    [
+     12588,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335906",
+     "26o5mYYxjFD8FP6ExpNJ$7"
+    ],
+    [
+     12688,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335907",
+     "26o5mYYxjFD8FP6ExpNJ$6"
+    ],
+    [
+     12788,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335908",
+     "26o5mYYxjFD8FP6ExpNJ$1"
+    ],
+    [
+     12888,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335896",
+     "26o5mYYxjFD8FP6ExpNJ$z"
+    ],
+    [
+     13134,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335909",
+     "26o5mYYxjFD8FP6ExpNJ$0"
+    ],
+    [
+     13652,
+     1122,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335901",
+     "26o5mYYxjFD8FP6ExpNJ$u"
+    ],
+    [
+     14774,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335922",
+     "26o5mYYxjFD8FP6ExpNJ$N"
+    ],
+    [
+     14874,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335923",
+     "26o5mYYxjFD8FP6ExpNJ$M"
+    ],
+    [
+     14974,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335924",
+     "26o5mYYxjFD8FP6ExpNJ$H"
+    ],
+    [
+     15074,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335925",
+     "26o5mYYxjFD8FP6ExpNJ$G"
+    ],
+    [
+     15174,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335926",
+     "26o5mYYxjFD8FP6ExpNJ$J"
+    ],
+    [
+     15274,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335927",
+     "26o5mYYxjFD8FP6ExpNJ$I"
+    ],
+    [
+     15374,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335928",
+     "26o5mYYxjFD8FP6ExpNJ$T"
+    ],
+    [
+     15474,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335919",
+     "26o5mYYxjFD8FP6ExpNJ$A"
+    ],
+    [
+     15720,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335939",
+     "26o5mYYxjFD8FP6ExpNJyc"
+    ],
+    [
+     16238,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335921",
+     "26o5mYYxjFD8FP6ExpNJ$K"
+    ]
+   ]
+  },
+  {
+   "id": "peca:equipamento|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -6.557104523287679,
+    31.924608015061935,
+    -3.7817809323169165
+   ],
+   "max": [
+    6.4635673205456,
+    32.60499999999965,
+    6.59270750354152
+   ],
+   "pos": [
+    1748068,
+    54192
+   ],
+   "idx": [
+    1802260,
+    104760,
+    "Uint16"
+   ],
+   "nVert": 9032,
+   "nTri": 17460,
+   "categoria": "equipamento",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#5f6b7a",
+   "elementos": [
+    [
+     0,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335964",
+     "26o5mYYxjFD8FP6ExpNJyv"
+    ],
+    [
+     100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335965",
+     "26o5mYYxjFD8FP6ExpNJyu"
+    ],
+    [
+     200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335966",
+     "26o5mYYxjFD8FP6ExpNJyx"
+    ],
+    [
+     300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335967",
+     "26o5mYYxjFD8FP6ExpNJyw"
+    ],
+    [
+     400,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335968",
+     "26o5mYYxjFD8FP6ExpNJy5"
+    ],
+    [
+     500,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335969",
+     "26o5mYYxjFD8FP6ExpNJy4"
+    ],
+    [
+     600,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335970",
+     "26o5mYYxjFD8FP6ExpNJy7"
+    ],
+    [
+     700,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335974",
+     "26o5mYYxjFD8FP6ExpNJy3"
+    ],
+    [
+     800,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335975",
+     "26o5mYYxjFD8FP6ExpNJy2"
+    ],
+    [
+     900,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335976",
+     "26o5mYYxjFD8FP6ExpNJyD"
+    ],
+    [
+     1000,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335977",
+     "26o5mYYxjFD8FP6ExpNJyC"
+    ],
+    [
+     1100,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335978",
+     "26o5mYYxjFD8FP6ExpNJyF"
+    ],
+    [
+     1200,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335979",
+     "26o5mYYxjFD8FP6ExpNJyE"
+    ],
+    [
+     1300,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335980",
+     "26o5mYYxjFD8FP6ExpNJy9"
+    ],
+    [
+     1400,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335963",
+     "26o5mYYxjFD8FP6ExpNJy_"
+    ],
+    [
+     2514,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335981",
+     "26o5mYYxjFD8FP6ExpNJy8"
+    ],
+    [
+     2760,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1335987",
+     "26o5mYYxjFD8FP6ExpNJyM"
+    ],
+    [
+     2860,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335988",
+     "26o5mYYxjFD8FP6ExpNJyH"
+    ],
+    [
+     2960,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335989",
+     "26o5mYYxjFD8FP6ExpNJyG"
+    ],
+    [
+     3060,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335990",
+     "26o5mYYxjFD8FP6ExpNJyJ"
+    ],
+    [
+     3160,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335991",
+     "26o5mYYxjFD8FP6ExpNJyI"
+    ],
+    [
+     3260,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335992",
+     "26o5mYYxjFD8FP6ExpNJyT"
+    ],
+    [
+     3360,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1335993",
+     "26o5mYYxjFD8FP6ExpNJyS"
+    ],
+    [
+     3460,
+     1130,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335973",
+     "26o5mYYxjFD8FP6ExpNJy0"
+    ],
+    [
+     4590,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1335986",
+     "26o5mYYxjFD8FP6ExpNJyN"
+    ],
+    [
+     5704,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1335994",
+     "26o5mYYxjFD8FP6ExpNJyV"
+    ],
+    [
+     6222,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336007",
+     "26o5mYYxjFD8FP6ExpNJzY"
+    ],
+    [
+     6468,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1336011",
+     "26o5mYYxjFD8FP6ExpNJzk"
+    ],
+    [
+     6568,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336012",
+     "26o5mYYxjFD8FP6ExpNJzf"
+    ],
+    [
+     6668,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336013",
+     "26o5mYYxjFD8FP6ExpNJze"
+    ],
+    [
+     6768,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336014",
+     "26o5mYYxjFD8FP6ExpNJzh"
+    ],
+    [
+     6868,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336015",
+     "26o5mYYxjFD8FP6ExpNJzg"
+    ],
+    [
+     6968,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336016",
+     "26o5mYYxjFD8FP6ExpNJzr"
+    ],
+    [
+     7068,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336017",
+     "26o5mYYxjFD8FP6ExpNJzq"
+    ],
+    [
+     7168,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336009",
+     "26o5mYYxjFD8FP6ExpNJzi"
+    ],
+    [
+     7686,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1336019",
+     "26o5mYYxjFD8FP6ExpNJzs"
+    ],
+    [
+     7786,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336020",
+     "26o5mYYxjFD8FP6ExpNJzn"
+    ],
+    [
+     7886,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336021",
+     "26o5mYYxjFD8FP6ExpNJzm"
+    ],
+    [
+     7986,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336022",
+     "26o5mYYxjFD8FP6ExpNJzp"
+    ],
+    [
+     8086,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336023",
+     "26o5mYYxjFD8FP6ExpNJzo"
+    ],
+    [
+     8186,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336024",
+     "26o5mYYxjFD8FP6ExpNJzz"
+    ],
+    [
+     8286,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336025",
+     "26o5mYYxjFD8FP6ExpNJzy"
+    ],
+    [
+     8386,
+     1136,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1336010",
+     "26o5mYYxjFD8FP6ExpNJzl"
+    ],
+    [
+     9522,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1336029",
+     "26o5mYYxjFD8FP6ExpNJzu"
+    ],
+    [
+     9622,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336030",
+     "26o5mYYxjFD8FP6ExpNJzx"
+    ],
+    [
+     9722,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336031",
+     "26o5mYYxjFD8FP6ExpNJzw"
+    ],
+    [
+     9822,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336032",
+     "26o5mYYxjFD8FP6ExpNJz5"
+    ],
+    [
+     9922,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336033",
+     "26o5mYYxjFD8FP6ExpNJz4"
+    ],
+    [
+     10022,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336034",
+     "26o5mYYxjFD8FP6ExpNJz7"
+    ],
+    [
+     10122,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336035",
+     "26o5mYYxjFD8FP6ExpNJz6"
+    ],
+    [
+     10222,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1336018",
+     "26o5mYYxjFD8FP6ExpNJzt"
+    ],
+    [
+     11266,
+     1044,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1336028",
+     "26o5mYYxjFD8FP6ExpNJzv"
+    ],
+    [
+     12310,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1336042",
+     "26o5mYYxjFD8FP6ExpNJzF"
+    ],
+    [
+     12410,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336036",
+     "26o5mYYxjFD8FP6ExpNJz1"
+    ],
+    [
+     12656,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336043",
+     "26o5mYYxjFD8FP6ExpNJzE"
+    ],
+    [
+     12756,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336044",
+     "26o5mYYxjFD8FP6ExpNJz9"
+    ],
+    [
+     12856,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336046",
+     "26o5mYYxjFD8FP6ExpNJzB"
+    ],
+    [
+     12956,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336045",
+     "26o5mYYxjFD8FP6ExpNJz8"
+    ],
+    [
+     13056,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336047",
+     "26o5mYYxjFD8FP6ExpNJzA"
+    ],
+    [
+     13156,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336048",
+     "26o5mYYxjFD8FP6ExpNJzL"
+    ],
+    [
+     13256,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336049",
+     "26o5mYYxjFD8FP6ExpNJzK"
+    ],
+    [
+     13774,
+     246,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336059",
+     "26o5mYYxjFD8FP6ExpNJzU"
+    ],
+    [
+     14020,
+     100,
+     "x_Suporte para Condensadora:HVAC_Suporte para Condensadora:1336062",
+     "26o5mYYxjFD8FP6ExpNJzR"
+    ],
+    [
+     14120,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336063",
+     "26o5mYYxjFD8FP6ExpNJzQ"
+    ],
+    [
+     14220,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336064",
+     "26o5mYYxjFD8FP6ExpNJwb"
+    ],
+    [
+     14320,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336065",
+     "26o5mYYxjFD8FP6ExpNJwa"
+    ],
+    [
+     14420,
+     1114,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1336041",
+     "26o5mYYxjFD8FP6ExpNJzC"
+    ],
+    [
+     15534,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336066",
+     "26o5mYYxjFD8FP6ExpNJwd"
+    ],
+    [
+     15634,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336067",
+     "26o5mYYxjFD8FP6ExpNJwc"
+    ],
+    [
+     15734,
+     100,
+     "x.Fixaçoes Eletricas_Chumbador de Expansão 2:Chumbador de Expansão:1336068",
+     "26o5mYYxjFD8FP6ExpNJwX"
+    ],
+    [
+     15834,
+     1108,
+     "HVAC_Conjunto Split Hi Wall Unidade Condensadora:Komeco_12000 Btu/h_Inverter_Frio:1336061",
+     "26o5mYYxjFD8FP6ExpNJzO"
+    ],
+    [
+     16942,
+     518,
+     "HVAC_Conjunto Split Hi Wall Unidade Evaporadora:Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2'':1336079",
+     "26o5mYYxjFD8FP6ExpNJwg"
+    ]
+   ]
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "fonte": "BP-MOD-CLI-12PAV-GOIÁS.ifc"
+}

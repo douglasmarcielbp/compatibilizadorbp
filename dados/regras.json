@@ -6,6 +6,7 @@
     {"codigo": "HID", "nome": "Hidrossanitária", "padroes": ["HDS", "HID", "SAN", "PLUV", "ESG"]},
     {"codigo": "ELE", "nome": "Elétrica", "padroes": ["ELE", "ELET", "SPDA", "TEL"]},
     {"codigo": "CLI", "nome": "Climatização", "padroes": ["CLI", "AR", "HVAC", "CLIM"]},
+    {"codigo": "GLP", "nome": "GLP / gás", "padroes": ["GLP", "GAS", "GÁS"]},
     {"codigo": "SPT", "nome": "Sondagem", "padroes": ["SPT", "SOND"]}
   ],
   "revisao": "(?:^|[_\\-\\s])R(\\d{2})(?:[_\\-\\s.]|$)|(?:^|[_\\-\\s])REV[_\\-\\s]?(\\d+)|_(\\d{2})\\.[a-z]+$",

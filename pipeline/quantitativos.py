@@ -49,8 +49,14 @@ def quant_concreto(estrutura: list[Elemento], taxa_aco: dict | None = None) -> l
 
 
 def _material_hid(el: Elemento) -> str:
-    m = el.material or str(el.props.get("Material", "")) or "PVC"
-    return m
+    """Material do tubo pelo nome do tipo (ex.: "AQ_Tubo PPR - PN25" -> "PPR"), senão o material do IFC."""
+    t = (el.tipo or "").upper()
+    for chave, nome in (("PEX", "PEX"), ("PPR", "PPR"), ("CPVC", "CPVC"), ("MARROM", "PVC soldável"),
+                        ("PEAD", "PEAD"), ("COBRE", "Cobre"), ("SÉRIE NORMAL", "PVC esgoto série normal"),
+                        ("SERIE NORMAL", "PVC esgoto série normal"), ("REFORÇAD", "PVC esgoto reforçado")):
+        if chave in t:
+            return nome
+    return el.material or str(el.props.get("Material", "")) or (el.tipo or "PVC")
 
 
 def quant_hidro(els: list[Elemento]) -> list[dict]:
@@ -63,7 +69,7 @@ def quant_hidro(els: list[Elemento]) -> list[dict]:
         if el.eixo is not None:
             tubos[(el.sistema or "sem sistema", _material_hid(el), el.diametro_mm)] += el.comprimento
         else:
-            pecas[(el.categoria, el.nome or el.classe)] += 1
+            pecas[(el.categoria, el.tipo or (el.nome or el.classe).split(":")[0])] += 1
     linhas = [{"grupo": f"Tubos — {s}", "item": f"{m} Ø{d} mm", "unidade": "m", "por_torre": round(c, 2)}
               for (s, m, d), c in sorted(tubos.items(), key=lambda x: (x[0][0], x[0][1], x[0][2] or 0))]
     linhas += [{"grupo": f"Peças — {cat}", "item": nome, "unidade": "un", "por_torre": n}
@@ -71,7 +77,7 @@ def quant_hidro(els: list[Elemento]) -> list[dict]:
     return linhas
 
 
-def quant_eletrica(els: list[Elemento], embutido_laje_m: float = 0.0) -> list[dict]:
+def quant_eletrica(els: list[Elemento], embutido_laje_m: float = 0.0, embutido_parede_m: float = 0.0) -> list[dict]:
     dutos = defaultdict(float)
     pontos = defaultdict(int)
     for el in els:
@@ -83,13 +89,17 @@ def quant_eletrica(els: list[Elemento], embutido_laje_m: float = 0.0) -> list[di
             chave = (tipo, el.diametro_mm if tipo != "Eletrocalha" else None)
             dutos[chave] += el.comprimento
         else:
-            pontos[sub] += 1
+            grupo = "Caixas e conexões" if el.categoria == "conexão" else "Pontos, quadros e equipamentos"
+            pontos[(grupo, el.tipo or sub)] += 1
     linhas = [{"grupo": "Eletrodutos e eletrocalhas", "item": t + (f" Ø{d} mm" if d else ""), "unidade": "m",
                "por_torre": round(c, 2)} for (t, d), c in sorted(dutos.items(), key=lambda x: (x[0][0], x[0][1] or 0))]
-    linhas += [{"grupo": "Pontos e quadros", "item": s, "unidade": "un", "por_torre": n} for s, n in sorted(pontos.items())]
+    linhas += [{"grupo": g, "item": s, "unidade": "un", "por_torre": n} for (g, s), n in sorted(pontos.items(), key=lambda kv: (kv[0][0] != "Pontos, quadros e equipamentos", kv[0][1]))]
     if embutido_laje_m:
         linhas.append({"grupo": "Indicadores", "item": "Eletroduto embutido na laje", "unidade": "m",
                        "por_torre": round(embutido_laje_m, 2)})
+    if embutido_parede_m:
+        linhas.append({"grupo": "Indicadores", "item": "Eletroduto embutido nas paredes de concreto", "unidade": "m",
+                       "por_torre": round(embutido_parede_m, 2)})
     return linhas
 
 
@@ -129,3 +139,59 @@ def gravar_xlsx(caminho: Path, titulo: str, linhas: list[dict], num_torres: int,
     caminho.parent.mkdir(parents=True, exist_ok=True)
     wb.save(caminho)
     return caminho
+
+
+def comparar_concreto(estrutura: list[Elemento], tabela: dict, pavimentos: list[dict]) -> list[dict]:
+    """Concreto medido no modelo × tabela de consumo do projetista (paredes e lajes por pavimento; "*" = torre)."""
+    vol = defaultdict(float)
+    for el in estrutura:
+        if el.categoria in ("parede", "laje"):
+            v = _volume(el)
+            vol[(el.categoria, el.pavimento)] += v
+            vol[(el.categoria, "*")] += v
+    linhas = []
+    for it in tabela.get("itens", []):
+        medido = (vol.get(("parede", it["paredes"]), 0.0) if it.get("paredes") else 0.0) + \
+                 (vol.get(("laje", it["laje"]), 0.0) if it.get("laje") else 0.0)
+        dif = (medido - it["m3"]) / it["m3"] * 100 if it["m3"] else 0.0
+        linhas.append({"grupo": "Conferência com a tabela do projetista",
+                       "item": f"{it['item']}: tabela {it['m3']:.1f} m³ ({dif:+.0f}%)".replace(".", ","),
+                       "unidade": "m³", "por_torre": round(medido, 2), "referencia": it["m3"]})
+    return linhas
+
+
+def quant_arquitetura(plantas_arq: list[dict]) -> list[dict]:
+    """Esquadrias por código (un) e áreas de ambientes por nome (m²), por torre, a partir dos rótulos da planta."""
+    esq = defaultdict(int)
+    amb = defaultdict(float)
+    for pl in plantas_arq:
+        n = len(pl["pavimentos"])
+        for e in pl["esquadrias"]:
+            esq[(e["tipo"], e["codigo"], e["largura"], e["altura"], e["peitoril"])] += n
+        for a in pl["ambientes"]:
+            amb[a["nome"]] += a["area"] * n
+    linhas = []
+    for (cat, cod, l, a, pe), q in sorted(esq.items()):
+        desc = f"{cod} {l*100:.0f}×{a*100:.0f}" + (f", peitoril {pe:.2f}".replace(".", ",") if pe else "")
+        linhas.append({"grupo": "Janelas" if cat == "janela" else "Portas", "item": desc, "unidade": "un", "por_torre": q})
+    for nome, a in sorted(amb.items()):
+        linhas.append({"grupo": "Ambientes (área de projeto)", "item": nome, "unidade": "m²", "por_torre": round(a, 2)})
+    return linhas
+
+
+def quant_por_tipo(els: list[Elemento]) -> list[dict]:
+    """Tubos por tipo (m) e peças por tipo (un): climatização, GLP e outras redes."""
+    tubos = defaultdict(float)
+    pecas = defaultdict(int)
+    for el in els:
+        if el.nao_usar:
+            continue
+        tipo = el.tipo or (el.nome or el.classe).split(":")[0]
+        if el.eixo is not None:
+            rot = tipo if "Ø" in tipo else f"{tipo} Ø{el.diametro_mm} mm"
+            tubos[(el.sistema or "tubos", rot)] += el.comprimento
+        else:
+            pecas[(el.categoria, tipo)] += 1
+    linhas = [{"grupo": f"Tubos — {s}", "item": t, "unidade": "m", "por_torre": round(c, 2)} for (s, t), c in sorted(tubos.items())]
+    linhas += [{"grupo": f"Peças — {c}", "item": t, "unidade": "un", "por_torre": n} for (c, t), n in sorted(pecas.items())]
+    return linhas

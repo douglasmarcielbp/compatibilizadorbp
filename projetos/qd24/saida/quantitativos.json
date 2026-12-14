@@ -1,68 +1,685 @@
 {
  "num_torres": 7,
  "disciplinas": {
+  "arquitetura": [
+   {
+    "grupo": "Janelas",
+    "item": "J01 70×60, peitoril 1,52",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J02 70×80, peitoril 1,35",
+    "unidade": "un",
+    "por_torre": 24
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J03 100×100, peitoril 1,15",
+    "unidade": "un",
+    "por_torre": 24
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J04 150×100, peitoril 1,12",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J05 160×100, peitoril 1,12",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J06 200×100, peitoril 1,12",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J07 180×70, peitoril 0,20",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Janelas",
+    "item": "J08 180×70, peitoril 0,52",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Portas",
+    "item": "PA01 80×210",
+    "unidade": "un",
+    "por_torre": 72
+   },
+   {
+    "grupo": "Portas",
+    "item": "PA02 80×210",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Portas",
+    "item": "PM80 80×210",
+    "unidade": "un",
+    "por_torre": 144
+   },
+   {
+    "grupo": "Portas",
+    "item": "PV132 90×210",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "CHWC",
+    "unidade": "m²",
+    "por_torre": 158.16
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "COZINHA",
+    "unidade": "m²",
+    "por_torre": 151.04
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "COZINHA/SERVIÇO",
+    "unidade": "m²",
+    "por_torre": 156.4
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "ELEVADOR",
+    "unidade": "m²",
+    "por_torre": 44.28
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "ESCADA",
+    "unidade": "m²",
+    "por_torre": 205.38
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "ESTAR/JANTAR",
+    "unidade": "m²",
+    "por_torre": 577.2
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "GARDEN",
+    "unidade": "m²",
+    "por_torre": 2.4
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "HALL",
+    "unidade": "m²",
+    "por_torre": 144.97
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "LIXEIRA",
+    "unidade": "m²",
+    "por_torre": 27.12
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "QUARTO 01",
+    "unidade": "m²",
+    "por_torre": 434.27
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "QUARTO 02",
+    "unidade": "m²",
+    "por_torre": 360.48
+   },
+   {
+    "grupo": "Ambientes (área de projeto)",
+    "item": "ÁREA SERVIÇO",
+    "unidade": "m²",
+    "por_torre": 45.76
+   }
+  ],
   "estrutura": [
    {
     "grupo": "Concreto",
     "item": "Lajes",
     "unidade": "m³",
-    "por_torre": 312.0
+    "por_torre": 251.72
    },
    {
     "grupo": "Fôrma",
     "item": "Lajes",
     "unidade": "m²",
-    "por_torre": 3120.0
+    "por_torre": 2517.21
    },
    {
     "grupo": "Concreto",
     "item": "Paredes de concreto",
     "unidade": "m³",
-    "por_torre": 336.96
+    "por_torre": 522.64
    },
    {
     "grupo": "Fôrma",
     "item": "Paredes de concreto",
     "unidade": "m²",
-    "por_torre": 6789.12
+    "por_torre": 9923.87
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Paredes térreo: tabela 45,6 m³ (-6%)",
+    "unidade": "m³",
+    "por_torre": 42.65,
+    "referencia": 45.6
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Paredes tipo (cada): tabela 45,6 m³ (-6%)",
+    "unidade": "m³",
+    "por_torre": 42.65,
+    "referencia": 45.6
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Paredes 12º (sob a cobertura): tabela 45,9 m³ (-7%)",
+    "unidade": "m³",
+    "por_torre": 42.65,
+    "referencia": 45.9
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Paredes platibanda e elevador: tabela 16,0 m³ (-32%)",
+    "unidade": "m³",
+    "por_torre": 10.88,
+    "referencia": 16.0
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Paredes, total da torre: tabela 563,5 m³ (-7%)",
+    "unidade": "m³",
+    "por_torre": 522.64,
+    "referencia": 563.5
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Laje do 2º pavimento: tabela 21,5 m³ (-2%)",
+    "unidade": "m³",
+    "por_torre": 21.04,
+    "referencia": 21.5
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Laje tipo (cada): tabela 21,8 m³ (-4%)",
+    "unidade": "m³",
+    "por_torre": 20.98,
+    "referencia": 21.8
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Laje da cobertura: tabela 20,8 m³ (+0%)",
+    "unidade": "m³",
+    "por_torre": 20.85,
+    "referencia": 20.8
+   },
+   {
+    "grupo": "Conferência com a tabela do projetista",
+    "item": "Lajes, total da torre: tabela 260,9 m³ (-4%)",
+    "unidade": "m³",
+    "por_torre": 251.72,
+    "referencia": 260.9
    }
   ],
   "hidrossanitaria": [
    {
-    "grupo": "Tubos — esgoto",
-    "item": "PVC Ø40 mm",
+    "grupo": "Tubos — dreno do ar",
+    "item": "PVC soldável Ø25 mm",
     "unidade": "m",
-    "por_torre": 20.9
+    "por_torre": 10.34
+   },
+   {
+    "grupo": "Tubos — dreno do ar",
+    "item": "PVC soldável Ø32 mm",
+    "unidade": "m",
+    "por_torre": 280.48
    },
    {
     "grupo": "Tubos — esgoto",
-    "item": "PVC Ø100 mm",
+    "item": "PVC esgoto série normal Ø40 mm",
     "unidade": "m",
-    "por_torre": 34.0
+    "por_torre": 121.15
+   },
+   {
+    "grupo": "Tubos — esgoto",
+    "item": "PVC esgoto série normal Ø50 mm",
+    "unidade": "m",
+    "por_torre": 31.94
+   },
+   {
+    "grupo": "Tubos — esgoto",
+    "item": "PVC esgoto série normal Ø100 mm",
+    "unidade": "m",
+    "por_torre": 195.24
+   },
+   {
+    "grupo": "Tubos — esgoto",
+    "item": "PVC esgoto série normal Ø150 mm",
+    "unidade": "m",
+    "por_torre": 6.66
+   },
+   {
+    "grupo": "Tubos — gordura",
+    "item": "PVC esgoto série normal Ø50 mm",
+    "unidade": "m",
+    "por_torre": 21.21
+   },
+   {
+    "grupo": "Tubos — gordura",
+    "item": "PVC esgoto série normal Ø75 mm",
+    "unidade": "m",
+    "por_torre": 128.59
+   },
+   {
+    "grupo": "Tubos — gordura",
+    "item": "PVC esgoto série normal Ø100 mm",
+    "unidade": "m",
+    "por_torre": 1.67
+   },
+   {
+    "grupo": "Tubos — pluvial",
+    "item": "PVC esgoto série normal Ø50 mm",
+    "unidade": "m",
+    "por_torre": 4.73
+   },
+   {
+    "grupo": "Tubos — pluvial",
+    "item": "PVC esgoto série normal Ø75 mm",
+    "unidade": "m",
+    "por_torre": 0.12
+   },
+   {
+    "grupo": "Tubos — pluvial",
+    "item": "PVC esgoto série normal Ø100 mm",
+    "unidade": "m",
+    "por_torre": 143.95
+   },
+   {
+    "grupo": "Tubos — pluvial",
+    "item": "PVC esgoto série normal Ø150 mm",
+    "unidade": "m",
+    "por_torre": 9.28
+   },
+   {
+    "grupo": "Tubos — sabão",
+    "item": "PVC esgoto série normal Ø40 mm",
+    "unidade": "m",
+    "por_torre": 42.92
+   },
+   {
+    "grupo": "Tubos — sabão",
+    "item": "PVC esgoto série normal Ø50 mm",
+    "unidade": "m",
+    "por_torre": 69.48
+   },
+   {
+    "grupo": "Tubos — sabão",
+    "item": "PVC esgoto série normal Ø100 mm",
+    "unidade": "m",
+    "por_torre": 145.41
+   },
+   {
+    "grupo": "Tubos — sabão",
+    "item": "PVC esgoto série normal Ø150 mm",
+    "unidade": "m",
+    "por_torre": 0.53
+   },
+   {
+    "grupo": "Tubos — ventilação",
+    "item": "PVC esgoto série normal Ø50 mm",
+    "unidade": "m",
+    "por_torre": 61.63
+   },
+   {
+    "grupo": "Tubos — ventilação",
+    "item": "PVC esgoto série normal Ø75 mm",
+    "unidade": "m",
+    "por_torre": 128.58
+   },
+   {
+    "grupo": "Tubos — ventilação",
+    "item": "PVC esgoto série normal Ø100 mm",
+    "unidade": "m",
+    "por_torre": 20.4
    },
    {
     "grupo": "Tubos — água",
-    "item": "PVC Ø25 mm",
+    "item": "PEX Ø16 mm",
     "unidade": "m",
-    "por_torre": 54.56
+    "por_torre": 427.0
    },
    {
     "grupo": "Tubos — água",
-    "item": "PVC Ø50 mm",
+    "item": "PEX Ø20 mm",
     "unidade": "m",
-    "por_torre": 34.0
+    "por_torre": 46.01
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PEX Ø25 mm",
+    "unidade": "m",
+    "por_torre": 1299.03
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PPR Ø25 mm",
+    "unidade": "m",
+    "por_torre": 9.54
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PPR Ø32 mm",
+    "unidade": "m",
+    "por_torre": 0.37
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PPR Ø40 mm",
+    "unidade": "m",
+    "por_torre": 11.21
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PPR Ø50 mm",
+    "unidade": "m",
+    "por_torre": 13.63
+   },
+   {
+    "grupo": "Tubos — água",
+    "item": "PPR Ø63 mm",
+    "unidade": "m",
+    "por_torre": 4.89
    },
    {
     "grupo": "Peças — conexão",
-    "item": "Joelho 90 25",
+    "item": "AN_ESG_Anel de vedação para Conexão Série N",
     "unidade": "un",
-    "por_torre": 11
+    "por_torre": 2119
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "AN_PLUV_Anel de vedação para Conexão Série N",
+    "unidade": "un",
+    "por_torre": 21
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "AÇO_Niple Duplo",
+    "unidade": "un",
+    "por_torre": 10
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Caixa de Inspeção 300X250 - Ponteiras Brec",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Caixa de Inspeção 600X300 - saída 150 - Ponteiras Brec",
+    "unidade": "un",
+    "por_torre": 6
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "ESG_Anel de vedação para VS",
+    "unidade": "un",
+    "por_torre": 49
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Standard",
+    "unidade": "un",
+    "por_torre": 2916
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Standard 2",
+    "unidade": "un",
+    "por_torre": 113
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "TUPY - BSP - Bucha De Redução",
+    "unidade": "un",
+    "por_torre": 6
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "var.",
+    "unidade": "un",
+    "por_torre": 562
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "var. 2",
+    "unidade": "un",
+    "por_torre": 1170
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "100 x 100 mm",
+    "unidade": "un",
+    "por_torre": 105
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "100x150x50",
+    "unidade": "un",
+    "por_torre": 108
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "15 x 15 cm - Ø050",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "300mm Aço Inox - 1/2\"",
+    "unidade": "un",
+    "por_torre": 3
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "600x900",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Lavatório de residência (UHC 2)",
+    "unidade": "un",
+    "por_torre": 60
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Maquina de lavar roupas (UHC 3)",
+    "unidade": "un",
+    "por_torre": 44
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Pia de cozinha residencial (UHC 3)",
+    "unidade": "un",
+    "por_torre": 44
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Porta-grelha e grelha quadrados brancos - 100 x 40",
+    "unidade": "un",
+    "por_torre": 26
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Porta-grelha e grelha quadrados brancos - 100 x 41",
+    "unidade": "un",
+    "por_torre": 22
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Prolongador 600x300 - Ponteiras Brec",
+    "unidade": "un",
+    "por_torre": 10
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Tampa Para Caixa 600 - Ponteiras Brec",
+    "unidade": "un",
+    "por_torre": 6
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Tanque (UHC 3)",
+    "unidade": "un",
+    "por_torre": 44
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UA_Torneira de Jardim",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Bacia com caixa acoplada",
+    "unidade": "un",
+    "por_torre": 25
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Bacia com caixa acoplada 2",
+    "unidade": "un",
+    "por_torre": 24
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Bacia sanitária - Caixa de descarga (Peso 0.3)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Chuveiro elétrico (Peso 0.1)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Ducha higiênica (Peso 0.1)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Lavatório (Peso 0.3)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Maquina de lavar roupas (Peso 1)",
+    "unidade": "un",
+    "por_torre": 72
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Pia de cozinha comum (Peso 0.7)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "UT_Tanque (Peso 0.7)",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — outros",
+    "item": "TAMPA DE ACABAMENTO - TPP 004",
+    "unidade": "un",
+    "por_torre": 96
    },
    {
     "grupo": "Peças — registro",
-    "item": "Registro de gaveta 25",
+    "item": "1 1/2\"",
     "unidade": "un",
-    "por_torre": 11
+    "por_torre": 10
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "1/2\"",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "2\"",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "3/4\"",
+    "unidade": "un",
+    "por_torre": 54
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "5 - Bitola 1.1/2\"",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "5 - Ø 1 1/2\"",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "AF_Hidrômetro residencial",
+    "unidade": "un",
+    "por_torre": 50
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "CAIXA DE PASSAGEM - CPP 020E",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "DN 20",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "Mostrador de 50 mm - 8 mm",
+    "unidade": "un",
+    "por_torre": 6
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "Ø1/2\" (20mm)",
+    "unidade": "un",
+    "por_torre": 48
    }
   ],
   "eletrica": [
@@ -70,49 +687,503 @@
     "grupo": "Eletrodutos e eletrocalhas",
     "item": "Eletrocalha",
     "unidade": "m",
-    "por_torre": 8.0
+    "por_torre": 63.26
    },
    {
     "grupo": "Eletrodutos e eletrocalhas",
     "item": "Eletroduto PVC Ø25 mm",
     "unidade": "m",
-    "por_torre": 101.75
+    "por_torre": 4316.05
    },
    {
     "grupo": "Eletrodutos e eletrocalhas",
     "item": "Eletroduto PVC Ø32 mm",
     "unidade": "m",
-    "por_torre": 44.0
+    "por_torre": 1458.45
    },
    {
-    "grupo": "Pontos e quadros",
-    "item": "comando",
-    "unidade": "un",
-    "por_torre": 11
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "PEAD Ø32 mm",
+    "unidade": "m",
+    "por_torre": 0.58
    },
    {
-    "grupo": "Pontos e quadros",
-    "item": "quadro",
-    "unidade": "un",
-    "por_torre": 11
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "PEAD Ø40 mm",
+    "unidade": "m",
+    "por_torre": 2.89
    },
    {
-    "grupo": "Pontos e quadros",
-    "item": "tomada",
-    "unidade": "un",
-    "por_torre": 11
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "PEAD Ø50 mm",
+    "unidade": "m",
+    "por_torre": 4.0
    },
    {
-    "grupo": "Pontos e quadros",
-    "item": "tomada 20A",
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "PEAD Ø100 mm",
+    "unidade": "m",
+    "por_torre": 146.23
+   },
+   {
+    "grupo": "Eletrodutos e eletrocalhas",
+    "item": "PEAD Ø110 mm",
+    "unidade": "m",
+    "por_torre": 77.97
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "02 - OCULTAR INTERMEDIÁRIO",
     "unidade": "un",
-    "por_torre": 11
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "2 Postos",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "219,99999999999997 V",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Caixa PVC 4x4 preta",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Conjunto de Paineis",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "H - Minidisjuntor Monopolar 16 A Curva C",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "L - Minidisjuntor Tripolar 40 A Curva C",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Módulo RJ 45",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Módulo TV",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Placa cega para saida de fio_não listar",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Quadro de Distribuição Slim 12 Disjuntores de embutir em PVC",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Tampão ZA Passeio",
+    "unidade": "un",
+    "por_torre": 7
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "Trifásico",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "VDI 40x40 Embutir",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. 2 Tomadas 2P+T 10A",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. Ponto de Força Saida de Fio",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. Ponto de Força Saida de Fio - AC",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. Ponto de Força Saida de Fio - CH",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. Ponto de Força Saida de Fio no Teto",
+    "unidade": "un",
+    "por_torre": 24
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a. Tomada 2P+T 10A",
+    "unidade": "un",
+    "por_torre": 408
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a.1 USB-A + 1 Tomada 10A",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a.Campainha Tipo Cigarra",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a.Interfone Porteiro Eletrônico",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a.Pulsador para Campainha",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "a.Simples",
+    "unidade": "un",
+    "por_torre": 264
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "c.1 Simples + 1 Tomada 20A",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "d. Tomada 2P+T 20A Vermelha",
+    "unidade": "un",
+    "por_torre": 192
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "x.Módulo de Tecla Interrupor não listavel 1_1 teclas",
+    "unidade": "un",
+    "por_torre": 216
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "x.Módulo de Tomada USB não listável 4",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "x.Módulo de Tomada não listavel 2",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Pontos, quadros e equipamentos",
+    "item": "x.Módulo de Tomada não listavel 4",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "28x28 Interno",
+    "unidade": "un",
+    "por_torre": 7
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "CPE 500x500x150mm",
+    "unidade": "un",
+    "por_torre": 1
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "CPT 30",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "CPT 40",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Caixa Octogonal 4x4 PVC Amarelo",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Caixa Octogonal Reforçado 4x4 PVC Laranja",
+    "unidade": "un",
+    "por_torre": 492
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Caixa de Luz 4x2 PVC Amarelo",
+    "unidade": "un",
+    "por_torre": 1321
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Curva generica para eletroduto corrugado PEAD",
+    "unidade": "un",
+    "por_torre": 100
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Curva generica para eletroduto corrugado Reforçado",
+    "unidade": "un",
+    "por_torre": 3888
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "OFEletrico_Eletrocalha_Geometria_SaidaHorizontal",
+    "unidade": "un",
+    "por_torre": 22
+   },
+   {
+    "grupo": "Caixas e conexões",
+    "item": "Saída Horizontal",
+    "unidade": "un",
+    "por_torre": 22
    },
    {
     "grupo": "Indicadores",
     "item": "Eletroduto embutido na laje",
     "unidade": "m",
-    "por_torre": 132.56
+    "por_torre": 3383.36
+   },
+   {
+    "grupo": "Indicadores",
+    "item": "Eletroduto embutido nas paredes de concreto",
+    "unidade": "m",
+    "por_torre": 1561.68
+   }
+  ],
+  "climatizacao": [
+   {
+    "grupo": "Tubos — frigorígena",
+    "item": "Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5)",
+    "unidade": "m",
+    "por_torre": 68.42
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Curva Rede Frigorígena",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — outros",
+    "item": "Chumbador de Expansão",
+    "unidade": "un",
+    "por_torre": 576
+   },
+   {
+    "grupo": "Peças — outros",
+    "item": "HVAC_Suporte para Condensadora",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Peças — outros",
+    "item": "Komeco_12000 Btu/h_Inverter_Frio",
+    "unidade": "un",
+    "por_torre": 96
+   },
+   {
+    "grupo": "Peças — outros",
+    "item": "Komeco_12000 Btu/h_Inverter_Quente/Frio_Tub. Cobre Ø1/4''xØ1/2''",
+    "unidade": "un",
+    "por_torre": 96
+   }
+  ],
+  "glp": [
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16 mm",
+    "unidade": "m",
+    "por_torre": 903.77
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø17 mm",
+    "unidade": "m",
+    "por_torre": 0.26
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø18 mm",
+    "unidade": "m",
+    "por_torre": 0.03
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø20 mm",
+    "unidade": "m",
+    "por_torre": 9.22
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø22 mm",
+    "unidade": "m",
+    "por_torre": 0.02
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø26 mm",
+    "unidade": "m",
+    "por_torre": 28.64
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "MAYGAS - Crimpagem Ø16 mm",
+    "unidade": "m",
+    "por_torre": 68.0
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "TUBULAÇÃO EM AÇO CARBONO SCH40 Ø16 mm",
+    "unidade": "m",
+    "por_torre": 0.37
+   },
+   {
+    "grupo": "Tubos — gás",
+    "item": "TUBULAÇÃO EM AÇO CARBONO SCH40 Ø32 mm",
+    "unidade": "m",
+    "por_torre": 2.17
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "BSP",
+    "unidade": "un",
+    "por_torre": 7
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "COTOVELO FERRO GALVANIZADO",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "GASPEX_TUBO_(curva)",
+    "unidade": "un",
+    "por_torre": 251
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "GÁS_Cotovelo",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "GÁS_Te de redução",
+    "unidade": "un",
+    "por_torre": 11
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "GÁS_União_Redução",
+    "unidade": "un",
+    "por_torre": 12
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "Maygas",
+    "unidade": "un",
+    "por_torre": 507
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "TUPY - BSP - Luva de Redução",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "TUPY - BSP - Niple Duplo 1\"",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — conexão",
+    "item": "União Assento Plano",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "Medidor de gás",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — louças",
+    "item": "P-45",
+    "unidade": "un",
+    "por_torre": 5
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "1 Kg/h",
+    "unidade": "un",
+    "por_torre": 2
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "1\"",
+    "unidade": "un",
+    "por_torre": 4
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "1/2\"",
+    "unidade": "un",
+    "por_torre": 48
+   },
+   {
+    "grupo": "Peças — registro",
+    "item": "15 Kg/h",
+    "unidade": "un",
+    "por_torre": 2
    }
   ]
  }

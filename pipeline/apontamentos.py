@@ -13,9 +13,12 @@ from .regras import Interferencia
 
 ABA_POR_REGRA = {
     "cota_terraplanagem": "implantacao",
-    "vao_sem_esquadria": "estrutura", "vao_diferente": "estrutura",
+    "vao_sem_esquadria": "arquitetura", "vao_diferente": "arquitetura",
+    "esquadria_sem_vao": "arquitetura", "parede_arq_x_est": "arquitetura",
     "cruzamento_laje": "eletrica",
 }
+ABA_POR_DISCIPLINA = {"Hidrossanitária": "hidrossanitaria", "Elétrica": "eletrica",
+                      "Climatização": "climatizacao", "GLP": "glp", "Arquitetura": "arquitetura"}
 
 
 def _chave(i: Interferencia) -> str:
@@ -48,7 +51,7 @@ def montar(interferencias: list[Interferencia], centro, torre_ref: dict | None,
             utm = local_para_utm(p, centro, torre_ref)[0].tolist() if torre_ref else [None, None, None]
             if pavimentos:  # pavimento pela cota do ponto, não pelo elemento (prumadas cruzam vários)
                 i.pavimento = pavimento_por_cota(i.ponto[2], pavimentos)
-        aba = ABA_POR_REGRA.get(i.regra) or ("eletrica" if "Elétrica" in i.disciplinas else "hidrossanitaria")
+        aba = ABA_POR_REGRA.get(i.regra) or ABA_POR_DISCIPLINA.get(i.disciplinas[0]) or "hidrossanitaria"
         ant = antigos.get(ch)
         if ant:
             ident, situacao, criado = ant["id"], ant.get("situacao", "aberto"), ant.get("criado_em")

@@ -1,0 +1,8271 @@
+{
+ "disciplina": "estrutura",
+ "bytes": 250728,
+ "arquivo": "estrutura.b64.txt",
+ "camadas": [
+  {
+   "id": "laje|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    2.7,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    2.8000000000000003,
+    7.495
+   ],
+   "pos": [
+    0,
+    432
+   ],
+   "idx": [
+    432,
+    1128,
+    "Uint16"
+   ],
+   "nVert": 72,
+   "nTri": 188,
+   "categoria": "laje",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     188,
+     "Laje 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    5.4,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    5.5,
+    7.495
+   ],
+   "pos": [
+    1560,
+    624
+   ],
+   "idx": [
+    2184,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 3º Pav",
+     "EST-3º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    8.1,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    8.2,
+    7.495
+   ],
+   "pos": [
+    3792,
+    624
+   ],
+   "idx": [
+    4416,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 4º Pav",
+     "EST-4º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    10.8,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    10.9,
+    7.495
+   ],
+   "pos": [
+    6024,
+    624
+   ],
+   "idx": [
+    6648,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 5º Pav",
+     "EST-5º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    13.5,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    13.6,
+    7.495
+   ],
+   "pos": [
+    8256,
+    624
+   ],
+   "idx": [
+    8880,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 6º Pav",
+     "EST-6º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    16.2,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    16.3,
+    7.495
+   ],
+   "pos": [
+    10488,
+    624
+   ],
+   "idx": [
+    11112,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 7º Pav",
+     "EST-7º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    18.9,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    19.0,
+    7.495
+   ],
+   "pos": [
+    12720,
+    624
+   ],
+   "idx": [
+    13344,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 8º Pav",
+     "EST-8º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    21.6,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    21.700000000000003,
+    7.495
+   ],
+   "pos": [
+    14952,
+    624
+   ],
+   "idx": [
+    15576,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 9º Pav",
+     "EST-9º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    24.3,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    24.400000000000002,
+    7.495
+   ],
+   "pos": [
+    17184,
+    624
+   ],
+   "idx": [
+    17808,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 10º Pav",
+     "EST-10º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    27.0,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    27.1,
+    7.495
+   ],
+   "pos": [
+    19416,
+    624
+   ],
+   "idx": [
+    20040,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 11º Pav",
+     "EST-11º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    29.7,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    29.8,
+    7.495
+   ],
+   "pos": [
+    21648,
+    624
+   ],
+   "idx": [
+    22272,
+    1608,
+    "Uint16"
+   ],
+   "nVert": 104,
+   "nTri": 268,
+   "categoria": "laje",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     268,
+     "Laje 12º Pav",
+     "EST-12º Pav-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "laje|Cobertura",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    32.4,
+    -7.495000000000251
+   ],
+   "max": [
+    8.285000206240365,
+    32.5,
+    7.495
+   ],
+   "pos": [
+    23880,
+    696
+   ],
+   "idx": [
+    24576,
+    1824,
+    "Uint16"
+   ],
+   "nVert": 116,
+   "nTri": 304,
+   "categoria": "laje",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#b9b6b0",
+   "elementos": [
+    [
+     0,
+     304,
+     "Laje Cobertura",
+     "EST-Cobertura-LAJE"
+    ]
+   ]
+  },
+  {
+   "id": "parede|Térreo",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    0.1,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    2.7,
+    7.495
+   ],
+   "pos": [
+    26400,
+    6900
+   ],
+   "idx": [
+    33300,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     20,
+     "Parede Térreo",
+     "EST-Térreo-PAR000"
+    ],
+    [
+     20,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR001"
+    ],
+    [
+     64,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR002"
+    ],
+    [
+     108,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR003"
+    ],
+    [
+     136,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede Térreo",
+     "EST-Térreo-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede Térreo",
+     "EST-Térreo-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede Térreo",
+     "EST-Térreo-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede Térreo",
+     "EST-Térreo-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede Térreo",
+     "EST-Térreo-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede Térreo",
+     "EST-Térreo-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede Térreo",
+     "EST-Térreo-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede Térreo",
+     "EST-Térreo-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede Térreo",
+     "EST-Térreo-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede Térreo",
+     "EST-Térreo-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede Térreo",
+     "EST-Térreo-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede Térreo",
+     "EST-Térreo-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-Térreo-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-Térreo-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-Térreo-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-Térreo-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-Térreo-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-Térreo-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-Térreo-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-Térreo-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-Térreo-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-Térreo-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-Térreo-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-Térreo-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-Térreo-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-Térreo-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-Térreo-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-Térreo-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-Térreo-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-Térreo-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-Térreo-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-Térreo-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Peitoril J07",
+     "EST-Térreo-PEI20"
+    ],
+    [
+     1536,
+     12,
+     "Verga J07",
+     "EST-Térreo-VER20"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER21"
+    ],
+    [
+     1560,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER22"
+    ],
+    [
+     1572,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J01",
+     "EST-Térreo-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J01",
+     "EST-Térreo-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J05",
+     "EST-Térreo-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J05",
+     "EST-Térreo-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J04",
+     "EST-Térreo-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J04",
+     "EST-Térreo-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Peitoril J06",
+     "EST-Térreo-PEI27"
+    ],
+    [
+     1668,
+     12,
+     "Verga J06",
+     "EST-Térreo-VER27"
+    ],
+    [
+     1680,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER28"
+    ],
+    [
+     1692,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-Térreo-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-Térreo-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Peitoril J02",
+     "EST-Térreo-PEI31"
+    ],
+    [
+     1740,
+     12,
+     "Verga J02",
+     "EST-Térreo-VER31"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER32"
+    ],
+    [
+     1764,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER33"
+    ],
+    [
+     1776,
+     12,
+     "Verga PM80",
+     "EST-Térreo-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J01",
+     "EST-Térreo-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J01",
+     "EST-Térreo-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J05",
+     "EST-Térreo-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J05",
+     "EST-Térreo-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J04",
+     "EST-Térreo-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J04",
+     "EST-Térreo-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Peitoril J06",
+     "EST-Térreo-PEI38"
+    ],
+    [
+     1872,
+     12,
+     "Verga J06",
+     "EST-Térreo-VER38"
+    ],
+    [
+     1884,
+     12,
+     "Verga PA01",
+     "EST-Térreo-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J03",
+     "EST-Térreo-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J03",
+     "EST-Térreo-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|2º Pav (Tipo)",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    2.8000000000000003,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    5.4,
+    7.495
+   ],
+   "pos": [
+    44820,
+    6900
+   ],
+   "idx": [
+    51720,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 2º Pav (Tipo)",
+     "EST-2º Pav (Tipo)-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-2º Pav (Tipo)-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-2º Pav (Tipo)-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-2º Pav (Tipo)-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-2º Pav (Tipo)-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-2º Pav (Tipo)-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-2º Pav (Tipo)-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-2º Pav (Tipo)-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-2º Pav (Tipo)-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-2º Pav (Tipo)-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-2º Pav (Tipo)-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-2º Pav (Tipo)-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-2º Pav (Tipo)-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-2º Pav (Tipo)-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-2º Pav (Tipo)-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-2º Pav (Tipo)-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-2º Pav (Tipo)-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-2º Pav (Tipo)-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-2º Pav (Tipo)-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-2º Pav (Tipo)-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-2º Pav (Tipo)-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-2º Pav (Tipo)-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-2º Pav (Tipo)-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-2º Pav (Tipo)-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-2º Pav (Tipo)-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-2º Pav (Tipo)-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-2º Pav (Tipo)-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-2º Pav (Tipo)-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-2º Pav (Tipo)-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-2º Pav (Tipo)-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-2º Pav (Tipo)-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-2º Pav (Tipo)-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-2º Pav (Tipo)-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-2º Pav (Tipo)-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-2º Pav (Tipo)-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-2º Pav (Tipo)-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-2º Pav (Tipo)-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-2º Pav (Tipo)-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-2º Pav (Tipo)-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-2º Pav (Tipo)-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-2º Pav (Tipo)-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-2º Pav (Tipo)-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-2º Pav (Tipo)-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-2º Pav (Tipo)-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-2º Pav (Tipo)-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-2º Pav (Tipo)-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-2º Pav (Tipo)-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|3º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    5.5,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    8.1,
+    7.495
+   ],
+   "pos": [
+    63240,
+    6900
+   ],
+   "idx": [
+    70140,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 3º Pav",
+     "EST-3º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-3º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-3º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-3º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-3º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-3º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-3º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-3º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-3º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-3º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-3º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-3º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-3º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-3º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-3º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-3º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-3º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-3º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-3º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-3º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-3º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-3º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-3º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-3º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-3º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-3º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-3º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-3º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-3º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-3º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-3º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-3º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-3º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-3º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-3º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-3º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-3º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-3º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-3º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-3º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-3º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-3º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-3º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-3º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-3º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-3º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-3º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|4º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    8.2,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    10.8,
+    7.495
+   ],
+   "pos": [
+    81660,
+    6900
+   ],
+   "idx": [
+    88560,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 4º Pav",
+     "EST-4º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-4º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-4º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-4º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-4º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-4º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-4º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-4º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-4º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-4º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-4º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-4º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-4º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-4º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-4º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-4º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-4º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-4º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-4º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-4º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-4º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-4º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-4º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-4º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-4º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-4º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-4º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-4º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-4º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-4º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-4º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-4º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-4º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-4º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-4º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-4º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-4º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-4º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-4º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-4º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-4º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-4º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-4º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-4º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-4º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-4º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-4º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|5º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    10.9,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    13.5,
+    7.495
+   ],
+   "pos": [
+    100080,
+    6900
+   ],
+   "idx": [
+    106980,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 5º Pav",
+     "EST-5º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-5º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-5º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-5º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-5º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-5º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-5º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-5º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-5º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-5º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-5º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-5º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-5º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-5º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-5º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-5º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-5º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-5º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-5º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-5º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-5º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-5º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-5º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-5º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-5º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-5º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-5º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-5º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-5º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-5º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-5º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-5º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-5º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-5º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-5º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-5º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-5º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-5º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-5º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-5º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-5º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-5º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-5º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-5º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-5º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-5º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-5º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|6º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    13.6,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    16.2,
+    7.495
+   ],
+   "pos": [
+    118500,
+    6900
+   ],
+   "idx": [
+    125400,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 6º Pav",
+     "EST-6º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-6º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-6º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-6º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-6º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-6º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-6º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-6º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-6º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-6º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-6º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-6º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-6º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-6º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-6º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-6º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-6º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-6º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-6º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-6º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-6º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-6º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-6º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-6º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-6º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-6º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-6º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-6º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-6º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-6º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-6º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-6º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-6º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-6º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-6º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-6º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-6º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-6º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-6º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-6º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-6º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-6º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-6º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-6º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-6º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-6º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-6º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|7º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    16.3,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    18.9,
+    7.495
+   ],
+   "pos": [
+    136920,
+    6900
+   ],
+   "idx": [
+    143820,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 7º Pav",
+     "EST-7º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-7º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-7º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-7º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-7º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-7º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-7º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-7º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-7º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-7º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-7º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-7º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-7º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-7º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-7º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-7º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-7º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-7º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-7º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-7º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-7º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-7º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-7º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-7º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-7º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-7º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-7º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-7º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-7º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-7º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-7º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-7º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-7º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-7º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-7º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-7º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-7º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-7º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-7º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-7º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-7º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-7º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-7º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-7º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-7º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-7º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-7º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|8º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    19.0,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    21.6,
+    7.495
+   ],
+   "pos": [
+    155340,
+    6900
+   ],
+   "idx": [
+    162240,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 8º Pav",
+     "EST-8º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-8º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-8º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-8º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-8º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-8º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-8º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-8º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-8º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-8º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-8º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-8º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-8º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-8º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-8º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-8º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-8º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-8º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-8º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-8º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-8º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-8º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-8º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-8º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-8º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-8º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-8º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-8º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-8º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-8º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-8º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-8º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-8º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-8º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-8º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-8º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-8º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-8º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-8º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-8º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-8º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-8º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-8º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-8º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-8º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-8º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-8º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|9º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    21.700000000000003,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    24.3,
+    7.495
+   ],
+   "pos": [
+    173760,
+    6900
+   ],
+   "idx": [
+    180660,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 9º Pav",
+     "EST-9º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-9º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-9º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-9º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-9º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-9º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-9º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-9º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-9º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-9º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-9º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-9º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-9º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-9º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-9º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-9º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-9º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-9º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-9º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-9º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-9º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-9º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-9º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-9º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-9º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-9º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-9º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-9º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-9º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-9º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-9º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-9º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-9º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-9º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-9º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-9º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-9º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-9º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-9º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-9º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-9º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-9º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-9º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-9º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-9º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-9º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-9º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|10º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    24.400000000000002,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    27.0,
+    7.495
+   ],
+   "pos": [
+    192180,
+    6900
+   ],
+   "idx": [
+    199080,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 10º Pav",
+     "EST-10º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-10º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-10º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-10º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-10º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-10º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-10º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-10º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-10º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-10º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-10º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-10º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-10º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-10º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-10º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-10º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-10º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-10º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-10º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-10º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-10º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-10º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-10º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-10º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-10º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-10º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-10º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-10º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-10º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-10º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-10º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-10º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-10º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-10º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-10º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-10º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-10º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-10º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-10º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-10º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-10º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-10º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-10º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-10º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-10º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-10º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-10º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|11º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    27.1,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    29.7,
+    7.495
+   ],
+   "pos": [
+    210600,
+    6900
+   ],
+   "idx": [
+    217500,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR000"
+    ],
+    [
+     44,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR001"
+    ],
+    [
+     72,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR002"
+    ],
+    [
+     84,
+     20,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR003"
+    ],
+    [
+     104,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 11º Pav",
+     "EST-11º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-11º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-11º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-11º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-11º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-11º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-11º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-11º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-11º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-11º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-11º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-11º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-11º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-11º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-11º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-11º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-11º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-11º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-11º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-11º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-11º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-11º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-11º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-11º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-11º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-11º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-11º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-11º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-11º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-11º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-11º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-11º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-11º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-11º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-11º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-11º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-11º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-11º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-11º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-11º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-11º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-11º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-11º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-11º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-11º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-11º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-11º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|12º Pav",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    29.8,
+    -7.495000000000255
+   ],
+   "max": [
+    8.285000206240365,
+    32.4,
+    7.495
+   ],
+   "pos": [
+    229020,
+    6900
+   ],
+   "idx": [
+    235920,
+    11520,
+    "Uint16"
+   ],
+   "nVert": 1150,
+   "nTri": 1920,
+   "categoria": "parede",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     20,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR000"
+    ],
+    [
+     20,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR001"
+    ],
+    [
+     64,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR002"
+    ],
+    [
+     108,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR003"
+    ],
+    [
+     136,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR004"
+    ],
+    [
+     148,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR005"
+    ],
+    [
+     176,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR006"
+    ],
+    [
+     188,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR007"
+    ],
+    [
+     232,
+     20,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR008"
+    ],
+    [
+     252,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR009"
+    ],
+    [
+     296,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR010"
+    ],
+    [
+     340,
+     52,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR011"
+    ],
+    [
+     392,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR012"
+    ],
+    [
+     420,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR013"
+    ],
+    [
+     432,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR014"
+    ],
+    [
+     476,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR015"
+    ],
+    [
+     488,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR016"
+    ],
+    [
+     500,
+     24,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR017"
+    ],
+    [
+     524,
+     76,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR018"
+    ],
+    [
+     600,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR019"
+    ],
+    [
+     612,
+     36,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR020"
+    ],
+    [
+     648,
+     60,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR021"
+    ],
+    [
+     708,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR022"
+    ],
+    [
+     720,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR023"
+    ],
+    [
+     732,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR024"
+    ],
+    [
+     744,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR025"
+    ],
+    [
+     772,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR026"
+    ],
+    [
+     784,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR027"
+    ],
+    [
+     828,
+     52,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR028"
+    ],
+    [
+     880,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR029"
+    ],
+    [
+     892,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR030"
+    ],
+    [
+     920,
+     12,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR031"
+    ],
+    [
+     932,
+     28,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR032"
+    ],
+    [
+     960,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR033"
+    ],
+    [
+     1004,
+     20,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR034"
+    ],
+    [
+     1024,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR035"
+    ],
+    [
+     1068,
+     20,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR036"
+    ],
+    [
+     1088,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR037"
+    ],
+    [
+     1132,
+     44,
+     "Parede 12º Pav",
+     "EST-12º Pav-PAR038"
+    ],
+    [
+     1176,
+     12,
+     "Verga PA02",
+     "EST-12º Pav-VER00"
+    ],
+    [
+     1188,
+     12,
+     "Verga PV132",
+     "EST-12º Pav-VER01"
+    ],
+    [
+     1200,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER02"
+    ],
+    [
+     1212,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER03"
+    ],
+    [
+     1224,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER04"
+    ],
+    [
+     1236,
+     12,
+     "Peitoril J01",
+     "EST-12º Pav-PEI05"
+    ],
+    [
+     1248,
+     12,
+     "Verga J01",
+     "EST-12º Pav-VER05"
+    ],
+    [
+     1260,
+     12,
+     "Peitoril J05",
+     "EST-12º Pav-PEI06"
+    ],
+    [
+     1272,
+     12,
+     "Verga J05",
+     "EST-12º Pav-VER06"
+    ],
+    [
+     1284,
+     12,
+     "Peitoril J04",
+     "EST-12º Pav-PEI07"
+    ],
+    [
+     1296,
+     12,
+     "Verga J04",
+     "EST-12º Pav-VER07"
+    ],
+    [
+     1308,
+     12,
+     "Peitoril J06",
+     "EST-12º Pav-PEI08"
+    ],
+    [
+     1320,
+     12,
+     "Verga J06",
+     "EST-12º Pav-VER08"
+    ],
+    [
+     1332,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER09"
+    ],
+    [
+     1344,
+     12,
+     "Peitoril J03",
+     "EST-12º Pav-PEI10"
+    ],
+    [
+     1356,
+     12,
+     "Verga J03",
+     "EST-12º Pav-VER10"
+    ],
+    [
+     1368,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER11"
+    ],
+    [
+     1380,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER12"
+    ],
+    [
+     1392,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER13"
+    ],
+    [
+     1404,
+     12,
+     "Peitoril J01",
+     "EST-12º Pav-PEI14"
+    ],
+    [
+     1416,
+     12,
+     "Verga J01",
+     "EST-12º Pav-VER14"
+    ],
+    [
+     1428,
+     12,
+     "Peitoril J05",
+     "EST-12º Pav-PEI15"
+    ],
+    [
+     1440,
+     12,
+     "Verga J05",
+     "EST-12º Pav-VER15"
+    ],
+    [
+     1452,
+     12,
+     "Peitoril J04",
+     "EST-12º Pav-PEI16"
+    ],
+    [
+     1464,
+     12,
+     "Verga J04",
+     "EST-12º Pav-VER16"
+    ],
+    [
+     1476,
+     12,
+     "Peitoril J06",
+     "EST-12º Pav-PEI17"
+    ],
+    [
+     1488,
+     12,
+     "Verga J06",
+     "EST-12º Pav-VER17"
+    ],
+    [
+     1500,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER18"
+    ],
+    [
+     1512,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER19"
+    ],
+    [
+     1524,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER20"
+    ],
+    [
+     1536,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER21"
+    ],
+    [
+     1548,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER22"
+    ],
+    [
+     1560,
+     12,
+     "Peitoril J01",
+     "EST-12º Pav-PEI23"
+    ],
+    [
+     1572,
+     12,
+     "Verga J01",
+     "EST-12º Pav-VER23"
+    ],
+    [
+     1584,
+     12,
+     "Peitoril J05",
+     "EST-12º Pav-PEI24"
+    ],
+    [
+     1596,
+     12,
+     "Verga J05",
+     "EST-12º Pav-VER24"
+    ],
+    [
+     1608,
+     12,
+     "Peitoril J04",
+     "EST-12º Pav-PEI25"
+    ],
+    [
+     1620,
+     12,
+     "Verga J04",
+     "EST-12º Pav-VER25"
+    ],
+    [
+     1632,
+     12,
+     "Peitoril J06",
+     "EST-12º Pav-PEI26"
+    ],
+    [
+     1644,
+     12,
+     "Verga J06",
+     "EST-12º Pav-VER26"
+    ],
+    [
+     1656,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER27"
+    ],
+    [
+     1668,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER28"
+    ],
+    [
+     1680,
+     12,
+     "Peitoril J02",
+     "EST-12º Pav-PEI29"
+    ],
+    [
+     1692,
+     12,
+     "Verga J02",
+     "EST-12º Pav-VER29"
+    ],
+    [
+     1704,
+     12,
+     "Peitoril J02",
+     "EST-12º Pav-PEI30"
+    ],
+    [
+     1716,
+     12,
+     "Verga J02",
+     "EST-12º Pav-VER30"
+    ],
+    [
+     1728,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER31"
+    ],
+    [
+     1740,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER32"
+    ],
+    [
+     1752,
+     12,
+     "Verga PM80",
+     "EST-12º Pav-VER33"
+    ],
+    [
+     1764,
+     12,
+     "Peitoril J01",
+     "EST-12º Pav-PEI34"
+    ],
+    [
+     1776,
+     12,
+     "Verga J01",
+     "EST-12º Pav-VER34"
+    ],
+    [
+     1788,
+     12,
+     "Peitoril J05",
+     "EST-12º Pav-PEI35"
+    ],
+    [
+     1800,
+     12,
+     "Verga J05",
+     "EST-12º Pav-VER35"
+    ],
+    [
+     1812,
+     12,
+     "Peitoril J04",
+     "EST-12º Pav-PEI36"
+    ],
+    [
+     1824,
+     12,
+     "Verga J04",
+     "EST-12º Pav-VER36"
+    ],
+    [
+     1836,
+     12,
+     "Peitoril J06",
+     "EST-12º Pav-PEI37"
+    ],
+    [
+     1848,
+     12,
+     "Verga J06",
+     "EST-12º Pav-VER37"
+    ],
+    [
+     1860,
+     12,
+     "Verga PA01",
+     "EST-12º Pav-VER38"
+    ],
+    [
+     1872,
+     12,
+     "Peitoril J03",
+     "EST-12º Pav-PEI39"
+    ],
+    [
+     1884,
+     12,
+     "Verga J03",
+     "EST-12º Pav-VER39"
+    ],
+    [
+     1896,
+     12,
+     "Peitoril J08",
+     "EST-12º Pav-PEI40"
+    ],
+    [
+     1908,
+     12,
+     "Verga J08",
+     "EST-12º Pav-VER40"
+    ]
+   ]
+  },
+  {
+   "id": "parede|Cobertura",
+   "tipo": "malha",
+   "min": [
+    -8.285,
+    32.5,
+    -7.495000000000254
+   ],
+   "max": [
+    8.285000206240365,
+    33.5,
+    7.495
+   ],
+   "pos": [
+    247440,
+    1128
+   ],
+   "idx": [
+    248568,
+    2160,
+    "Uint16"
+   ],
+   "nVert": 188,
+   "nTri": 360,
+   "categoria": "parede",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "cor": "#e8e4dc",
+   "elementos": [
+    [
+     0,
+     28,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR000"
+    ],
+    [
+     28,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR001"
+    ],
+    [
+     40,
+     28,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR002"
+    ],
+    [
+     68,
+     28,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR003"
+    ],
+    [
+     96,
+     44,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR004"
+    ],
+    [
+     140,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR005"
+    ],
+    [
+     152,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR006"
+    ],
+    [
+     164,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR007"
+    ],
+    [
+     176,
+     28,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR008"
+    ],
+    [
+     204,
+     28,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR009"
+    ],
+    [
+     232,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR010"
+    ],
+    [
+     244,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR011"
+    ],
+    [
+     256,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR012"
+    ],
+    [
+     268,
+     80,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR013"
+    ],
+    [
+     348,
+     12,
+     "Parede Cobertura",
+     "EST-Cobertura-PAR014"
+    ]
+   ]
+  }
+ ],
+ "pavimentos": [
+  {
+   "nome": "Térreo",
+   "elevacao": 0.1
+  },
+  {
+   "nome": "2º Pav (Tipo)",
+   "elevacao": 2.8
+  },
+  {
+   "nome": "3º Pav",
+   "elevacao": 5.5
+  },
+  {
+   "nome": "4º Pav",
+   "elevacao": 8.2
+  },
+  {
+   "nome": "5º Pav",
+   "elevacao": 10.9
+  },
+  {
+   "nome": "6º Pav",
+   "elevacao": 13.6
+  },
+  {
+   "nome": "7º Pav",
+   "elevacao": 16.3
+  },
+  {
+   "nome": "8º Pav",
+   "elevacao": 19.0
+  },
+  {
+   "nome": "9º Pav",
+   "elevacao": 21.7
+  },
+  {
+   "nome": "10º Pav",
+   "elevacao": 24.4
+  },
+  {
+   "nome": "11º Pav",
+   "elevacao": 27.1
+  },
+  {
+   "nome": "12º Pav",
+   "elevacao": 29.8
+  },
+  {
+   "nome": "Cobertura",
+   "elevacao": 32.5
+  }
+ ],
+ "fonte": "CAR_EST_EX_2PAV_V03_P05.dwg, CAR_EST_EX_3PAV_V03_P06.dwg, CAR_EST_EX_COBE_V03_P07.dwg, CAR_EST_EX_PLAT_V03_P08.dwg, vão da fôrma + altura da esquadria"
+}

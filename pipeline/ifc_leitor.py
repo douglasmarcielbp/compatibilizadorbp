@@ -63,6 +63,8 @@ class Elemento:
     sistema: str = ""
     material: str = ""
     diametro_mm: int | None = None
+    tipo: str = ""  # nome do tipo (ex.: "ESG_Tubo Série Normal")
+    prisma: tuple | None = None  # (polígono shapely em planta, z0, z1) para sólidos extrudados (paredes/lajes do DWG)
     eixo: np.ndarray | None = None  # (2,3)
     props: dict = field(default_factory=dict)
 
@@ -134,6 +136,67 @@ def _sistema(ent, nome: str, props: dict) -> str:
     return ""
 
 
+def _nome_tipo(ent, nome: str) -> str:
+    """Nome do tipo: IfcRelDefinesByType, ou o meio de "Família:Tipo:id" (Revit)."""
+    try:
+        import ifcopenshell.util.element as ue
+        t = ue.get_type(ent)
+        if t is not None and t.Name:
+            return t.Name.split(":")[-1]
+    except Exception:  # noqa: BLE001
+        pass
+    partes = (nome or "").split(":")
+    return partes[1] if len(partes) >= 3 else (getattr(ent, "ObjectType", "") or "")
+
+
+def simplificar(el: "Elemento", alvo: int) -> None:
+    """Reduz a malha (pyfqmr) mantendo a forma real da peça: conexões, registros e louças."""
+    if len(el.faces) <= alvo:
+        return
+    try:
+        import pyfqmr
+    except ImportError:
+        return
+    s = pyfqmr.Simplify()
+    s.setMesh(el.verts, el.faces)
+    s.simplify_mesh(target_count=alvo, aggressiveness=7, preserve_border=False, verbose=False)
+    v, f, _ = s.getMesh()
+    if len(f):
+        el.verts, el.faces = np.asarray(v, float), np.asarray(f, np.int64)
+
+
+ALVO_TRIANGULOS = {"conexão": 24, "registro": 40, "louças": 160, "caixa": 60, "ponto": 24, "quadro": 24,
+                   "hidrômetro": 60, "outros": 80, "equipamento": 120}
+
+
+def ler_ifc_cache(caminho, disciplina: str, pavimentos: list[dict], cache_dir=None, **kw) -> list["Elemento"]:
+    """ler_ifc com cache em disco (pickle) e malhas das peças simplificadas.
+
+    IFC grandes (o de hidro tem 235 MB) levam minutos; o cache usa tamanho, data e o início do arquivo.
+    """
+    import hashlib
+    import pickle
+    from pathlib import Path
+    caminho = Path(caminho)
+    chave = None
+    if cache_dir:
+        st = caminho.stat()
+        with open(caminho, "rb") as f:
+            cab = f.read(1 << 20)
+        base = f"{caminho.name}|{st.st_size}|{int(st.st_mtime)}|{disciplina}|{len(pavimentos)}|v2".encode()
+        chave = Path(cache_dir) / f"{caminho.stem[:40]}.{hashlib.sha1(base + cab).hexdigest()[:12]}.pkl"
+        if chave.exists():
+            return pickle.loads(chave.read_bytes())
+    els = ler_ifc(caminho, disciplina, pavimentos, **kw)
+    for el in els:
+        if el.eixo is None:
+            simplificar(el, ALVO_TRIANGULOS.get(el.categoria, 80))
+    if chave:
+        chave.parent.mkdir(parents=True, exist_ok=True)
+        chave.write_bytes(pickle.dumps(els))
+    return els
+
+
 def eixo_principal(verts: np.ndarray) -> tuple[np.ndarray, float]:
     """Eixo do segmento por PCA: retorna ((2,3) extremos, raio estimado)."""
     c = verts.mean(axis=0)
@@ -196,12 +259,13 @@ def ler_ifc(caminho, disciplina: str, pavimentos: list[dict], cota_base: float =
             nome = ent.Name or ""
             props = _props(ent)
             el = Elemento(guid=ent.GlobalId, classe=classe, nome=nome, categoria=cat,
-                          verts=verts, faces=faces, props=props, material=_material(ent))
+                          verts=verts, faces=faces, props=props, material=_material(ent),
+                          tipo=_nome_tipo(ent, nome))
             el.pavimento = pavimento_por_cota(el.zmin - cota_base, pavimentos)
             if cat in SEGMENTOS:
                 el.eixo, raio = eixo_principal(verts)
                 el.diametro_mm = _diametro(cat, props, raio, disciplina)
-            if disciplina == "hidrossanitaria":
+            if disciplina != "eletrica":
                 el.sistema = _sistema(ent, nome, props)
             elementos.append(el)
         if not it.next():
@@ -218,14 +282,15 @@ def classificar_eletrica(el: Elemento) -> str:
         return "eletrocalha"
     if "PEAD" in t:
         return "pead"
-    if el.categoria == "ponto":
-        if "20A" in t.replace(" ", ""):
+    if el.categoria in ("ponto", "outros", "louças"):
+        tt = t.replace(" ", "")
+        if "20A" in tt:
             return "tomada 20A"
         if "TOMADA" in t:
             return "tomada"
-        if "DADOS" in t or "RJ45" in t or "TEL" in t:
+        if "DADOS" in t or "RJ45" in tt or "TEL" in t or "INTERFONE" in t:
             return "dados"
-        if "INTERR" in t or "COMANDO" in t:
+        if "INTERR" in t or "COMANDO" in t or "TECLA" in t or "CAMPAINHA" in t or "SIMPLES" in t:
             return "comando"
         return "força"
     return el.categoria

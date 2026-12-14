@@ -1,20 +1,29 @@
 {
  "empreendimento": "QD24 Querência",
- "exemplo": true,
+ "exemplo": false,
  "disciplinas": {
-  "arquitetura": 157,
-  "hidrossanitaria": 58,
-  "eletrica": 89
+  "estrutura": 1239,
+  "arquitetura": 696,
+  "hidrossanitaria": 12677,
+  "eletrica": 14318,
+  "climatizacao": 1056,
+  "glp": 1602
  },
- "gerado_em": "2026-12-14 13:57",
- "apontamentos": 110,
+ "gerado_em": "2026-12-14 15:44",
+ "deteccoes": 2783,
+ "apontamentos": 296,
  "por_regra": {
-  "furo_parede": 11,
-  "embutido_parede": 22,
-  "furo_laje": 26,
+  "parede_arq_x_est": 1,
+  "vao_diferente": 6,
+  "embutido_parede": 41,
+  "furo_parede": 10,
+  "furo_laje": 76,
+  "embutido_laje": 6,
   "folga_prumadas": 1,
-  "cruzamento_laje": 11,
-  "ele_x_hid": 33,
-  "cota_terraplanagem": 6
+  "cruzamento_laje": 36,
+  "ele_x_hid": 110,
+  "glp_x_ele": 6,
+  "glp_x_hid": 2,
+  "cli_x_ele": 1
  }
 }

@@ -10,7 +10,7 @@ O processamento é código comum (leitura de arquivos, geometria e regras), sem 
 
 | Pasta | O que tem |
 |---|---|
-| `pipeline/` | Scripts Python: leitura de IFC (ifcopenshell), DXF (ezdxf) e PDF (PyMuPDF), coordenadas, regras de compatibilização, apontamentos, quantitativos (openpyxl) e formato binário leve para o navegador. |
+| `pipeline/` | Scripts Python: leitura de IFC (ifcopenshell), DWG (LibreDWG `dwgread`), DXF (ezdxf) e PDF (PyMuPDF), coordenadas, regras de compatibilização, apontamentos, quantitativos (openpyxl) e formato binário leve para o navegador. |
 | `viewer/index.html` | Visualizador 3D (three.js r147 UMD, OrbitControls, sem build), uma aba por disciplina. |
 | `app/` | API FastAPI do sistema completo (`uvicorn app.main:app`). |
 | `web/` | Interface do sistema: Painel, Arquivos, Modelo 3D, Apontamentos, Quantitativos, Documentos, Configurações. |
@@ -28,8 +28,10 @@ pip install -r requirements.txt
 # 1) pipeline com os dados de EXEMPLO (gera IFC/DXF sintéticos do bloco tipo e processa)
 python -m pipeline.processar qd24 --exemplo
 
-# 2) pipeline com os arquivos reais (caminhos em projetos/qd24/config.json -> "arquivos")
-python -m pipeline.processar qd24
+# 2) pipeline com os arquivos reais (caminhos em projetos/qd24/config.json: "arquivos", "estrutura", "arquitetura_pdf")
+#    precisa do dwgread (LibreDWG 0.13) no PATH ou em LIBREDWG_DWGREAD; IFC grandes ficam em cache (projetos/qd24/cache/)
+python -m pipeline.processar qd24                    # grava em projetos/qd24/saida (vai para a demo pública)
+python -m pipeline.processar qd24 --saida /tmp/real  # grava fora do repositório
 
 # 3) só o visualizador
 python -m http.server 8765
@@ -45,8 +47,8 @@ pip install pytest httpx && python -m pytest -q
 
 ## Coordenadas
 
-- UTM SIRGAS (E, N) e cota real (≈ 1160 m). Cada torre tem ponto de inserção, ângulo (131° ou 311°) e cotas de piso da arquitetura e da terraplanagem em `predios.json`.
-- O modelo de arquitetura é um bloco tipo repetido nas 7 posições.
+- UTM SIRGAS 2000 fuso 22S (E, N) e cota real. As 7 torres de `predios.json` saem do bloco "BLOCO 12 PAV GO" do DWG de pavimentação (`PRJ_PAV_EXE_ROYAL-CARIBE`, confere com o de drenagem): o ponto de inserção é a **origem do IFC** (`"referencia": "origem_ifc"`), o ângulo é 131,02° ou 311,02° e a cota de piso do térreo vem da camada NUMERAÇÃO BLOCOS (1162,40 a 1165,20). A cota de terraplanagem dos platôs ainda não foi preenchida.
+- O bloco tipo (estrutura, arquitetura e instalações) é repetido nas 7 posições.
 - IFC → cena: ponto (x, y, z) vai para (x − cx, z, −(y − cy)), com centro local `cI = (−1,1229; 0,2713)`.
 - Matriz do ifcopenshell é column-major: `reshape(4,4).T` (`pipeline/coordenadas.py`).
 - Pavimentos: Térreo 0,10; Tipo 2,80; do 3º ao 12º somando 2,70; cobertura 32,50. O pavimento de cada elemento é atribuído **pela cota**, não pelo nível do IFC (o modelo elétrico vem deslocado em um nível).
@@ -61,7 +63,11 @@ pip install pytest httpx && python -m pytest -q
 | `cruzamento_laje` | Eletrodutos se cruzando dentro da laje. |
 | `folga_prumadas` | Prumadas verticais com folga abaixo da mínima. |
 | `cota_terraplanagem` | Diferença entre piso da arquitetura e terraplanagem, por bloco e por equipamento de lazer. |
-| `vao_diferente` / `vao_sem_esquadria` | Vãos da estrutura contra esquadrias do IFC (pronto, aguardando os DWG de fôrma). |
+| `vao_diferente` / `esquadria_sem_vao` | Vão da planta de fôrma × esquadria da planta de arquitetura (largura nominal + folga: porta 4 a 10 cm, janela −1 a +4 cm). |
+| `parede_arq_x_est` | Trecho de parede que só existe na arquitetura ou só na fôrma. |
+| `glp_x_ele`, `glp_x_hid`, `cli_x_ele` | Folga entre GLP, elétrica, hidráulica e climatização (GLP: 5 cm da elétrica e 3 cm dos demais, a confirmar com a NBR 15526 e o projetista). |
+
+Detecções repetidas no mesmo ponto em planta (pavimento tipo, prumadas) viram um apontamento só, com a lista de pavimentos na descrição. Eletroduto embutido em parede e laje de concreto é o padrão do sistema construtivo: entra como indicador em metros no quantitativo, não como apontamento.
 
 Os tubos "NãoUsar" (duplicados do modelo) ficam fora das regras e dos quantitativos.
 Diâmetros: hidrossanitária Ø = √(4A/π)·1000/3,28084; elétrica Ø = √(4A/π)·1000; ambos arredondados ao comercial; PEAD 111 → 110.
@@ -77,7 +83,14 @@ Apontamentos são numerados (A001…), guardam situação e observação entre p
 
 Pronto: pipeline IFC (qualquer disciplina vira camada 3D), DXF de terraplanagem, PDF de implantação, regras acima, apontamentos, quantitativos com xlsx (coluna de fórmula para as 7 torres), visualizador com abas, seletor de pavimento, corte a 1,20 m com poché, medir distância e área, hover, lista de apontamentos que leva ao ponto, e sistema web completo com envio e classificação de arquivos e processamento em segundo plano.
 
-Aguardando os arquivos reais dos projetistas: estrutura (DWG P05–P33 de paredes e MF2186 de fundação, via LibreDWG/ezdxf), climatização (IFC e DWG CLI-01), sondagem SPT, pisos por ambiente, portas com giro real, passeio em primeira pessoa e drenagem. Os dados em `saida/` hoje são **de exemplo**, e as coordenadas de `predios.json` também.
+Com os arquivos reais do QD24 (dezembro/2026):
+
+- **Estrutura**: paredes das plantas de fôrma P05 (térreo), P06 (tipo, 2º ao 11º), P07 (12º) e P08 (platibanda), lidas como pares de linhas paralelas da camada FO-PAREDE (desenho em cm; o INSUNITS do arquivo diz metros, errado); lajes pelo contorno da LAJTIP P09 menos os vazios (FO-VAZIO). Alinhamento com o IFC conferido pelas prumadas de hidro passando nos shafts. Concreto medido × tabela da prancha CONV P03: paredes −7% (563,5 m³ por torre na tabela), lajes −4% (260,9 m³).
+- **Arquitetura**: sem IFC (só .rvt). Ambientes (nome e área) e esquadrias (código, largura, altura, peitoril) lidos da planta baixa em PDF (P02, 1:50) e encaixados nos vãos da fôrma; vergas e peitoris completam as paredes de concreto.
+- **Instalações**: IFC de hidrossanitária, elétrica, climatização e GLP.
+- Pendentes: cota de terraplanagem dos platôs, fundação (MF 2186: estacas e blocos), elevador acima da cobertura, dois DWG de infraestrutura que o LibreDWG não abre (pedir em DXF).
+
+Os dados em `projetos/qd24/saida/` (demo do GitHub Pages) são os do **projeto real** do QD24 (decisão do Douglas, dezembro/2026, mesmo com o repositório público). Para regenerar: `python -m pipeline.processar qd24` com os arquivos em `entrada/`.
 
 ## Regras de trabalho
 

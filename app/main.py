@@ -37,7 +37,7 @@ PASTA_EMP = DADOS / "projetos" / CODIGO
 if not (PASTA_EMP / "config.json").exists():
     origem = RAIZ / "projetos" / CODIGO
     PASTA_EMP.mkdir(parents=True, exist_ok=True)
-    for nome in ("config.json", "predios.json"):
+    for nome in ("config.json", "predios.json", "predios_exemplo.json"):
         if (origem / nome).exists():
             shutil.copy(origem / nome, PASTA_EMP / nome)
     if (origem / "saida").exists():
@@ -201,6 +201,7 @@ def remover_arquivo(nome: str):
 # ------------------------------------------------------------------ processamento em segundo plano
 
 MAPA_PIPELINE = {("ARQ", "IFC"): "arquitetura", ("HID", "IFC"): "hidrossanitaria", ("ELE", "IFC"): "eletrica",
+                 ("CLI", "IFC"): "climatizacao", ("GLP", "IFC"): "glp",
                  ("IMP", "DXF"): "terraplanagem", ("IMP", "PDF"): "implantacao_pdf"}
 
 
@@ -241,8 +242,10 @@ def _processar(exemplo: bool):
             if fmt == "IFC" and (disc, fmt) not in MAPA_PIPELINE:
                 registrar(f"IFC genérico: {a['nome']} → camada {disc}")
                 ifc_para_camada(emp, ENTRADA / a["nome"], disc)
-            elif fmt == "DWG":
-                registrar(f"DWG {a['nome']}: conversão via LibreDWG (dwgread) ainda não integrada; peça DXF ou IFC.")
+        usados = {Path(p["arquivo"]).name for p in emp.config.get("estrutura", {}).get("plantas", [])}
+        for a in s["arquivos"]:
+            if a["formato"] == "DWG" and a["nome"] not in usados:
+                registrar(f"DWG {a['nome']}: guardado; só as plantas de fôrma listadas em config.json (estrutura) entram no 3D.")
         s2 = sistema()
         s2["processamento"] = {"situacao": "concluído", "log": log[-200:], "fim": datetime.now().isoformat(timespec="seconds"),
                                "resumo": resumo}
