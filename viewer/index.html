@@ -383,7 +383,7 @@ function trocarAba(id) {
   if (id === "armacao" && estado.camadas.armacao) {
     const rel = estado.camadas.armacao.relatorio || [];
     const nao = [...new Set(rel.filter(r => r.situacao !== "ok").map(r => "PAR." + String(r.parede).padStart(2, "0")))];
-    aviso.innerHTML = `<div class="aviso">Telas Q113 e armaduras complementares das pranchas de armação das paredes, posicionadas pelas etiquetas PAR.NN das plantas de fôrma.${nao.length ? " Sem posição em algum pavimento: " + esc(nao.join(", ")) + "." : ""}</div>`;
+    aviso.innerHTML = `<div class="aviso">Paredes: telas Q113 e armaduras complementares das pranchas de armação, posicionadas pelas etiquetas PAR.NN das plantas de fôrma. Lajes: telas inferiores e superiores (com as abas em L) e reforços inferiores das pranchas de laje tipo e cobertura.${nao.length ? " Sem posição em algum pavimento: " + esc(nao.join(", ")) + "." : ""}</div>`;
   }
   if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${esc(estado.implantacao.aviso)}</div>`;
   vazio.style.display = semDados ? "grid" : "none";
