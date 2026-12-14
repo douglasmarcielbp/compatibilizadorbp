@@ -234,6 +234,30 @@
     "unidade": "m³",
     "por_torre": 251.72,
     "referencia": 260.9
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Tela soldada Q113 (área dos painéis)",
+    "unidade": "m²",
+    "por_torre": 6553.6
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Tela soldada Q113 (1,80 kg/m²)",
+    "unidade": "kg",
+    "por_torre": 11796.4
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø8 mm (linhas desenhadas nas vistas)",
+    "unidade": "m",
+    "por_torre": 5466.6
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø10 mm (linhas desenhadas nas vistas)",
+    "unidade": "m",
+    "por_torre": 261.6
    }
   ],
   "hidrossanitaria": [

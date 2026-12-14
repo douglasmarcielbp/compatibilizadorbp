@@ -70,6 +70,16 @@ class Pacote:
             "n": int(len(seg)), **meta,
         })
 
+    def adicionar_linhas(self, id_: str, segmentos: np.ndarray, **meta):
+        """Segmentos (N,2,3) em coordenadas de cena, desenhados como linhas (fios de tela)."""
+        seg = np.asarray(segmentos, dtype=float).reshape(-1, 3)
+        if len(seg) == 0:
+            return
+        q, mn, mx = quantizar(seg)
+        po, pl = self._add(q)
+        self.camadas.append({"id": id_, "tipo": "linhas", "min": mn, "max": mx, "pos": [po, pl],
+                             "n": int(len(seg) // 2), **meta})
+
     def gravar(self, pasta: Path, extra: dict | None = None) -> Path:
         pasta.mkdir(parents=True, exist_ok=True)
         dados = b"".join(self.buffers)
