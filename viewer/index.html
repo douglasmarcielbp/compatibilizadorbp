@@ -212,9 +212,9 @@ const estado = { aba:"arquitetura", pav:-1, corte:false, ferramenta:null, pavime
                  visiveisCat:{}, grupoCat:{}, alturaCorte:1.2, malhaReal:false, selecao:null, isolar:null, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
 const grupos = {}; // aba -> THREE.Group
 
-async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }
+async function json(url) { const r = await fetch(url, { cache:"no-cache" }); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }
 async function binario(url) {
-  const txt = (await (await fetch(url)).text()).trim();
+  const txt = (await (await fetch(url, { cache:"no-cache" })).text()).trim();
   const s = atob(txt); const b = new Uint8Array(s.length);
   for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
   return b.buffer;
@@ -676,10 +676,14 @@ function selecionarArmacao(ev) {
   ray.setFromCamera(mouse, camera);
   ray.params.Line.threshold = 0.05;
   const alvos = (grupos.armacao?.children || []).filter(m => m.visible);
-  const h = ray.intersectObjects(alvos, false).find(x => planoCorte.distanceToPoint(x.point) >= -1e-4);
+  const hits = ray.intersectObjects(alvos, false).filter(x => planoCorte.distanceToPoint(x.point) >= -1e-4);
+  // painéis e telas de laje são grandes e semitransparentes: cobrem as paredes de quase todo ângulo.
+  // Uma parede logo atrás (até 4 m do primeiro acerto) tem preferência; a laje só se não houver parede.
+  const h = hits.length ? (hits.find(x => x.object.userData.grupo === "Paredes" && x.distance - hits[0].distance < 4) || hits[0]) : null;
   if (!h) { if (!estado.isolar) { estado.selecao = null; mostrarSelecao(); } return; }
   const c = h.object.userData;
-  if (c.grupo === "Paredes" && c._ids) {
+  if (c.grupo === "Paredes" && !c._ids) estado.selecao = { tipo:"parede", pav:c.pav_idx, pids:null, rotulo:"Parede (dados sem índice: recarregue a página)" };
+  else if (c.grupo === "Paredes") {
     const i = h.object.isLineSegments ? Math.floor(h.index / 2) : h.object.isInstancedMesh ? h.instanceId : Math.floor(h.faceIndex / 2);
     const pid = c._ids[i];
     estado.selecao = { tipo:"parede", pav:c.pav_idx, pids:new Set([pid]), rotulo:(c.rotulos || [])[pid] || "Parede" };
