@@ -231,3 +231,86 @@ def test_grade_da_tela_de_laje():
     from pipeline import armacao as A
     g = A._grade(0, 0, 1.0, 0.5, 0.10)
     assert len(g) == 10 + 5
+
+
+def _itf_f(regra, ponto, tipos, familias, grav="média", el="x", disc=("Elétrica", "Hidrossanitária")):
+    i = _itf(regra, ponto, tipos=tipos, grav=grav, el=el, disc=disc)
+    i.familias = list(familias)
+    return i
+
+
+def test_tubo_e_conexao_no_mesmo_ponto_viram_um_apontamento():
+    itens = [
+        _itf_f("ele_x_hid", [0, 0, 3.0], ["ESG Ø100", "ELE Ø32"], ["esgoto", "eletroduto"], grav="alta", el="a"),
+        _itf_f("ele_x_hid", [0.1, 0.05, 2.95], ["ESG Ø75", "ELE Ø32"], ["esgoto", "eletroduto"], grav="média", el="b"),
+        _itf_f("ele_x_hid", [2.0, 0, 3.0], ["ESG Ø75", "ELE Ø32"], ["esgoto", "eletroduto"], el="c"),  # longe
+        _itf_f("ele_x_hid", [0.1, 0, 3.0], ["AF Ø25", "ELE Ø32"], ["água", "eletroduto"], el="d"),     # outra rede
+    ]
+    res = regras.agrupar_repetidos(itens, PAVS)
+    assert len(res) == 3
+    g = next(r for r in res if "a" in r.elementos)
+    assert set(g.elementos) == {"a", "b"} and g.gravidade == "alta" and "ESG Ø75" in g.descricao
+    assert g.juntados and g.juntados[0]["tipos"] == ["ESG Ø75", "ELE Ø32"]
+
+
+def test_apontamento_juntado_e_encerrado_com_referencia():
+    from pipeline import apontamentos as ap
+    v1 = [_itf("furo_laje", [0, 0, 2.75], tipos=["ESG Ø100", "laje"], el="a"),
+          _itf("furo_laje", [0.03, 0, 2.75], tipos=["ESG Ø50", "laje"], el="b")]
+    a1 = ap.montar(v1, (0.0, 0.0), None, [], pavimentos=PAVS)
+    assert len(a1) == 2
+    hs = ("Hidrossanitária", "Estrutura")
+    v2 = [_itf_f("furo_laje", [0, 0, 2.75], ["ESG Ø100", "laje"], ["esgoto", "laje"], el="a", disc=hs),
+          _itf_f("furo_laje", [0.03, 0, 2.75], ["ESG Ø50", "laje"], ["esgoto", "laje"], el="b", disc=hs)]
+    # tubos diferentes a 11 cm pedem furos separados: não junta
+    assert len(regras.juntar_mesmo_ponto([_itf_f("furo_laje", [0, 0, 2.75], ["ESG Ø100", "laje"], ["esgoto", "laje"], el="c", disc=hs),
+                                          _itf_f("furo_laje", [0.11, 0, 2.75], ["ESG Ø50", "laje"], ["esgoto", "laje"], el="d", disc=hs)])) == 2
+    v2 = regras.juntar_mesmo_ponto(v2)
+    assert len(v2) == 1
+    a2 = {a["id"]: a for a in ap.montar(v2, (0.0, 0.0), None, a1, pavimentos=PAVS)}
+    assert a2["A001"]["situacao"] == "aberto"
+    assert a2["A002"]["situacao"] == "resolvido" and a2["A002"]["juntado_em"] == "A001"
+    # processar de novo não duplica a nota
+    a3 = {a["id"]: a for a in ap.montar(v2, (0.0, 0.0), None, list(a2.values()), pavimentos=PAVS)}
+    assert a3["A002"]["observacao"] == a2["A002"]["observacao"] and len(a3) == 2
+
+
+def test_relacao_de_barras_pelas_legendas():
+    from pipeline import armacao as A
+    t = lambda s: {"texto": s}
+    rel = A._legendas_barras([t("4 N1 Ø10.0 C=265"), t("2x65 N10 Ø5.0 C=58"), t("164 N3 Ø6.3 C/10 C=88"),
+                              t("2 N3"), t("PAR.09 (1x)")])
+    assert rel == [(4, 1, 10.0, 2.65), (130, 10, 5.0, 0.58), (164, 3, 6.3, 0.88)]
+    assert A._rotulos_paineis([t("P1 - Q113 - 2.45x3.00")]) == [("Q113", 2.45, 3.0)]
+
+
+def test_conferencia_do_aco_com_a_tabela():
+    from pipeline import armacao as A
+    arm = {"relacao_m": {"Térreo": {8.0: 1000.0}, "2º Pav (Tipo)": {8.0: 1000.0}},
+           "paineis_m2": {"Térreo": {"Q113": 100.0}}, "tela_m2": {}, "relatorio": []}
+    tab = {"vergalhao_kg": {"8.0": 1000.0, "6.3": 50.0}, "telas": {"Q113": 10}, "tela_padrao_m": [2.45, 6.0]}
+    linhas = A.quantitativos(arm, tab, [{"pavimento": "Térreo", "nome": "Térreo", "kg": {"8.0": 500.0}}])
+    conf = {l["item"]: l for l in linhas if l["grupo"] == A.GRUPO_CONF_ACO}
+    assert conf["Paredes Ø8,0: tabela 1.000,0 kg (-21%)"]["por_torre"] == 790.0
+    assert conf["Paredes Ø6,3: tabela 50,0 kg (-100%)"]["por_torre"] == 0.0
+    assert any("Térreo Ø8,0" in k and "(-21%)" in k for k in conf)
+    assert any(l["item"].startswith("Tela soldada Q113") and l["unidade"] == "kg" and l["por_torre"] == 180.0 for l in linhas)
+
+
+def test_passagem_sobre_barra_e_furo_sem_reforco():
+    parede_tela = [((-0.0, y0, 0.0), (0.0, y0, 2.7)) for y0 in np.arange(-3, 3, 0.1)]
+    barra = [((0.0, 0.0, 0.5), (0.0, 0.0, 2.0), 8.0)]  # barra vertical em y = 0
+    sobre = _tubo([-1, 0.01, 1], [1, 0.01, 1], d=50, nome="sobre")
+    longe = _tubo([-1, 2.0, 1], [1, 2.0, 1], d=75, nome="longe")
+    fino = _tubo([-1, -2.0, 1], [1, -2.0, 1], d=25, nome="fino")
+    furos = [_itf("furo_parede", [0, p[1], 1], tipos=[f"T Ø{t.diametro_mm}", "parede"], el=t.guid)
+             for t, p in ((sobre, (0, 0.01)), (longe, (0, 2.0)), (fino, (0, -2.0)))]
+    for f, t in zip(furos, (sobre, longe, fino)):
+        f.valor = float(t.diametro_mm)
+    por_guid = {t.guid: t for t in (sobre, longe, fino)}
+    res = {r.elementos[0]: r for r in regras.passagens_x_armacao(furos, por_guid, barra, parede_tela, "parede", 50, 0.30)}
+    assert res["sobre"].regra == "furo_x_barra" and res["sobre"].gravidade == "alta"
+    assert res["longe"].regra == "furo_sem_reforco"
+    assert "fino" not in res  # abaixo do diâmetro mínimo
+    # sem tela por perto (armação não posicionada): não confere
+    assert regras.passagens_x_armacao(furos, por_guid, barra, [((5, 5, 0), (5, 5, 2.7))], "parede", 50) == []

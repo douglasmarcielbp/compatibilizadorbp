@@ -141,22 +141,34 @@ def gravar_xlsx(caminho: Path, titulo: str, linhas: list[dict], num_torres: int,
     return caminho
 
 
-def comparar_concreto(estrutura: list[Elemento], tabela: dict, pavimentos: list[dict]) -> list[dict]:
-    """Concreto medido no modelo × tabela de consumo do projetista (paredes e lajes por pavimento; "*" = torre)."""
+def _medida(el: Elemento, medida: str) -> float:
+    if medida == "volume":
+        return _volume(el)
+    if el.categoria == "parede":
+        return _area_faces(el, lambda n: np.abs(n[:, 2]) < 0.1)
+    return _area_faces(el, lambda n: n[:, 2] < -0.9)
+
+
+def comparar_concreto(estrutura: list[Elemento], tabela: dict, pavimentos: list[dict], medida: str = "volume") -> list[dict]:
+    """Concreto (m³) ou fôrma (m², `medida="forma"`) medidos no modelo × tabela do projetista
+    (paredes e lajes por pavimento; "*" = torre)."""
     vol = defaultdict(float)
     for el in estrutura:
         if el.categoria in ("parede", "laje"):
-            v = _volume(el)
+            v = _medida(el, medida)
             vol[(el.categoria, el.pavimento)] += v
             vol[(el.categoria, "*")] += v
+    chave, un = ("m3", "m³") if medida == "volume" else ("m2", "m²")
+    grupo = "Conferência com a tabela do projetista" if medida == "volume" else "Conferência da fôrma com a tabela do projetista"
     linhas = []
     for it in tabela.get("itens", []):
         medido = (vol.get(("parede", it["paredes"]), 0.0) if it.get("paredes") else 0.0) + \
                  (vol.get(("laje", it["laje"]), 0.0) if it.get("laje") else 0.0)
-        dif = (medido - it["m3"]) / it["m3"] * 100 if it["m3"] else 0.0
-        linhas.append({"grupo": "Conferência com a tabela do projetista",
-                       "item": f"{it['item']}: tabela {it['m3']:.1f} m³ ({dif:+.0f}%)".replace(".", ","),
-                       "unidade": "m³", "por_torre": round(medido, 2), "referencia": it["m3"]})
+        ref = it[chave]
+        dif = (medido - ref) / ref * 100 if ref else 0.0
+        linhas.append({"grupo": grupo,
+                       "item": f"{it['item']}: tabela {ref:.1f} {un} ({dif:+.0f}%)".replace(".", ","),
+                       "unidade": un, "por_torre": round(medido, 2), "referencia": ref})
     return linhas
 
 

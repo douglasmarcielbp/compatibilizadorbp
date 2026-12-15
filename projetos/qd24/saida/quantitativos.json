@@ -236,28 +236,270 @@
     "referencia": 260.9
    },
    {
-    "grupo": "Armação das paredes (pranchas)",
-    "item": "Tela soldada Q113 (área dos painéis)",
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma paredes térreo: tabela 829,4 m² (-2%)",
     "unidade": "m²",
-    "por_torre": 6553.6
+    "por_torre": 810.08,
+    "referencia": 829.4
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma paredes tipo (cada): tabela 829,3 m² (-2%)",
+    "unidade": "m²",
+    "por_torre": 810.08,
+    "referencia": 829.3
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma paredes 12º (sob a cobertura): tabela 833,8 m² (-3%)",
+    "unidade": "m²",
+    "por_torre": 810.08,
+    "referencia": 833.8
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma paredes platibanda e elevador: tabela 236,2 m² (-14%)",
+    "unidade": "m²",
+    "por_torre": 202.9,
+    "referencia": 236.2
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma paredes, total da torre: tabela 10192,4 m² (-3%)",
+    "unidade": "m²",
+    "por_torre": 9923.87,
+    "referencia": 10192.4
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma laje do 2º pavimento: tabela 216,1 m² (-3%)",
+    "unidade": "m²",
+    "por_torre": 210.4,
+    "referencia": 216.1
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma laje tipo (cada): tabela 221,5 m² (-5%)",
+    "unidade": "m²",
+    "por_torre": 209.83,
+    "referencia": 221.5
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma laje da cobertura: tabela 210,9 m² (-1%)",
+    "unidade": "m²",
+    "por_torre": 208.5,
+    "referencia": 210.9
+   },
+   {
+    "grupo": "Conferência da fôrma com a tabela do projetista",
+    "item": "Fôrma lajes, total da torre: tabela 2646,2 m² (-5%)",
+    "unidade": "m²",
+    "por_torre": 2517.21,
+    "referencia": 2646.2
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Tela soldada Q113 (área dos painéis das vistas)",
+    "unidade": "m²",
+    "por_torre": 6699.6
    },
    {
     "grupo": "Armação das paredes (pranchas)",
     "item": "Tela soldada Q113 (1,80 kg/m²)",
     "unidade": "kg",
-    "por_torre": 11796.4
+    "por_torre": 12059.2
    },
    {
     "grupo": "Armação das paredes (pranchas)",
-    "item": "Barras complementares Ø8 mm (linhas desenhadas nas vistas)",
-    "unidade": "m",
-    "por_torre": 5466.6
+    "item": "Tela posicionada no 3D (paredes que encaixaram na planta)",
+    "unidade": "m²",
+    "por_torre": 6553.6
    },
    {
     "grupo": "Armação das paredes (pranchas)",
-    "item": "Barras complementares Ø10 mm (linhas desenhadas nas vistas)",
+    "item": "Barras complementares Ø5,0 mm (legendas das vistas)",
     "unidade": "m",
-    "por_torre": 261.6
+    "por_torre": 1067.2
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø5,0 mm (0,154 kg/m)",
+    "unidade": "kg",
+    "por_torre": 164.3
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø6,3 mm (legendas das vistas)",
+    "unidade": "m",
+    "por_torre": 1457.5
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø6,3 mm (0,245 kg/m)",
+    "unidade": "kg",
+    "por_torre": 357.1
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø8,0 mm (legendas das vistas)",
+    "unidade": "m",
+    "por_torre": 11226.9
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø8,0 mm (0,395 kg/m)",
+    "unidade": "kg",
+    "por_torre": 4434.6
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø10,0 mm (legendas das vistas)",
+    "unidade": "m",
+    "por_torre": 1317.2
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Barras complementares Ø10,0 mm (0,617 kg/m)",
+    "unidade": "kg",
+    "por_torre": 812.7
+   },
+   {
+    "grupo": "Armação das paredes (pranchas)",
+    "item": "Paredes sem posição no 3D (de 180 posições; entram na relação de aço, não no modelo)",
+    "unidade": "un",
+    "por_torre": 22
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Paredes Ø5,0: tabela 158,5 kg (+4%)",
+    "unidade": "kg",
+    "por_torre": 164.3,
+    "referencia": 158.5
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Paredes Ø6,3: tabela 329,3 kg (+8%)",
+    "unidade": "kg",
+    "por_torre": 357.1,
+    "referencia": 329.3
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Paredes Ø8,0: tabela 5.349,2 kg (-17%)",
+    "unidade": "kg",
+    "por_torre": 4434.6,
+    "referencia": 5349.2
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Paredes Ø10,0: tabela 813,4 kg (-0%)",
+    "unidade": "kg",
+    "por_torre": 812.7,
+    "referencia": 813.4
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Telas Q113 das paredes: tabela 566 telas de 2,45×6,00 m (8.320 m²); painéis das vistas equivalem a 456 telas (sobra de corte e traspasse 19%)",
+    "unidade": "telas",
+    "por_torre": 455.8,
+    "referencia": 566
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Térreo Ø5,0: resumo da prancha 11,61 kg (+0%)",
+    "unidade": "kg",
+    "por_torre": 11.61,
+    "referencia": 11.61,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Térreo Ø8,0: resumo da prancha 432,43 kg (-19%)",
+    "unidade": "kg",
+    "por_torre": 349.76,
+    "referencia": 432.43,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Térreo Ø10,0: resumo da prancha 15,94 kg (+0%)",
+    "unidade": "kg",
+    "por_torre": 15.94,
+    "referencia": 15.94,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Tipo (cada) Ø5,0: resumo da prancha 13,89 kg (-0%)",
+    "unidade": "kg",
+    "por_torre": 13.88,
+    "referencia": 13.89,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Tipo (cada) Ø8,0: resumo da prancha 442,84 kg (-19%)",
+    "unidade": "kg",
+    "por_torre": 357.62,
+    "referencia": 442.84,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Tipo (cada) Ø10,0: resumo da prancha 15,94 kg (+0%)",
+    "unidade": "kg",
+    "por_torre": 15.94,
+    "referencia": 15.94,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "12º Ø5,0: resumo da prancha 13,89 kg (-0%)",
+    "unidade": "kg",
+    "por_torre": 13.88,
+    "referencia": 13.89,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "12º Ø8,0: resumo da prancha 571,27 kg (-12%)",
+    "unidade": "kg",
+    "por_torre": 502.04,
+    "referencia": 571.27,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "12º Ø10,0: resumo da prancha 15,94 kg (+0%)",
+    "unidade": "kg",
+    "por_torre": 15.94,
+    "referencia": 15.94,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Platibanda e elevador Ø6,3: resumo da prancha 329,34 kg (+8%)",
+    "unidade": "kg",
+    "por_torre": 357.08,
+    "referencia": 329.34,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Platibanda e elevador Ø8,0: resumo da prancha 8,72 kg (-24%)",
+    "unidade": "kg",
+    "por_torre": 6.62,
+    "referencia": 8.72,
+    "por_pavimento": true
+   },
+   {
+    "grupo": "Conferência do aço com a tabela do projetista",
+    "item": "Platibanda e elevador Ø10,0: resumo da prancha 621,38 kg (+0%)",
+    "unidade": "kg",
+    "por_torre": 621.39,
+    "referencia": 621.38,
+    "por_pavimento": true
    },
    {
     "grupo": "Armação das lajes (pranchas)",

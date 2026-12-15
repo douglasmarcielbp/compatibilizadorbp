@@ -10,9 +10,9 @@
   "climatizacao": 1056,
   "glp": 1602
  },
- "gerado_em": "2026-12-14 17:46",
- "deteccoes": 2384,
- "apontamentos": 167,
+ "gerado_em": "2026-12-15 12:22",
+ "deteccoes": 2562,
+ "apontamentos": 186,
  "por_regra": {
   "parede_arq_x_est": 1,
   "vao_diferente": 6,
@@ -25,6 +25,7 @@
   "ele_x_hid": 48,
   "glp_x_ele": 5,
   "glp_x_hid": 2,
-  "cli_x_ele": 1
+  "cli_x_ele": 1,
+  "furo_sem_reforco": 19
  }
 }

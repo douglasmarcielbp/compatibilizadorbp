@@ -5,6 +5,7 @@ e devolvem `Interferencia`s, que depois viram apontamentos numerados.
 """
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -27,6 +28,8 @@ class Interferencia:
     elementos: list[str] = field(default_factory=list)
     valor: float | None = None
     tipos: list[str] = field(default_factory=list)  # tipos dos elementos (chave estável, sem GUID)
+    familias: list[str] = field(default_factory=list)  # sistema/família dos elementos, sem diâmetro (tubo + conexão)
+    juntados: list[dict] = field(default_factory=list)  # detecções do mesmo ponto absorvidas (regra, tipos, ponto)
 
 
 REGRAS_PASSAGEM = {"furo_laje", "furo_parede"}  # lista de furação: informativo, não conflito
@@ -36,6 +39,13 @@ def assinatura(el: Elemento) -> str:
     """Tipo + diâmetro, sem GUID nem pavimento: sobrevive a reexportar o IFC."""
     base = el.tipo or el.classe
     return f"{base} Ø{el.diametro_mm}" if el.diametro_mm else base
+
+
+def familia(el: Elemento) -> str:
+    """Sistema ou família do elemento, sem diâmetro nem fabricante: tubo, conexão e redução da mesma rede
+    (ex.: esgoto Ø100 e Ø50, GASPEX e MAYGAS do gás) ficam na mesma família."""
+    from .ifc_leitor import classificar_eletrica
+    return el.sistema or classificar_eletrica(el) or el.categoria
 
 
 def _malha(el: Elemento):
@@ -179,7 +189,7 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                         sugestao=("Desviar a tubulação para shaft/forro ou confirmar com o projetista de estrutura "
                                   "se o embutimento é admissível (cobrimento e diâmetro máximo)."),
                         elementos=[seg.guid, sol.guid], valor=round(comp, 2),
-                        tipos=[assinatura(seg), tipo_solido]))
+                        tipos=[assinatura(seg), tipo_solido], familias=[familia(seg), tipo_solido]))
                 else:
                     res.append(Interferencia(
                         regra=f"furo_{tipo_solido}", disciplinas=[disciplina, "Estrutura"],
@@ -189,7 +199,7 @@ def segmentos_x_solidos(segmentos: list[Elemento], solidos: list[Elemento], disc
                         sugestao=("Prever passagem (luva/caixa) no projeto de fôrmas e conferir reforço de tela "
                                   "ao redor do furo."),
                         elementos=[seg.guid, sol.guid], valor=float(d),
-                        tipos=[assinatura(seg), tipo_solido]))
+                        tipos=[assinatura(seg), tipo_solido], familias=[familia(seg), tipo_solido]))
     return res
 
 
@@ -242,7 +252,7 @@ def segmentos_x_segmentos(a: list[Elemento], b: list[Elemento], disc_a: str, dis
                                   f"folga de {livre*1000:.0f} mm, abaixo de {folga*1000:.0f} mm.")),
                     sugestao="Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
                     elementos=[s.guid, o.guid], valor=round(livre, 3),
-                    tipos=sorted([assinatura(s), assinatura(o)])))
+                    tipos=sorted([assinatura(s), assinatura(o)]), familias=sorted([familia(s), familia(o)])))
     return res
 
 
@@ -414,8 +424,158 @@ def agrupar_repetidos(itens: list[Interferencia], pavimentos: list[dict], raio: 
                 else:
                     base.descricao += f" ({len(g)} ocorrências próximas.)"
             saida.append(base)
+    return juntar_mesmo_ponto(saida)
+
+
+_ORDEM_GRAV = {"baixa": 0, "média": 1, "alta": 2, "crítica": 3}
+
+
+def _maior_diametro(it: Interferencia) -> float:
+    ds = [float(m) for t in it.tipos for m in re.findall(r"Ø(\d+)", t)]
+    return max(ds) if ds else 0.0
+
+
+REGRAS_POR_FURO = REGRAS_PASSAGEM | {"furo_x_barra", "furo_sem_reforco"}
+
+
+def juntar_mesmo_ponto(itens: list[Interferencia], raio: float = 0.30, raio_furo: float = 0.06) -> list[Interferencia]:
+    """Segunda passada: junta apontamentos da mesma regra e da mesma família de elementos (sem o diâmetro)
+    a até `raio` em 3D. É o tubo e a sua conexão ou redução no mesmo ponto (esgoto Ø100 e Ø50 no mesmo furo,
+    tubo GASPEX e conexão MAYGAS), que a primeira passada separa porque os tipos são diferentes.
+
+    Nas regras de furo o raio é `raio_furo`: tubos diferentes a poucos centímetros pedem furos
+    separados, então só junta o que cai no mesmo furo.
+
+    Fica o de maior gravidade (depois, o de maior diâmetro); os outros vão para `juntados`.
+    """
+    fora = [i for i in itens if not i.familias]
+    por_fam: dict = {}
+    for i in itens:
+        if i.familias:
+            por_fam.setdefault((i.regra, tuple(sorted(i.disciplinas)), tuple(sorted(i.familias))), []).append(i)
+    saida = list(fora)
+    for lista in por_fam.values():
+        if len(lista) == 1:
+            saida += lista
+            continue
+        pts = np.array([i.ponto for i in lista])
+        pai = list(range(len(lista)))
+
+        def raiz(k):
+            while pai[k] != k:
+                pai[k] = pai[pai[k]]
+                k = pai[k]
+            return k
+        for a, b in cKDTree(pts).query_pairs(raio_furo if lista[0].regra in REGRAS_POR_FURO else raio):
+            pai[raiz(a)] = raiz(b)
+        grupos: dict = {}
+        for k in range(len(lista)):
+            grupos.setdefault(raiz(k), []).append(lista[k])
+        for g in grupos.values():
+            g.sort(key=lambda i: (-_ORDEM_GRAV.get(i.gravidade, 0), -_maior_diametro(i)))
+            base = g[0]
+            outros = [i for i in g[1:] if i.tipos != base.tipos]
+            iguais = [i for i in g[1:] if i.tipos == base.tipos]
+            for i in g[1:]:
+                base.juntados.append({"regra": i.regra, "disciplinas": i.disciplinas, "tipos": i.tipos,
+                                      "ponto": i.ponto})
+                base.elementos += [e for e in i.elementos if e not in base.elementos]
+            base.elementos = base.elementos[:40]
+            nomes = []
+            for i in outros:
+                for t in i.tipos:
+                    if t not in base.tipos and t not in nomes:
+                        nomes.append(t)
+            if nomes:
+                base.descricao += " No mesmo ponto também: " + ", ".join(nomes) + "."
+            elif iguais:
+                base.descricao += f" ({len(iguais) + 1} detecções no mesmo ponto.)"
+            saida.append(base)
     return saida
 
 
 def _faixa(pavs: list[str]) -> str:
     return pavs[0] if len(pavs) == 1 else (", ".join(pavs) if len(pavs) <= 3 else f"{pavs[0]} a {pavs[-1]}")
+
+
+def _amostras_segmentos(segs: list, passo: float) -> tuple[np.ndarray, np.ndarray]:
+    """Pontos ao longo de segmentos ((p0, p1, ...)) a cada `passo` e o índice do segmento de cada ponto."""
+    pts, dono = [], []
+    for k, s in enumerate(segs):
+        a, b = np.asarray(s[0], float), np.asarray(s[1], float)
+        n = max(2, int(np.ceil(np.linalg.norm(b - a) / passo)) + 1)
+        t = np.linspace(0, 1, n)[:, None]
+        pts.append(a + (b - a) * t)
+        dono += [k] * n
+    if not pts:
+        return np.zeros((0, 3)), np.zeros(0, int)
+    return np.vstack(pts), np.array(dono)
+
+
+def passagens_x_armacao(furos: list[Interferencia], segmentos: dict, barras: list, telas: list,
+                        tipo_solido: str, diametro_min_mm: float, raio_reforco: float = 0.30) -> list[Interferencia]:
+    """Passagens (furos) contra a armação das pranchas.
+
+    - `furo_x_barra`: o tubo atravessa uma barra de reforço desenhada (colisão com a barra): conflito, alta;
+    - `furo_sem_reforco`: furo de diâmetro >= `diametro_min_mm` sem nenhuma barra de reforço a até
+      `raio_reforco`, onde a armação foi posicionada (há tela por perto). Critério a confirmar com o
+      projetista de estrutura.
+
+    `furos`: interferências furo_parede/furo_laje (antes de agrupar); `segmentos`: GUID -> Elemento do tubo;
+    `barras`: [(p0, p1, diam_mm)] e `telas`: [(p0, p1)] em coordenadas IFC locais.
+    """
+    res: list[Interferencia] = []
+    if not furos or not telas:
+        return res
+    pts_t, _ = _amostras_segmentos(telas, 0.20)
+    arv_tela = cKDTree(pts_t)
+    if barras:
+        pts_b, dono_b = _amostras_segmentos(barras, 0.10)
+        arv_b = cKDTree(pts_b)
+    nome_sol = "parede" if tipo_solido == "parede" else "laje"
+    for f in furos:
+        p = np.asarray(f.ponto, float)
+        if not arv_tela.query_ball_point(p, 0.20):
+            continue  # armação desta parede/laje não posicionada: sem como conferir
+        seg = segmentos.get(f.elementos[0]) if f.elementos else None
+        d_tubo = (seg.diametro_mm or 0) if seg is not None else float(f.valor or 0)
+        r_tubo = d_tubo / 2000
+        perto = sorted({int(dono_b[k]) for k in arv_b.query_ball_point(p, raio_reforco + r_tubo)}) if barras else []
+        # colisão do tubo com barra: distância entre o eixo do tubo (trecho de 0,6 m em torno do furo) e a barra
+        colisao = None
+        if seg is not None and seg.eixo is not None and perto:
+            eixo = seg.eixo
+            u = eixo[1] - eixo[0]
+            comp = float(np.linalg.norm(u)) or 1.0
+            u = u / comp
+            t = float(np.clip((p - eixo[0]) @ u, 0, comp))
+            trecho = np.array([eixo[0] + u * max(0.0, t - 0.3), eixo[0] + u * min(comp, t + 0.3)])
+            for k in perto:
+                b = barras[k]
+                dist, meio = distancia_segmentos(trecho, np.array([b[0], b[1]], float))
+                livre = dist - r_tubo - b[2] / 2000
+                if livre < 0 and (colisao is None or livre < colisao[0]):
+                    colisao = (livre, meio, b[2])
+        ident = _rotulo(seg) if seg is not None else f.descricao.split(" atravessa")[0]
+        tipos = [f.tipos[0] if f.tipos else ident, f"armação {nome_sol}"]
+        familias = [f.familias[0] if f.familias else "", f"armação {nome_sol}"]
+        if colisao is not None:
+            livre, meio, db = colisao
+            res.append(Interferencia(
+                regra="furo_x_barra", disciplinas=[f.disciplinas[0], "Estrutura"], gravidade="alta",
+                ponto=np.asarray(meio).tolist(), pavimento=f.pavimento,
+                descricao=(f"{ident} atravessa a {nome_sol} sobre uma barra de reforço Ø{db:g} da prancha de armação "
+                           f"(sobreposição de {-livre * 1000:.0f} mm)."),
+                sugestao=("Deslocar o furo para fora da barra ou pedir ao projetista de estrutura o reposicionamento "
+                          "da barra (manter o reforço em volta da passagem)."),
+                elementos=list(f.elementos), valor=round(livre, 3), tipos=tipos, familias=familias))
+        elif d_tubo >= diametro_min_mm and not perto:
+            res.append(Interferencia(
+                regra="furo_sem_reforco", disciplinas=[f.disciplinas[0], "Estrutura"], gravidade="média",
+                ponto=p.tolist(), pavimento=f.pavimento,
+                descricao=(f"Furo para {ident} na {nome_sol} sem barra de reforço desenhada a até "
+                           f"{raio_reforco * 100:.0f} cm na prancha de armação (só a tela)."),
+                sugestao=(f"Confirmar com o projetista de estrutura se furos a partir de Ø{diametro_min_mm:g} precisam "
+                          "de reforço (NBR 16055) e incluir o detalhe na prancha."),
+                elementos=list(f.elementos), valor=float(d_tubo), tipos=tipos, familias=familias))
+    return res
