@@ -32,6 +32,10 @@
   .categorias .cor { width:10px; height:10px; border-radius:50%; display:inline-block; }
   .categorias .grupo { width:100%; display:flex; align-items:center; gap:6px; margin-top:6px; font-size:11px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--sub); border:0; padding:0; }
   .categorias .grupo:first-child { margin-top:0; }
+  #legendaArm { font-size:12px; color:var(--sub); margin-top:8px; display:flex; flex-wrap:wrap; gap:4px 10px; align-items:center; }
+  #legendaArm .cor { width:10px; height:10px; border-radius:50%; display:inline-block; margin-right:3px; vertical-align:-1px; }
+  #selArm { font-size:13px; background:#fff; border:1px solid var(--borda); border-radius:6px; padding:3px 4px 3px 10px; display:inline-flex; gap:6px; align-items:center; }
+  #selArm button { font-size:12px; padding:3px 8px; }
   #lista { flex:1; overflow-y:auto; }
   .apt { padding:10px 14px; border-bottom:1px solid var(--borda); cursor:pointer; font-size:13px; }
   .apt:hover { background:var(--cinza); }
@@ -67,7 +71,10 @@
   <div id="cena">
     <div class="ferramentas">
       <select id="selPav" title="Pavimento"></select>
-      <button id="btCorte" title="Plano de corte a 1,20 m do piso">Corte a 1,20 m</button>
+      <button id="btCorte" title="Plano de corte horizontal a partir do piso do pavimento">Corte a 1,20 m</button>
+      <input id="corteAlt" type="range" min="0" max="3" step="0.05" value="1.2" title="Altura do corte (arraste)" style="display:none;width:120px">
+      <select id="selParede" title="Mostrar só uma parede" style="display:none"></select>
+      <span id="selArm" style="display:none"></span>
       <button id="btMedir" title="Medir distância (clique em 2 pontos)">Medir</button>
       <button id="btArea" title="Medir área (clique nos vértices, duplo clique fecha)">Área</button>
       <button id="btPortas" style="display:none">Portas abertas</button>
@@ -84,6 +91,7 @@
     <div class="bloco">
       <h3>Camadas</h3>
       <div class="categorias" id="categorias"></div>
+      <div id="legendaArm"></div>
       <div id="avisoAba"></div>
     </div>
     <div class="bloco">
@@ -201,7 +209,7 @@ const MATS = {
 
 // ------------------------------------------------------------------ dados
 const estado = { aba:"arquitetura", pav:-1, corte:false, ferramenta:null, pavimentos:[], camadas:{}, grupos:{},
-                 visiveisCat:{}, grupoCat:{}, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
+                 visiveisCat:{}, grupoCat:{}, alturaCorte:1.2, malhaReal:false, selecao:null, isolar:null, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
 const grupos = {}; // aba -> THREE.Group
 
 async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }
@@ -221,7 +229,9 @@ function malhaDeCamada(buf, c) {
   g.setAttribute("position", new THREE.BufferAttribute(p, 3));
   g.setIndex(new THREE.BufferAttribute(idx.slice(), 1));
   g.computeVertexNormals();
-  const mat = (MATS[c.categoria] || (() => material(c.cor)))();
+  const mat = c.tipo_lod === "painel"
+    ? new THREE.MeshBasicMaterial({ color:c.cor, transparent:true, opacity:c.grupo === "Lajes" ? 0.12 : 0.25, side:THREE.DoubleSide, depthWrite:false, clippingPlanes:PLANOS })
+    : (MATS[c.categoria] || (() => material(c.cor)))();
   const m = new THREE.Mesh(g, mat);
   m.castShadow = m.receiveShadow = true;
   m.userData = c;
@@ -267,7 +277,10 @@ async function carregarDisciplina(nome) {
     const meta = await json(DADOS + nome + ".json");
     const buf = await binario(DADOS + meta.arquivo);
     const g = new THREE.Group(); g.name = nome;
-    for (const c of meta.camadas) g.add(c.tipo === "tubos" ? tubosDeCamada(buf, c) : c.tipo === "linhas" ? linhasDeCamada(buf, c) : malhaDeCamada(buf, c));
+    for (const c of meta.camadas) {
+      if (c.ids) c._ids = new Uint16Array(buf, c.ids[0], c.ids[1] / 2);
+      g.add(c.tipo === "tubos" ? tubosDeCamada(buf, c) : c.tipo === "linhas" ? linhasDeCamada(buf, c) : malhaDeCamada(buf, c));
+    }
     estado.camadas[nome] = meta;
     if (meta.pavimentos && !estado.pavimentos.length) estado.pavimentos = meta.pavimentos;
     return g;
@@ -338,7 +351,8 @@ function montarCategorias() {
 function aplicarVisibilidade() {
   const aba = estado.aba, pav = estado.pav;
   const corteAtivo = estado.corte || (INSTAL.includes(aba) && pav >= 0);
-  planoCorte.constant = corteAtivo && pav >= 0 ? pavElev(pav) + 1.20 : (estado.corte ? pavElev(Math.max(pav, 0)) + 1.20 : 1e6);
+  const hc = estado.alturaCorte;
+  planoCorte.constant = corteAtivo && pav >= 0 ? pavElev(pav) + hc : (estado.corte ? pavElev(Math.max(pav, 0)) + hc : 1e6);
   for (const [nome, g] of Object.entries(grupos)) {
     if (!g || nome === "implantacao") continue;
     const ehBase = nome === BASE();
@@ -349,7 +363,7 @@ function aplicarVisibilidade() {
       g.visible = nome === "armacao" || !!ctx;
       g.children.forEach(m => {
         const c = m.userData;
-        if (nome === "armacao") m.visible = estado.visiveisCat[c.categoria] !== false && (pav < 0 || c.pav_idx === pav);
+        if (nome === "armacao") m.userData._vis = estado.visiveisCat[c.categoria] !== false && (pav < 0 || c.pav_idx === pav) && camadaNoIsolamento(c);
         else if (ctx) {
           m.visible = ["parede","laje"].includes(c.categoria) && (pav < 0 || c.pav_idx === pav);
           if (m.material && !m.userData._mat0) {
@@ -359,6 +373,7 @@ function aplicarVisibilidade() {
           }
         }
       });
+      if (nome === "armacao") { aplicarIsolamento(); atualizarLOD(true); }
       continue;
     }
     const baseVisivel = ehBase && (aba === "arquitetura" || INSTAL.includes(aba) || (aba === "estrutura" && !grupos.estrutura));
@@ -406,12 +421,16 @@ function trocarAba(id) {
   if (id === "armacao" && estado.camadas.armacao) {
     const rel = estado.camadas.armacao.relatorio || [];
     const nao = [...new Set(rel.filter(r => r.situacao !== "ok").map(r => "PAR." + String(r.parede).padStart(2, "0")))];
-    aviso.innerHTML = `<div class="aviso">Paredes: telas Q113 e armaduras complementares das pranchas de armação, posicionadas pelas etiquetas PAR.NN das plantas de fôrma. Lajes: telas inferiores e superiores (com as abas em L) e reforços inferiores das pranchas de laje tipo e cobertura.${nao.length ? " Sem posição em algum pavimento: " + esc(nao.join(", ")) + "." : ""}</div>`;
+    aviso.innerHTML = `<div class="aviso">Paredes: telas Q113 e armaduras complementares das pranchas de armação, posicionadas pelas etiquetas PAR.NN das plantas de fôrma. Lajes: telas inferiores e superiores (com as abas em L) e reforços inferiores das pranchas de laje tipo e cobertura. De longe as telas aparecem como painéis; chegue perto para ver os fios. Clique numa parede para isolá-la.${nao.length ? " Sem posição em algum pavimento: " + esc(nao.join(", ")) + "." : ""}</div>`;
   }
   if (id === "implantacao" && estado.implantacao && estado.implantacao.aviso) aviso.innerHTML = `<div class="aviso">${esc(estado.implantacao.aviso)}</div>`;
   vazio.style.display = semDados ? "grid" : "none";
   vazio.innerHTML = semDados ? `<div><b>Sem dados processados para ${ABAS.find(a=>a.id===id).nome}.</b><br>Envie os arquivos do projetista em Arquivos e rode o processamento.</div>` : "";
   document.getElementById("btPortas").style.display = id === "arquitetura" ? "" : "none";
+  const arm = id === "armacao" && !!grupos.armacao;
+  selParede.style.display = arm ? "" : "none";
+  if (arm) montarFiltroParede(); else { estado.isolar = null; estado.selecao = null; }
+  mostrarSelecao(); montarLegendaArm();
   montarCategorias();
   aplicarVisibilidade();
   listarApontamentos();
@@ -425,9 +444,12 @@ function montarPavimentos() {
   selPav.innerHTML = `<option value="-1">Todos os pavimentos</option>` +
     estado.pavimentos.map((p, i) => `<option value="${i}">${esc(p.nome)} (+${fmt(p.elevacao)})</option>`).join("");
 }
-selPav.onchange = () => { estado.pav = +selPav.value; aplicarVisibilidade(); };
+selPav.onchange = () => { estado.pav = +selPav.value; if (estado.aba === "armacao") montarFiltroParede(); aplicarVisibilidade(); };
 const btCorte = document.getElementById("btCorte");
-btCorte.onclick = () => { estado.corte = !estado.corte; btCorte.classList.toggle("on", estado.corte);
+const corteAlt = document.getElementById("corteAlt");
+function rotuloCorte() { btCorte.textContent = `Corte a ${fmt(estado.alturaCorte, 2)} m`; corteAlt.style.display = estado.corte ? "" : "none"; }
+corteAlt.oninput = () => { estado.alturaCorte = +corteAlt.value; rotuloCorte(); aplicarVisibilidade(); };
+btCorte.onclick = () => { estado.corte = !estado.corte; btCorte.classList.toggle("on", estado.corte); rotuloCorte();
   if (estado.corte && estado.pav < 0) { estado.pav = 1; selPav.value = "1"; } aplicarVisibilidade(); };
 
 // portas: abrir/fechar (gira a camada de portas em torno da dobradiça de cada elemento — simplificado por elemento)
@@ -569,6 +591,113 @@ function mostrarQuantitativos() {
       </table>`).join("");
 }
 
+// ------------------------------------------------------------------ armação: nível de detalhe, seleção, isolamento
+const LOD_DIST = 14;  // m: mais perto do que isso a tela aparece com os fios reais
+const _esf = new THREE.Sphere();
+function atualizarLOD(forcar) {
+  const g = grupos.armacao; if (!g || !g.visible) return;
+  const porId = g.userData.porId || (g.userData.porId = Object.fromEntries(g.children.map(m => [m.userData.id, m])));
+  for (const m of g.children) {
+    const c = m.userData;
+    if (c.tipo_lod === "painel") continue;
+    if (!c.lod) { m.visible = !!c._vis; continue; }
+    const painel = porId[c.lod];
+    let perto = estado.malhaReal;
+    if (!perto && c._vis) {
+      if (!m.geometry.boundingSphere) m.geometry.computeBoundingSphere();
+      _esf.copy(m.geometry.boundingSphere).applyMatrix4(m.matrixWorld);
+      perto = camera.position.distanceTo(_esf.center) - _esf.radius < LOD_DIST || !painel;
+    }
+    m.visible = !!c._vis && perto;
+    if (painel) painel.visible = !!c._vis && !perto;
+  }
+}
+function camadaNoIsolamento(c) {
+  const iso = estado.isolar; if (!iso) return true;
+  if (iso.pav >= 0 && c.pav_idx !== iso.pav) return false;
+  return iso.tipo === "laje" ? c.grupo === "Lajes" : c.grupo === "Paredes";
+}
+function manter(c, id) {
+  const iso = estado.isolar;
+  if (!iso || iso.tipo !== "parede" || !c._ids) return true;
+  return iso.pids && iso.pav === c.pav_idx ? iso.pids.has(id) : (c.rotulos || [])[id] === iso.rotulo;
+}
+function aplicarIsolamento() {
+  for (const m of grupos.armacao?.children || []) {
+    const c = m.userData, g = m.geometry;
+    const filtrar = estado.isolar && estado.isolar.tipo === "parede" && c._ids && c._vis;
+    if (m.isInstancedMesh) {
+      if (!c._mats0) c._mats0 = m.instanceMatrix.array.slice();
+      const a = m.instanceMatrix.array; a.set(c._mats0);
+      if (filtrar) for (let i = 0; i < c.n; i++) if (!manter(c, c._ids[i])) a.fill(0, i * 16, i * 16 + 16);
+      m.instanceMatrix.needsUpdate = true;
+    } else if (m.isLineSegments) {
+      if (!filtrar) { g.setIndex(null); continue; }
+      const idx = [];
+      for (let i = 0; i < c._ids.length; i++) if (manter(c, c._ids[i])) idx.push(2 * i, 2 * i + 1);
+      g.setIndex(idx);
+    } else if (m.isMesh) {
+      if (!c._idx0) c._idx0 = g.index.array.slice();
+      if (!filtrar) { g.setIndex(new THREE.BufferAttribute(c._idx0, 1)); continue; }
+      const idx = [];
+      for (let q = 0; q < c._ids.length; q++) if (manter(c, c._ids[q])) for (let k = 0; k < 6; k++) idx.push(c._idx0[q * 6 + k]);
+      g.setIndex(idx);
+    }
+  }
+}
+const selParede = document.getElementById("selParede"), selArm = document.getElementById("selArm");
+function montarFiltroParede() {
+  const rot = new Set();
+  for (const m of grupos.armacao?.children || []) {
+    const c = m.userData;
+    if (c.grupo === "Paredes" && c.rotulos && (estado.pav < 0 || c.pav_idx === estado.pav)) c.rotulos.forEach(r => rot.add(r));
+  }
+  const atual = estado.isolar && !estado.isolar.pids && estado.isolar.tipo === "parede" ? estado.isolar.rotulo : "";
+  selParede.innerHTML = `<option value="">Todas as paredes</option>` + [...rot].sort().map(r => `<option ${r === atual ? "selected" : ""}>${esc(r)}</option>`).join("");
+}
+selParede.onchange = () => {
+  estado.isolar = selParede.value ? { tipo:"parede", rotulo:selParede.value, pav:estado.pav, pids:null } : null;
+  estado.selecao = null; mostrarSelecao(); aplicarVisibilidade();
+};
+function mostrarSelecao() {
+  const s = estado.selecao, iso = estado.isolar;
+  if (!s && !iso) { selArm.style.display = "none"; return; }
+  const nome = iso ? (iso.tipo === "laje" ? "Laje" : iso.rotulo) : (s.tipo === "laje" ? "Laje" : s.rotulo);
+  const pav = (iso || s).pav >= 0 ? " · " + esc(estado.pavimentos[(iso || s).pav]?.nome || "") : "";
+  selArm.innerHTML = `<b>${esc(nome)}</b>${pav}` + (iso ? `<button id="btMostrarTudo">Mostrar tudo</button>` : `<button id="btIsolar" class="on">Isolar seleção</button>`);
+  selArm.style.display = "inline-flex";
+  const bi = document.getElementById("btIsolar"), bt = document.getElementById("btMostrarTudo");
+  if (bi) bi.onclick = () => { estado.isolar = { ...estado.selecao }; estado.selecao = null; selParede.value = ""; mostrarSelecao(); aplicarVisibilidade(); };
+  if (bt) bt.onclick = () => { estado.isolar = null; estado.selecao = null; selParede.value = ""; mostrarSelecao(); aplicarVisibilidade(); };
+}
+function selecionarArmacao(ev) {
+  const r = renderer.domElement.getBoundingClientRect();
+  mouse.set(((ev.clientX - r.left)/r.width)*2-1, -((ev.clientY - r.top)/r.height)*2+1);
+  ray.setFromCamera(mouse, camera);
+  ray.params.Line.threshold = 0.05;
+  const alvos = (grupos.armacao?.children || []).filter(m => m.visible);
+  const h = ray.intersectObjects(alvos, false).find(x => planoCorte.distanceToPoint(x.point) >= -1e-4);
+  if (!h) { if (!estado.isolar) { estado.selecao = null; mostrarSelecao(); } return; }
+  const c = h.object.userData;
+  if (c.grupo === "Paredes" && c._ids) {
+    const i = h.object.isLineSegments ? Math.floor(h.index / 2) : h.object.isInstancedMesh ? h.instanceId : Math.floor(h.faceIndex / 2);
+    const pid = c._ids[i];
+    estado.selecao = { tipo:"parede", pav:c.pav_idx, pids:new Set([pid]), rotulo:(c.rotulos || [])[pid] || "Parede" };
+  } else estado.selecao = { tipo:"laje", pav:c.pav_idx };
+  mostrarSelecao();
+}
+window.addEventListener("keydown", (e) => { if (e.key === "Escape" && estado.aba === "armacao" && (estado.isolar || estado.selecao)) { estado.isolar = null; estado.selecao = null; selParede.value = ""; mostrarSelecao(); aplicarVisibilidade(); } });
+function montarLegendaArm() {
+  const box = document.getElementById("legendaArm");
+  if (estado.aba !== "armacao" || !grupos.armacao) { box.innerHTML = ""; return; }
+  const bit = new Map();
+  for (const m of grupos.armacao.children) { const d = (m.userData.categoria.match(/Ø\s*([\d,]+)/) || [])[1]; if (d) bit.set(d, m.userData.cor); }
+  const ord = [...bit].sort((a, b) => parseFloat(a[0].replace(",", ".")) - parseFloat(b[0].replace(",", ".")));
+  box.innerHTML = `<span>Cores por bitola:</span>` + ord.map(([d, cor]) => `<span><span class="cor" style="background:${esc(cor)}"></span>Ø${esc(d)}</span>`).join("") +
+    `<label style="width:100%;margin-top:4px;cursor:pointer"><input type="checkbox" id="ckMalha" ${estado.malhaReal ? "checked" : ""}> Malha real também de longe (mais pesado)</label>`;
+  document.getElementById("ckMalha").onchange = (e) => { estado.malhaReal = e.target.checked; atualizarLOD(true); };
+}
+
 // ------------------------------------------------------------------ hover, medir, área
 const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(), info = document.getElementById("info");
 function intersecao(ev) {
@@ -613,6 +742,7 @@ document.getElementById("btArea").onclick = () => ferramenta("area");
 let downPos = null;
 renderer.domElement.addEventListener("pointerdown", (ev) => downPos = [ev.clientX, ev.clientY]);
 renderer.domElement.addEventListener("pointerup", (ev) => {
+  if (!estado.ferramenta && estado.aba === "armacao" && downPos && Math.hypot(ev.clientX - downPos[0], ev.clientY - downPos[1]) <= 4) { selecionarArmacao(ev); return; }
   if (!estado.ferramenta || !downPos || Math.hypot(ev.clientX - downPos[0], ev.clientY - downPos[1]) > 4) return;
   const h = intersecao(ev); if (!h) return;
   if (estado.ferramenta === "medir" && pontosMedida.length === 2) limparMedida();
@@ -665,6 +795,7 @@ function loop() {
     if (anim.t >= 1) anim = null;
   }
   controles.update();
+  if (estado.aba === "armacao") atualizarLOD();
   renderer.render(cena, camera);
   atualizarEtiquetas();
 }

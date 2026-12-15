@@ -185,32 +185,8 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         arm_laje = armacao.armacao_lajes(emp.config, emp.pasta, cache, plantas_arm)
         mapa_pav = emp.config.get("estrutura", {}).get("pavimento_arquitetura", {})
         pac = Pacote("armacao")
-        for nivel in arm["telas"]:
-            pav = mapa_pav.get(nivel, nivel)
-            idx = indice_pavimento(pav, pavs)
-            t = np.array(arm["telas"][nivel], float).reshape(-1, 3)
-            if len(t):
-                pac.adicionar_linhas(f"tela-{nivel}", ifc_para_cena(t, centro), categoria="tela soldada (paredes)", grupo="Paredes",
-                                     pavimento=pav, pav_idx=idx, cor="#1f7a4d")
-            b = arm["barras"][nivel]
-            if b:
-                seg = ifc_para_cena(np.array([[x[0], x[1]] for x in b], float).reshape(-1, 3), centro).reshape(-1, 2, 3)
-                pac.adicionar_tubos(f"barras-{nivel}", seg, np.array([x[2] / 2000 for x in b]),
-                                    categoria="armadura complementar", grupo="Paredes", pavimento=pav, pav_idx=idx,
-                                    cor="#c0392b", raio_min=0.006)
-        for chave, cat, cor in (("inferior", "tela inferior (lajes)", "#2b6cb0"), ("superior", "tela superior (lajes)", "#7b4fb0")):
-            for nivel, segs in arm_laje[chave].items():
-                if segs:
-                    pav = mapa_pav.get(nivel, nivel)
-                    pac.adicionar_linhas(f"laje-{chave}-{nivel}", ifc_para_cena(np.array(segs, float).reshape(-1, 3), centro),
-                                         categoria=cat, grupo="Lajes", pavimento=pav, pav_idx=indice_pavimento(pav, pavs), cor=cor)
-        for nivel, b in arm_laje["barras"].items():
-            if b:
-                pav = mapa_pav.get(nivel, nivel)
-                seg = ifc_para_cena(np.array([[x[0], x[1]] for x in b], float).reshape(-1, 3), centro).reshape(-1, 2, 3)
-                pac.adicionar_tubos(f"laje-barras-{nivel}", seg, np.array([x[2] / 2000 for x in b]),
-                                    categoria="reforço inferior (lajes)", grupo="Lajes", pavimento=pav,
-                                    pav_idx=indice_pavimento(pav, pavs), cor="#d35400", raio_min=0.005)
+        from . import armacao_3d
+        armacao_3d.exportar(pac, arm, arm_laje, centro, pavs, mapa_pav)
         ok = [r for r in arm["relatorio"] if r["situacao"] == "ok"]
         pac.gravar(saida, {"pavimentos": pavs, "relatorio": arm["relatorio"],
                            "fonte": "pranchas de armação das paredes (vistas PAR.NN) posicionadas pelas plantas de fôrma"})
