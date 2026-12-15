@@ -30,6 +30,8 @@
   .categorias { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }
   .categorias label { font-size:12px; display:flex; align-items:center; gap:4px; padding:3px 8px; border:1px solid var(--borda); border-radius:12px; cursor:pointer; user-select:none; }
   .categorias .cor { width:10px; height:10px; border-radius:50%; display:inline-block; }
+  .categorias .grupo { width:100%; display:flex; align-items:center; gap:6px; margin-top:6px; font-size:11px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--sub); border:0; padding:0; }
+  .categorias .grupo:first-child { margin-top:0; }
   #lista { flex:1; overflow-y:auto; }
   .apt { padding:10px 14px; border-bottom:1px solid var(--borda); cursor:pointer; font-size:13px; }
   .apt:hover { background:var(--cinza); }
@@ -199,7 +201,7 @@ const MATS = {
 
 // ------------------------------------------------------------------ dados
 const estado = { aba:"arquitetura", pav:-1, corte:false, ferramenta:null, pavimentos:[], camadas:{}, grupos:{},
-                 visiveisCat:{}, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
+                 visiveisCat:{}, grupoCat:{}, apontamentos:[], implantacao:null, quant:null, portasAbertas:false };
 const grupos = {}; // aba -> THREE.Group
 
 async function json(url) { const r = await fetch(url); if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }
@@ -289,7 +291,11 @@ const CONCRETO_CTX = "concreto (transparente)";
 function categoriasDaAba(aba) {
   const set = new Map();
   if (aba === "armacao") {
-    (grupos.armacao?.children || []).forEach(m => set.set(m.userData.categoria, m.userData.cor));
+    (grupos.armacao?.children || []).forEach(m => {
+      set.set(m.userData.categoria, m.userData.cor);
+      estado.grupoCat[m.userData.categoria] = m.userData.grupo || (/lajes/i.test(m.userData.categoria) ? "Lajes" : "Paredes");
+    });
+    estado.grupoCat[CONCRETO_CTX] = "Referência";
     if (grupos.estrutura) { set.set(CONCRETO_CTX, "#bdbab2"); if (!(CONCRETO_CTX in estado.visiveisCat)) estado.visiveisCat[CONCRETO_CTX] = false; }
     return set;
   }
@@ -303,12 +309,29 @@ function categoriasDaAba(aba) {
 
 function montarCategorias() {
   const box = document.getElementById("categorias"); box.innerHTML = "";
-  for (const [cat, cor] of categoriasDaAba(estado.aba)) {
-    if (!(cat in estado.visiveisCat)) estado.visiveisCat[cat] = true;
-    const l = document.createElement("label");
-    l.innerHTML = `<input type="checkbox" ${estado.visiveisCat[cat] ? "checked" : ""}><span class="cor" style="background:${cor}"></span>${esc(cat)}`;
-    l.querySelector("input").onchange = (e) => { estado.visiveisCat[cat] = e.target.checked; aplicarVisibilidade(); };
-    box.appendChild(l);
+  const cats = [...categoriasDaAba(estado.aba)];
+  for (const [cat] of cats) if (!(cat in estado.visiveisCat)) estado.visiveisCat[cat] = true;
+  // na Armação as camadas vêm em grupos (Paredes, Lajes), cada um com o seu liga/desliga
+  const porGrupo = new Map();
+  for (const [cat, cor] of cats) {
+    const g = estado.aba === "armacao" ? (estado.grupoCat[cat] || "Outros") : "";
+    if (!porGrupo.has(g)) porGrupo.set(g, []);
+    porGrupo.get(g).push([cat, cor]);
+  }
+  for (const [g, lista] of porGrupo) {
+    if (g) {
+      const h = document.createElement("label"); h.className = "grupo";
+      const todos = lista.every(([c]) => estado.visiveisCat[c]);
+      h.innerHTML = `<input type="checkbox" ${todos ? "checked" : ""}>${esc(g)}`;
+      h.querySelector("input").onchange = (e) => { lista.forEach(([c]) => estado.visiveisCat[c] = e.target.checked); montarCategorias(); aplicarVisibilidade(); };
+      box.appendChild(h);
+    }
+    for (const [cat, cor] of lista) {
+      const l = document.createElement("label");
+      l.innerHTML = `<input type="checkbox" ${estado.visiveisCat[cat] ? "checked" : ""}><span class="cor" style="background:${esc(cor)}"></span>${esc(cat)}`;
+      l.querySelector("input").onchange = (e) => { estado.visiveisCat[cat] = e.target.checked; montarCategorias(); aplicarVisibilidade(); };
+      box.appendChild(l);
+    }
   }
 }
 

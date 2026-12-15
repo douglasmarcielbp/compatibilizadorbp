@@ -24,7 +24,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "Térreo",
    "pav_idx": 0,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-Térreo",
@@ -42,7 +43,8 @@
    "pavimento": "Térreo",
    "pav_idx": 0,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-2º Pav (Tipo)",
@@ -65,7 +67,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-2º Pav (Tipo)",
@@ -83,7 +86,8 @@
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-3º Pav",
@@ -106,7 +110,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "3º Pav",
    "pav_idx": 2,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-3º Pav",
@@ -124,7 +129,8 @@
    "pavimento": "3º Pav",
    "pav_idx": 2,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-4º Pav",
@@ -147,7 +153,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "4º Pav",
    "pav_idx": 3,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-4º Pav",
@@ -165,7 +172,8 @@
    "pavimento": "4º Pav",
    "pav_idx": 3,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-5º Pav",
@@ -188,7 +196,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "5º Pav",
    "pav_idx": 4,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-5º Pav",
@@ -206,7 +215,8 @@
    "pavimento": "5º Pav",
    "pav_idx": 4,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-6º Pav",
@@ -229,7 +239,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "6º Pav",
    "pav_idx": 5,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-6º Pav",
@@ -247,7 +258,8 @@
    "pavimento": "6º Pav",
    "pav_idx": 5,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-7º Pav",
@@ -270,7 +282,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "7º Pav",
    "pav_idx": 6,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-7º Pav",
@@ -288,7 +301,8 @@
    "pavimento": "7º Pav",
    "pav_idx": 6,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-8º Pav",
@@ -311,7 +325,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "8º Pav",
    "pav_idx": 7,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-8º Pav",
@@ -329,7 +344,8 @@
    "pavimento": "8º Pav",
    "pav_idx": 7,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-9º Pav",
@@ -352,7 +368,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "9º Pav",
    "pav_idx": 8,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-9º Pav",
@@ -370,7 +387,8 @@
    "pavimento": "9º Pav",
    "pav_idx": 8,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-10º Pav",
@@ -393,7 +411,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "10º Pav",
    "pav_idx": 9,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-10º Pav",
@@ -411,7 +430,8 @@
    "pavimento": "10º Pav",
    "pav_idx": 9,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-11º Pav",
@@ -434,7 +454,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "11º Pav",
    "pav_idx": 10,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-11º Pav",
@@ -452,7 +473,8 @@
    "pavimento": "11º Pav",
    "pav_idx": 10,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-12º Pav",
@@ -475,7 +497,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "12º Pav",
    "pav_idx": 11,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-12º Pav",
@@ -493,7 +516,8 @@
    "pavimento": "12º Pav",
    "pav_idx": 11,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "tela-Cobertura",
@@ -516,7 +540,8 @@
    "categoria": "tela soldada (paredes)",
    "pavimento": "Cobertura",
    "pav_idx": 12,
-   "cor": "#1f7a4d"
+   "cor": "#1f7a4d",
+   "grupo": "Paredes"
   },
   {
    "id": "barras-Cobertura",
@@ -534,7 +559,8 @@
    "pavimento": "Cobertura",
    "pav_idx": 12,
    "cor": "#c0392b",
-   "raio_min": 0.006
+   "raio_min": 0.006,
+   "grupo": "Paredes"
   },
   {
    "id": "laje-inferior-2º Pav (Tipo)",
@@ -557,7 +583,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-3º Pav",
@@ -580,7 +607,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "3º Pav",
    "pav_idx": 2,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-4º Pav",
@@ -603,7 +631,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "4º Pav",
    "pav_idx": 3,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-5º Pav",
@@ -626,7 +655,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "5º Pav",
    "pav_idx": 4,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-6º Pav",
@@ -649,7 +679,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "6º Pav",
    "pav_idx": 5,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-7º Pav",
@@ -672,7 +703,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "7º Pav",
    "pav_idx": 6,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-8º Pav",
@@ -695,7 +727,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "8º Pav",
    "pav_idx": 7,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-9º Pav",
@@ -718,7 +751,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "9º Pav",
    "pav_idx": 8,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-10º Pav",
@@ -741,7 +775,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "10º Pav",
    "pav_idx": 9,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-11º Pav",
@@ -764,7 +799,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "11º Pav",
    "pav_idx": 10,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-12º Pav",
@@ -787,7 +823,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "12º Pav",
    "pav_idx": 11,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-inferior-Cobertura",
@@ -810,7 +847,8 @@
    "categoria": "tela inferior (lajes)",
    "pavimento": "Cobertura",
    "pav_idx": 12,
-   "cor": "#2b6cb0"
+   "cor": "#2b6cb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-2º Pav (Tipo)",
@@ -833,7 +871,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-3º Pav",
@@ -856,7 +895,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "3º Pav",
    "pav_idx": 2,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-4º Pav",
@@ -879,7 +919,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "4º Pav",
    "pav_idx": 3,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-5º Pav",
@@ -902,7 +943,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "5º Pav",
    "pav_idx": 4,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-6º Pav",
@@ -925,7 +967,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "6º Pav",
    "pav_idx": 5,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-7º Pav",
@@ -948,7 +991,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "7º Pav",
    "pav_idx": 6,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-8º Pav",
@@ -971,7 +1015,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "8º Pav",
    "pav_idx": 7,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-9º Pav",
@@ -994,7 +1039,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "9º Pav",
    "pav_idx": 8,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-10º Pav",
@@ -1017,7 +1063,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "10º Pav",
    "pav_idx": 9,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-11º Pav",
@@ -1040,7 +1087,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "11º Pav",
    "pav_idx": 10,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-12º Pav",
@@ -1063,7 +1111,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "12º Pav",
    "pav_idx": 11,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-superior-Cobertura",
@@ -1086,7 +1135,8 @@
    "categoria": "tela superior (lajes)",
    "pavimento": "Cobertura",
    "pav_idx": 12,
-   "cor": "#7b4fb0"
+   "cor": "#7b4fb0",
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-2º Pav (Tipo)",
@@ -1104,7 +1154,8 @@
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-3º Pav",
@@ -1122,7 +1173,8 @@
    "pavimento": "3º Pav",
    "pav_idx": 2,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-4º Pav",
@@ -1140,7 +1192,8 @@
    "pavimento": "4º Pav",
    "pav_idx": 3,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-5º Pav",
@@ -1158,7 +1211,8 @@
    "pavimento": "5º Pav",
    "pav_idx": 4,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-6º Pav",
@@ -1176,7 +1230,8 @@
    "pavimento": "6º Pav",
    "pav_idx": 5,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-7º Pav",
@@ -1194,7 +1249,8 @@
    "pavimento": "7º Pav",
    "pav_idx": 6,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-8º Pav",
@@ -1212,7 +1268,8 @@
    "pavimento": "8º Pav",
    "pav_idx": 7,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-9º Pav",
@@ -1230,7 +1287,8 @@
    "pavimento": "9º Pav",
    "pav_idx": 8,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-10º Pav",
@@ -1248,7 +1306,8 @@
    "pavimento": "10º Pav",
    "pav_idx": 9,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-11º Pav",
@@ -1266,7 +1325,8 @@
    "pavimento": "11º Pav",
    "pav_idx": 10,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-12º Pav",
@@ -1284,7 +1344,8 @@
    "pavimento": "12º Pav",
    "pav_idx": 11,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   },
   {
    "id": "laje-barras-Cobertura",
@@ -1302,7 +1363,8 @@
    "pavimento": "Cobertura",
    "pav_idx": 12,
    "cor": "#d35400",
-   "raio_min": 0.005
+   "raio_min": 0.005,
+   "grupo": "Lajes"
   }
  ],
  "pavimentos": [
