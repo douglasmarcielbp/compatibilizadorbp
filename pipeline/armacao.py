@@ -355,6 +355,8 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
         paredes = planta["paredes"]
         telas, barras, feitos = [], [], []
         area_tela, comp_barra = 0.0, {}
+        # para o visualizador: a parede de cada fio/barra e os painéis de tela (quadriláteros)
+        ids_par, tela_pid, barra_pid, paineis = [], [], [], []
         for num, pos, seta in etiquetas_planta(des_planta):
             v = vistas.get(num)
             if v is None:
@@ -376,6 +378,8 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
             if chave in feitos or chave2 in feitos:
                 continue
             feitos.append(chave)
+            pid = len(ids_par)
+            ids_par.append(f"PAR.{num:02d}")
             saida["relatorio"].append({"parede": num, "planta": grupo["planta"], "situacao": "ok", "pontuacao": round(sc, 3), "origem": [round(float(origem[0]), 2), round(float(origem[1]), 2)], "direcao": [round(float(dir_u[0])), round(float(dir_u[1]))],
                                        "comprimento": round(v.comprimento, 2), "telas": len(v.telas), "barras": len(v.barras)})
             P = lambda u, vv: (origem[0] + dir_u[0] * u, origem[1] + dir_u[1] * u, vv)
@@ -384,9 +388,16 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
                 esp = ESPACAMENTO_TELA.get(tipo, 0.10)
                 for a, b in _malha_tela(u0, v0, u1, v1, esp, v.aberturas):
                     telas.append((P(*a), P(*b)))
+                    tela_pid.append(pid)
+                paineis.append(((P(u0, v0), P(u1, v0), P(u1, v1), P(u0, v1)), pid))
             for a, b, d in v.barras:
                 barras.append((P(*a), P(*b), d))
+                barra_pid.append(pid)
                 comp_barra[d] = comp_barra.get(d, 0.0) + math.dist(a, b)
+        saida.setdefault("detalhe", {})[grupo["planta"]] = {"paredes": ids_par, "tela_pid": tela_pid,
+                                                            "barra_pid": barra_pid, "paineis": paineis}
+        saida.setdefault("planta_do_nivel", {}).update({n: grupo["planta"] for n in grupo["pavimentos"]})
+        saida.setdefault("z0_do_nivel", {}).update({n: niveis[n] + dz for n in grupo["pavimentos"] if n in niveis})
         for nome in grupo["pavimentos"]:
             if nome not in niveis:
                 continue
@@ -563,17 +574,20 @@ def armacao_lajes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[dict
         lido = ler_prancha_laje(ler_dwg(arq, cache), escala, tam)
         A = lambda p: _alinhar_ponto(p, alin)
         inf, sup, barras, area = [], [], [], 0.0
+        pain_inf, pain_sup = [], []  # quadriláteros dos painéis (visualização simplificada)
         for t in lido["inferior"]:
             x0, y0, x1, y1 = t["caixa"]
             area += (x1 - x0) * (y1 - y0)
             for a, b in _grade(x0, y0, x1, y1, ESPACAMENTO_TELA.get(t["tela"], 0.10)):
                 inf.append(((*A(a), -h + cob), (*A(b), -h + cob)))
+            pain_inf.append(tuple((*A(c), -h + cob) for c in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))))
         for t in lido["superior"]:
             x0, y0, x1, y1 = t["caixa"]
             esp = ESPACAMENTO_TELA.get(t["tela"], 0.10)
             area += (x1 - x0) * (y1 - y0)
             for a, b in _grade(x0, y0, x1, y1, esp):
                 sup.append(((*A(a), -cob), (*A(b), -cob)))
+            pain_sup.append(tuple((*A(c), -cob) for c in ((x0, y0), (x1, y0), (x1, y1), (x0, y1))))
             if t["dobra"] and paredes is not None:
                 # tela "TS" em L: a aba desce na parede pelo lado comprido mais perto do eixo de uma parede
                 lados = ([((x0, y0), (x1, y0)), ((x0, y1), (x1, y1))] if (x1 - x0) >= (y1 - y0)
@@ -588,6 +602,7 @@ def armacao_lajes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[dict
                     sup.append(((*q, -cob), (*q, -cob - L)))
                 for zz in np.arange(esp / 2, L, esp):
                     sup.append(((*A(p0), -cob - zz), (*A(p1), -cob - zz)))
+                pain_sup.append(((*A(p0), -cob), (*A(p1), -cob), (*A(p1), -cob - L), (*A(p0), -cob - L)))
         comp_b: dict = {}
         for a, b, d in lido["reforco_inferior"]:
             barras.append(((*A(a), -h + cob + 0.01), (*A(b), -h + cob + 0.01), d))
@@ -602,6 +617,8 @@ def armacao_lajes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[dict
             saida["barras"][nome] = [mv(s) for s in barras]
             saida["tela_m2"][nome] = area
             saida["barra_m"][nome] = dict(comp_b)
+            saida.setdefault("paineis_inferior", {})[nome] = [tuple((c[0], c[1], c[2] + zl) for c in q) for q in pain_inf]
+            saida.setdefault("paineis_superior", {})[nome] = [tuple((c[0], c[1], c[2] + zl) for c in q) for q in pain_sup]
     return saida
 
 

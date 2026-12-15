@@ -1,6 +1,6 @@
 {
  "disciplina": "armacao",
- "bytes": 1442860,
+ "bytes": 1687172,
  "arquivo": "armacao.b64.txt",
  "camadas": [
   {
@@ -21,30 +21,224 @@
     68844
    ],
    "n": 5737,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-Térreo-painel",
+   "grupo": "Paredes",
    "pavimento": "Térreo",
    "pav_idx": 0,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    68844,
+    11474
+   ]
   },
   {
-   "id": "barras-Térreo",
+   "id": "tela-Térreo-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    0.125,
+    -7.482186660274261
+   ],
+   "max": [
+    8.713660683486406,
+    3.170269833681796,
+    7.478899265336674
+   ],
+   "pos": [
+    80320,
+    3024
+   ],
+   "idx": [
+    83344,
+    1512,
+    "Uint16"
+   ],
+   "nVert": 504,
+   "nTri": 252,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    84856,
+    252
+   ]
+  },
+  {
+   "id": "barras-8,0-Térreo",
    "tipo": "tubos",
    "seg": [
-    68844,
+    85108,
     6120
    ],
    "raio": [
-    74964,
+    91228,
     1020
    ],
    "n": 255,
-   "categoria": "armadura complementar",
-   "pavimento": "Térreo",
-   "pav_idx": 0,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "Térreo",
+   "pav_idx": 0,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    92248,
+    510
+   ]
   },
   {
    "id": "tela-2º Pav (Tipo)",
@@ -60,34 +254,228 @@
     7.478899265336674
    ],
    "pos": [
-    75984,
+    92760,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-2º Pav (Tipo)-painel",
+   "grupo": "Paredes",
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    161244,
+    11414
+   ]
   },
   {
-   "id": "barras-2º Pav (Tipo)",
+   "id": "tela-2º Pav (Tipo)-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    2.825,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    5.825,
+    7.478899265336674
+   ],
+   "pos": [
+    172660,
+    2928
+   ],
+   "idx": [
+    175588,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    177052,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-2º Pav (Tipo)",
    "tipo": "tubos",
    "seg": [
-    144468,
+    177296,
     6216
    ],
    "raio": [
-    150684,
+    183512,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "2º Pav (Tipo)",
-   "pav_idx": 1,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    184548,
+    518
+   ]
   },
   {
    "id": "tela-3º Pav",
@@ -103,34 +491,228 @@
     7.478899265336674
    ],
    "pos": [
-    151720,
+    185068,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-3º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "3º Pav",
    "pav_idx": 2,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    253552,
+    11414
+   ]
   },
   {
-   "id": "barras-3º Pav",
+   "id": "tela-3º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    5.525,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    8.525,
+    7.478899265336674
+   ],
+   "pos": [
+    264968,
+    2928
+   ],
+   "idx": [
+    267896,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    269360,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-3º Pav",
    "tipo": "tubos",
    "seg": [
-    220204,
+    269604,
     6216
    ],
    "raio": [
-    226420,
+    275820,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "3º Pav",
-   "pav_idx": 2,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "3º Pav",
+   "pav_idx": 2,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    276856,
+    518
+   ]
   },
   {
    "id": "tela-4º Pav",
@@ -146,34 +728,228 @@
     7.478899265336674
    ],
    "pos": [
-    227456,
+    277376,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-4º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "4º Pav",
    "pav_idx": 3,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    345860,
+    11414
+   ]
   },
   {
-   "id": "barras-4º Pav",
+   "id": "tela-4º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    8.225,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    11.225,
+    7.478899265336674
+   ],
+   "pos": [
+    357276,
+    2928
+   ],
+   "idx": [
+    360204,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    361668,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-4º Pav",
    "tipo": "tubos",
    "seg": [
-    295940,
+    361912,
     6216
    ],
    "raio": [
-    302156,
+    368128,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "4º Pav",
-   "pav_idx": 3,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "4º Pav",
+   "pav_idx": 3,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    369164,
+    518
+   ]
   },
   {
    "id": "tela-5º Pav",
@@ -189,34 +965,228 @@
     7.478899265336674
    ],
    "pos": [
-    303192,
+    369684,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-5º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "5º Pav",
    "pav_idx": 4,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    438168,
+    11414
+   ]
   },
   {
-   "id": "barras-5º Pav",
+   "id": "tela-5º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    10.925,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    13.925,
+    7.478899265336674
+   ],
+   "pos": [
+    449584,
+    2928
+   ],
+   "idx": [
+    452512,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    453976,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-5º Pav",
    "tipo": "tubos",
    "seg": [
-    371676,
+    454220,
     6216
    ],
    "raio": [
-    377892,
+    460436,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "5º Pav",
-   "pav_idx": 4,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "5º Pav",
+   "pav_idx": 4,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    461472,
+    518
+   ]
   },
   {
    "id": "tela-6º Pav",
@@ -232,34 +1202,228 @@
     7.478899265336674
    ],
    "pos": [
-    378928,
+    461992,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-6º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "6º Pav",
    "pav_idx": 5,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    530476,
+    11414
+   ]
   },
   {
-   "id": "barras-6º Pav",
+   "id": "tela-6º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    13.625,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    16.625,
+    7.478899265336674
+   ],
+   "pos": [
+    541892,
+    2928
+   ],
+   "idx": [
+    544820,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    546284,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-6º Pav",
    "tipo": "tubos",
    "seg": [
-    447412,
+    546528,
     6216
    ],
    "raio": [
-    453628,
+    552744,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "6º Pav",
-   "pav_idx": 5,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "6º Pav",
+   "pav_idx": 5,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    553780,
+    518
+   ]
   },
   {
    "id": "tela-7º Pav",
@@ -275,34 +1439,228 @@
     7.478899265336674
    ],
    "pos": [
-    454664,
+    554300,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-7º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "7º Pav",
    "pav_idx": 6,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    622784,
+    11414
+   ]
   },
   {
-   "id": "barras-7º Pav",
+   "id": "tela-7º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    16.325,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    19.325,
+    7.478899265336674
+   ],
+   "pos": [
+    634200,
+    2928
+   ],
+   "idx": [
+    637128,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    638592,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-7º Pav",
    "tipo": "tubos",
    "seg": [
-    523148,
+    638836,
     6216
    ],
    "raio": [
-    529364,
+    645052,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "7º Pav",
-   "pav_idx": 6,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "7º Pav",
+   "pav_idx": 6,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    646088,
+    518
+   ]
   },
   {
    "id": "tela-8º Pav",
@@ -318,34 +1676,228 @@
     7.478899265336674
    ],
    "pos": [
-    530400,
+    646608,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-8º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "8º Pav",
    "pav_idx": 7,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    715092,
+    11414
+   ]
   },
   {
-   "id": "barras-8º Pav",
+   "id": "tela-8º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    19.025,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    22.025,
+    7.478899265336674
+   ],
+   "pos": [
+    726508,
+    2928
+   ],
+   "idx": [
+    729436,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    730900,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-8º Pav",
    "tipo": "tubos",
    "seg": [
-    598884,
+    731144,
     6216
    ],
    "raio": [
-    605100,
+    737360,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "8º Pav",
-   "pav_idx": 7,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "8º Pav",
+   "pav_idx": 7,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    738396,
+    518
+   ]
   },
   {
    "id": "tela-9º Pav",
@@ -361,34 +1913,228 @@
     7.478899265336674
    ],
    "pos": [
-    606136,
+    738916,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-9º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "9º Pav",
    "pav_idx": 8,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    807400,
+    11414
+   ]
   },
   {
-   "id": "barras-9º Pav",
+   "id": "tela-9º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    21.725,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    24.725,
+    7.478899265336674
+   ],
+   "pos": [
+    818816,
+    2928
+   ],
+   "idx": [
+    821744,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    823208,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-9º Pav",
    "tipo": "tubos",
    "seg": [
-    674620,
+    823452,
     6216
    ],
    "raio": [
-    680836,
+    829668,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "9º Pav",
-   "pav_idx": 8,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "9º Pav",
+   "pav_idx": 8,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    830704,
+    518
+   ]
   },
   {
    "id": "tela-10º Pav",
@@ -404,34 +2150,228 @@
     7.478899265336674
    ],
    "pos": [
-    681872,
+    831224,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-10º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "10º Pav",
    "pav_idx": 9,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    899708,
+    11414
+   ]
   },
   {
-   "id": "barras-10º Pav",
+   "id": "tela-10º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    24.425,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    27.425,
+    7.478899265336674
+   ],
+   "pos": [
+    911124,
+    2928
+   ],
+   "idx": [
+    914052,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    915516,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-10º Pav",
    "tipo": "tubos",
    "seg": [
-    750356,
+    915760,
     6216
    ],
    "raio": [
-    756572,
+    921976,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "10º Pav",
-   "pav_idx": 9,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "10º Pav",
+   "pav_idx": 9,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    923012,
+    518
+   ]
   },
   {
    "id": "tela-11º Pav",
@@ -447,34 +2387,228 @@
     7.478899265336674
    ],
    "pos": [
-    757608,
+    923532,
     68484
    ],
    "n": 5707,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-11º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "11º Pav",
    "pav_idx": 10,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    992016,
+    11414
+   ]
   },
   {
-   "id": "barras-11º Pav",
+   "id": "tela-11º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271089835905004,
+    27.125,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999999999993,
+    30.125,
+    7.478899265336674
+   ],
+   "pos": [
+    1003432,
+    2928
+   ],
+   "idx": [
+    1006360,
+    1464,
+    "Uint16"
+   ],
+   "nVert": 488,
+   "nTri": 244,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    1007824,
+    244
+   ]
+  },
+  {
+   "id": "barras-8,0-11º Pav",
    "tipo": "tubos",
    "seg": [
-    826092,
+    1008068,
     6216
    ],
    "raio": [
-    832308,
+    1014284,
     1036
    ],
    "n": 259,
-   "categoria": "armadura complementar",
-   "pavimento": "11º Pav",
-   "pav_idx": 10,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "11º Pav",
+   "pav_idx": 10,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.03",
+    "PAR.04",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.29",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.03",
+    "PAR.03",
+    "PAR.03",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    1015320,
+    518
+   ]
   },
   {
    "id": "tela-12º Pav",
@@ -490,34 +2624,213 @@
     7.47889926533667
    ],
    "pos": [
-    833344,
+    1015840,
     57852
    ],
    "n": 4821,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-12º Pav-painel",
+   "grupo": "Paredes",
    "pavimento": "12º Pav",
    "pav_idx": 11,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.34",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    1073692,
+    9642
+   ]
   },
   {
-   "id": "barras-12º Pav",
+   "id": "tela-12º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.271090042145387,
+    29.825,
+    -7.482186660274261
+   ],
+   "max": [
+    8.274999793759608,
+    32.825,
+    7.47889926533667
+   ],
+   "pos": [
+    1083336,
+    2592
+   ],
+   "idx": [
+    1085928,
+    1296,
+    "Uint16"
+   ],
+   "nVert": 432,
+   "nTri": 216,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.34",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    1087224,
+    216
+   ]
+  },
+  {
+   "id": "barras-8,0-12º Pav",
    "tipo": "tubos",
    "seg": [
-    891196,
+    1087440,
     5736
    ],
    "raio": [
-    896932,
+    1093176,
     956
    ],
    "n": 239,
-   "categoria": "armadura complementar",
-   "pavimento": "12º Pav",
-   "pav_idx": 11,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "12º Pav",
+   "pav_idx": 11,
+   "rotulos": [
+    "PAR.01",
+    "PAR.15",
+    "PAR.02",
+    "PAR.05",
+    "PAR.06",
+    "PAR.07",
+    "PAR.08",
+    "PAR.09",
+    "PAR.12",
+    "PAR.13",
+    "PAR.14",
+    "PAR.16",
+    "PAR.18",
+    "PAR.20",
+    "PAR.24",
+    "PAR.25",
+    "PAR.23",
+    "PAR.31",
+    "PAR.27",
+    "PAR.28",
+    "PAR.26",
+    "PAR.30",
+    "PAR.34",
+    "PAR.22",
+    "PAR.32",
+    "PAR.33",
+    "PAR.18",
+    "PAR.14",
+    "PAR.15",
+    "PAR.10",
+    "PAR.02",
+    "PAR.02",
+    "PAR.02",
+    "PAR.17",
+    "PAR.16",
+    "PAR.17",
+    "PAR.19",
+    "PAR.19",
+    "PAR.21",
+    "PAR.21",
+    "PAR.29",
+    "PAR.35",
+    "PAR.35"
+   ],
+   "ids": [
+    1094132,
+    478
+   ]
   },
   {
    "id": "tela-Cobertura",
@@ -533,34 +2846,185 @@
     8.123500000000016
    ],
    "pos": [
-    897888,
+    1094612,
     18840
    ],
    "n": 1570,
-   "categoria": "tela soldada (paredes)",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "lod": "tela-Cobertura-painel",
+   "grupo": "Paredes",
    "pavimento": "Cobertura",
    "pav_idx": 12,
-   "cor": "#1f7a4d",
-   "grupo": "Paredes"
+   "rotulos": [
+    "PAR.01",
+    "PAR.02",
+    "PAR.03",
+    "PAR.07",
+    "PAR.08",
+    "PAR.06",
+    "PAR.09",
+    "PAR.10",
+    "PAR.11",
+    "PAR.11",
+    "PAR.12",
+    "PAR.12",
+    "PAR.15",
+    "PAR.17",
+    "PAR.14",
+    "PAR.14",
+    "PAR.12",
+    "PAR.12",
+    "PAR.18"
+   ],
+   "ids": [
+    1113452,
+    3140
+   ]
   },
   {
-   "id": "barras-Cobertura",
-   "tipo": "tubos",
-   "seg": [
-    916728,
-    1248
+   "id": "tela-Cobertura-painel",
+   "tipo": "malha",
+   "min": [
+    -8.915999999999984,
+    32.171499999999995,
+    -8.128500000000193
    ],
-   "raio": [
-    917976,
-    208
+   "max": [
+    8.913499999999987,
+    33.875,
+    8.123500000000016
    ],
-   "n": 52,
-   "categoria": "armadura complementar",
+   "pos": [
+    1116592,
+    1608
+   ],
+   "idx": [
+    1118200,
+    804,
+    "Uint16"
+   ],
+   "nVert": 268,
+   "nTri": 134,
+   "tipo_lod": "painel",
+   "categoria": "tela Q113 Ø3,8 (paredes)",
+   "cor": "#3f8f63",
+   "grupo": "Paredes",
    "pavimento": "Cobertura",
    "pav_idx": 12,
+   "rotulos": [
+    "PAR.01",
+    "PAR.02",
+    "PAR.03",
+    "PAR.07",
+    "PAR.08",
+    "PAR.06",
+    "PAR.09",
+    "PAR.10",
+    "PAR.11",
+    "PAR.11",
+    "PAR.12",
+    "PAR.12",
+    "PAR.15",
+    "PAR.17",
+    "PAR.14",
+    "PAR.14",
+    "PAR.12",
+    "PAR.12",
+    "PAR.18"
+   ],
+   "ids": [
+    1119004,
+    134
+   ]
+  },
+  {
+   "id": "barras-8,0-Cobertura",
+   "tipo": "tubos",
+   "seg": [
+    1119140,
+    96
+   ],
+   "raio": [
+    1119236,
+    16
+   ],
+   "n": 4,
+   "categoria": "barras Ø8,0 (paredes)",
    "cor": "#c0392b",
    "raio_min": 0.006,
-   "grupo": "Paredes"
+   "grupo": "Paredes",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "rotulos": [
+    "PAR.01",
+    "PAR.02",
+    "PAR.03",
+    "PAR.07",
+    "PAR.08",
+    "PAR.06",
+    "PAR.09",
+    "PAR.10",
+    "PAR.11",
+    "PAR.11",
+    "PAR.12",
+    "PAR.12",
+    "PAR.15",
+    "PAR.17",
+    "PAR.14",
+    "PAR.14",
+    "PAR.12",
+    "PAR.12",
+    "PAR.18"
+   ],
+   "ids": [
+    1119252,
+    8
+   ]
+  },
+  {
+   "id": "barras-10,0-Cobertura",
+   "tipo": "tubos",
+   "seg": [
+    1119260,
+    1152
+   ],
+   "raio": [
+    1120412,
+    192
+   ],
+   "n": 48,
+   "categoria": "barras Ø10,0 (paredes)",
+   "cor": "#8e44ad",
+   "raio_min": 0.006,
+   "grupo": "Paredes",
+   "pavimento": "Cobertura",
+   "pav_idx": 12,
+   "rotulos": [
+    "PAR.01",
+    "PAR.02",
+    "PAR.03",
+    "PAR.07",
+    "PAR.08",
+    "PAR.06",
+    "PAR.09",
+    "PAR.10",
+    "PAR.11",
+    "PAR.11",
+    "PAR.12",
+    "PAR.12",
+    "PAR.15",
+    "PAR.17",
+    "PAR.14",
+    "PAR.14",
+    "PAR.12",
+    "PAR.12",
+    "PAR.18"
+   ],
+   "ids": [
+    1120604,
+    96
+   ]
   },
   {
    "id": "laje-inferior-2º Pav (Tipo)",
@@ -576,15 +3040,47 @@
     7.469999999999994
    ],
    "pos": [
-    918184,
+    1120700,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-2º Pav (Tipo)-painel",
+   "grupo": "Lajes",
    "pavimento": "2º Pav (Tipo)",
-   "pav_idx": 1,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 1
+  },
+  {
+   "id": "laje-inferior-2º Pav (Tipo)-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    2.72,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    2.72,
+    7.469999999999994
+   ],
+   "pos": [
+    1136948,
+    552
+   ],
+   "idx": [
+    1137500,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1
   },
   {
    "id": "laje-inferior-3º Pav",
@@ -600,15 +3096,47 @@
     7.469999999999994
    ],
    "pos": [
-    934432,
+    1137776,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-3º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "3º Pav",
-   "pav_idx": 2,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 2
+  },
+  {
+   "id": "laje-inferior-3º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    5.42,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    5.42,
+    7.469999999999994
+   ],
+   "pos": [
+    1154024,
+    552
+   ],
+   "idx": [
+    1154576,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "3º Pav",
+   "pav_idx": 2
   },
   {
    "id": "laje-inferior-4º Pav",
@@ -624,15 +3152,47 @@
     7.469999999999994
    ],
    "pos": [
-    950680,
+    1154852,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-4º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "4º Pav",
-   "pav_idx": 3,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 3
+  },
+  {
+   "id": "laje-inferior-4º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    8.12,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    8.12,
+    7.469999999999994
+   ],
+   "pos": [
+    1171100,
+    552
+   ],
+   "idx": [
+    1171652,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "4º Pav",
+   "pav_idx": 3
   },
   {
    "id": "laje-inferior-5º Pav",
@@ -648,15 +3208,47 @@
     7.469999999999994
    ],
    "pos": [
-    966928,
+    1171928,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-5º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "5º Pav",
-   "pav_idx": 4,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 4
+  },
+  {
+   "id": "laje-inferior-5º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    10.82,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    10.82,
+    7.469999999999994
+   ],
+   "pos": [
+    1188176,
+    552
+   ],
+   "idx": [
+    1188728,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "5º Pav",
+   "pav_idx": 4
   },
   {
    "id": "laje-inferior-6º Pav",
@@ -672,15 +3264,47 @@
     7.469999999999994
    ],
    "pos": [
-    983176,
+    1189004,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-6º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "6º Pav",
-   "pav_idx": 5,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 5
+  },
+  {
+   "id": "laje-inferior-6º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    13.52,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    13.52,
+    7.469999999999994
+   ],
+   "pos": [
+    1205252,
+    552
+   ],
+   "idx": [
+    1205804,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "6º Pav",
+   "pav_idx": 5
   },
   {
    "id": "laje-inferior-7º Pav",
@@ -696,15 +3320,47 @@
     7.469999999999994
    ],
    "pos": [
-    999424,
+    1206080,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-7º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "7º Pav",
-   "pav_idx": 6,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 6
+  },
+  {
+   "id": "laje-inferior-7º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    16.220000000000002,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    16.220000000000002,
+    7.469999999999994
+   ],
+   "pos": [
+    1222328,
+    552
+   ],
+   "idx": [
+    1222880,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "7º Pav",
+   "pav_idx": 6
   },
   {
    "id": "laje-inferior-8º Pav",
@@ -720,15 +3376,47 @@
     7.469999999999994
    ],
    "pos": [
-    1015672,
+    1223156,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-8º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "8º Pav",
-   "pav_idx": 7,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 7
+  },
+  {
+   "id": "laje-inferior-8º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    18.92,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    18.92,
+    7.469999999999994
+   ],
+   "pos": [
+    1239404,
+    552
+   ],
+   "idx": [
+    1239956,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "8º Pav",
+   "pav_idx": 7
   },
   {
    "id": "laje-inferior-9º Pav",
@@ -744,15 +3432,47 @@
     7.469999999999994
    ],
    "pos": [
-    1031920,
+    1240232,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-9º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "9º Pav",
-   "pav_idx": 8,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 8
+  },
+  {
+   "id": "laje-inferior-9º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    21.620000000000005,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    21.620000000000005,
+    7.469999999999994
+   ],
+   "pos": [
+    1256480,
+    552
+   ],
+   "idx": [
+    1257032,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "9º Pav",
+   "pav_idx": 8
   },
   {
    "id": "laje-inferior-10º Pav",
@@ -768,15 +3488,47 @@
     7.469999999999994
    ],
    "pos": [
-    1048168,
+    1257308,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-10º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "10º Pav",
-   "pav_idx": 9,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 9
+  },
+  {
+   "id": "laje-inferior-10º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    24.320000000000004,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    24.320000000000004,
+    7.469999999999994
+   ],
+   "pos": [
+    1273556,
+    552
+   ],
+   "idx": [
+    1274108,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "10º Pav",
+   "pav_idx": 9
   },
   {
    "id": "laje-inferior-11º Pav",
@@ -792,15 +3544,47 @@
     7.469999999999994
    ],
    "pos": [
-    1064416,
+    1274384,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-11º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "11º Pav",
-   "pav_idx": 10,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 10
+  },
+  {
+   "id": "laje-inferior-11º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    27.020000000000003,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    27.020000000000003,
+    7.469999999999994
+   ],
+   "pos": [
+    1290632,
+    552
+   ],
+   "idx": [
+    1291184,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "11º Pav",
+   "pav_idx": 10
   },
   {
    "id": "laje-inferior-12º Pav",
@@ -816,15 +3600,47 @@
     7.469999999999994
    ],
    "pos": [
-    1080664,
+    1291460,
     16248
    ],
    "n": 1354,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-12º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "12º Pav",
-   "pav_idx": 11,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 11
+  },
+  {
+   "id": "laje-inferior-12º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    29.720000000000002,
+    -7.470000000000259
+   ],
+   "max": [
+    8.260000206240374,
+    29.720000000000002,
+    7.469999999999994
+   ],
+   "pos": [
+    1307708,
+    552
+   ],
+   "idx": [
+    1308260,
+    276,
+    "Uint16"
+   ],
+   "nVert": 92,
+   "nTri": 46,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "12º Pav",
+   "pav_idx": 11
   },
   {
    "id": "laje-inferior-Cobertura",
@@ -840,15 +3656,47 @@
     7.469999999999994
    ],
    "pos": [
-    1096912,
+    1308536,
     21192
    ],
    "n": 1766,
-   "categoria": "tela inferior (lajes)",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-inferior-Cobertura-painel",
+   "grupo": "Lajes",
    "pavimento": "Cobertura",
-   "pav_idx": 12,
-   "cor": "#2b6cb0",
-   "grupo": "Lajes"
+   "pav_idx": 12
+  },
+  {
+   "id": "laje-inferior-Cobertura-painel",
+   "tipo": "malha",
+   "min": [
+    -8.259999999999994,
+    32.42,
+    -7.470000000000273
+   ],
+   "max": [
+    8.260000206240374,
+    32.42,
+    7.469999999999994
+   ],
+   "pos": [
+    1329728,
+    768
+   ],
+   "idx": [
+    1330496,
+    384,
+    "Uint16"
+   ],
+   "nVert": 128,
+   "nTri": 64,
+   "tipo_lod": "painel",
+   "categoria": "tela inferior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "Cobertura",
+   "pav_idx": 12
   },
   {
    "id": "laje-superior-2º Pav (Tipo)",
@@ -864,15 +3712,47 @@
     7.435000000000069
    ],
    "pos": [
-    1118104,
+    1330880,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-2º Pav (Tipo)-painel",
+   "grupo": "Lajes",
    "pavimento": "2º Pav (Tipo)",
-   "pav_idx": 1,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 1
+  },
+  {
+   "id": "laje-superior-2º Pav (Tipo)-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    2.7800000000000002,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    2.7800000000000002,
+    7.435000000000069
+   ],
+   "pos": [
+    1357328,
+    1752
+   ],
+   "idx": [
+    1359080,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "2º Pav (Tipo)",
+   "pav_idx": 1
   },
   {
    "id": "laje-superior-3º Pav",
@@ -888,15 +3768,47 @@
     7.435000000000069
    ],
    "pos": [
-    1144552,
+    1359956,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-3º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "3º Pav",
-   "pav_idx": 2,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 2
+  },
+  {
+   "id": "laje-superior-3º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    5.48,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    5.48,
+    7.435000000000069
+   ],
+   "pos": [
+    1386404,
+    1752
+   ],
+   "idx": [
+    1388156,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "3º Pav",
+   "pav_idx": 2
   },
   {
    "id": "laje-superior-4º Pav",
@@ -912,15 +3824,47 @@
     7.435000000000069
    ],
    "pos": [
-    1171000,
+    1389032,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-4º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "4º Pav",
-   "pav_idx": 3,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 3
+  },
+  {
+   "id": "laje-superior-4º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    8.18,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    8.18,
+    7.435000000000069
+   ],
+   "pos": [
+    1415480,
+    1752
+   ],
+   "idx": [
+    1417232,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "4º Pav",
+   "pav_idx": 3
   },
   {
    "id": "laje-superior-5º Pav",
@@ -936,15 +3880,47 @@
     7.435000000000069
    ],
    "pos": [
-    1197448,
+    1418108,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-5º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "5º Pav",
-   "pav_idx": 4,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 4
+  },
+  {
+   "id": "laje-superior-5º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    10.88,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    10.88,
+    7.435000000000069
+   ],
+   "pos": [
+    1444556,
+    1752
+   ],
+   "idx": [
+    1446308,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "5º Pav",
+   "pav_idx": 4
   },
   {
    "id": "laje-superior-6º Pav",
@@ -960,15 +3936,47 @@
     7.435000000000069
    ],
    "pos": [
-    1223896,
+    1447184,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-6º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "6º Pav",
-   "pav_idx": 5,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 5
+  },
+  {
+   "id": "laje-superior-6º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    13.58,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    13.58,
+    7.435000000000069
+   ],
+   "pos": [
+    1473632,
+    1752
+   ],
+   "idx": [
+    1475384,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "6º Pav",
+   "pav_idx": 5
   },
   {
    "id": "laje-superior-7º Pav",
@@ -984,15 +3992,47 @@
     7.435000000000069
    ],
    "pos": [
-    1250344,
+    1476260,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-7º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "7º Pav",
-   "pav_idx": 6,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 6
+  },
+  {
+   "id": "laje-superior-7º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    16.28,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    16.28,
+    7.435000000000069
+   ],
+   "pos": [
+    1502708,
+    1752
+   ],
+   "idx": [
+    1504460,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "7º Pav",
+   "pav_idx": 6
   },
   {
    "id": "laje-superior-8º Pav",
@@ -1008,15 +4048,47 @@
     7.435000000000069
    ],
    "pos": [
-    1276792,
+    1505336,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-8º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "8º Pav",
-   "pav_idx": 7,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 7
+  },
+  {
+   "id": "laje-superior-8º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    18.98,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    18.98,
+    7.435000000000069
+   ],
+   "pos": [
+    1531784,
+    1752
+   ],
+   "idx": [
+    1533536,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "8º Pav",
+   "pav_idx": 7
   },
   {
    "id": "laje-superior-9º Pav",
@@ -1032,15 +4104,47 @@
     7.435000000000069
    ],
    "pos": [
-    1303240,
+    1534412,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-9º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "9º Pav",
-   "pav_idx": 8,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 8
+  },
+  {
+   "id": "laje-superior-9º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    21.680000000000003,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    21.680000000000003,
+    7.435000000000069
+   ],
+   "pos": [
+    1560860,
+    1752
+   ],
+   "idx": [
+    1562612,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "9º Pav",
+   "pav_idx": 8
   },
   {
    "id": "laje-superior-10º Pav",
@@ -1056,15 +4160,47 @@
     7.435000000000069
    ],
    "pos": [
-    1329688,
+    1563488,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-10º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "10º Pav",
-   "pav_idx": 9,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 9
+  },
+  {
+   "id": "laje-superior-10º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    24.380000000000003,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    24.380000000000003,
+    7.435000000000069
+   ],
+   "pos": [
+    1589936,
+    1752
+   ],
+   "idx": [
+    1591688,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "10º Pav",
+   "pav_idx": 9
   },
   {
    "id": "laje-superior-11º Pav",
@@ -1080,15 +4216,47 @@
     7.435000000000069
    ],
    "pos": [
-    1356136,
+    1592564,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-11º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "11º Pav",
-   "pav_idx": 10,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 10
+  },
+  {
+   "id": "laje-superior-11º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    27.080000000000002,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    27.080000000000002,
+    7.435000000000069
+   ],
+   "pos": [
+    1619012,
+    1752
+   ],
+   "idx": [
+    1620764,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "11º Pav",
+   "pav_idx": 10
   },
   {
    "id": "laje-superior-12º Pav",
@@ -1104,15 +4272,47 @@
     7.435000000000069
    ],
    "pos": [
-    1382584,
+    1621640,
     26448
    ],
    "n": 2204,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-12º Pav-painel",
+   "grupo": "Lajes",
    "pavimento": "12º Pav",
-   "pav_idx": 11,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 11
+  },
+  {
+   "id": "laje-superior-12º Pav-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    29.78,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    29.78,
+    7.435000000000069
+   ],
+   "pos": [
+    1648088,
+    1752
+   ],
+   "idx": [
+    1649840,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "12º Pav",
+   "pav_idx": 11
   },
   {
    "id": "laje-superior-Cobertura",
@@ -1128,243 +4328,275 @@
     7.435000000000069
    ],
    "pos": [
-    1409032,
+    1650716,
     26772
    ],
    "n": 2231,
-   "categoria": "tela superior (lajes)",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "lod": "laje-superior-Cobertura-painel",
+   "grupo": "Lajes",
    "pavimento": "Cobertura",
-   "pav_idx": 12,
-   "cor": "#7b4fb0",
-   "grupo": "Lajes"
+   "pav_idx": 12
   },
   {
-   "id": "laje-barras-2º Pav (Tipo)",
+   "id": "laje-superior-Cobertura-painel",
+   "tipo": "malha",
+   "min": [
+    -8.230000000000008,
+    32.48,
+    -7.440000000000258
+   ],
+   "max": [
+    8.230000206240373,
+    32.48,
+    7.435000000000069
+   ],
+   "pos": [
+    1677488,
+    1752
+   ],
+   "idx": [
+    1679240,
+    876,
+    "Uint16"
+   ],
+   "nVert": 292,
+   "nTri": 146,
+   "tipo_lod": "painel",
+   "categoria": "tela superior Q113 Ø3,8 (lajes)",
+   "cor": "#3f8f63",
+   "grupo": "Lajes",
+   "pavimento": "Cobertura",
+   "pav_idx": 12
+  },
+  {
+   "id": "laje-barras-5,0-2º Pav (Tipo)",
    "tipo": "tubos",
    "seg": [
-    1435804,
+    1680116,
     432
    ],
    "raio": [
-    1436236,
+    1680548,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "2º Pav (Tipo)",
    "pav_idx": 1,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-3º Pav",
+   "id": "laje-barras-5,0-3º Pav",
    "tipo": "tubos",
    "seg": [
-    1436308,
+    1680620,
     432
    ],
    "raio": [
-    1436740,
+    1681052,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "3º Pav",
    "pav_idx": 2,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-4º Pav",
+   "id": "laje-barras-5,0-4º Pav",
    "tipo": "tubos",
    "seg": [
-    1436812,
+    1681124,
     432
    ],
    "raio": [
-    1437244,
+    1681556,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "4º Pav",
    "pav_idx": 3,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-5º Pav",
+   "id": "laje-barras-5,0-5º Pav",
    "tipo": "tubos",
    "seg": [
-    1437316,
+    1681628,
     432
    ],
    "raio": [
-    1437748,
+    1682060,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "5º Pav",
    "pav_idx": 4,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-6º Pav",
+   "id": "laje-barras-5,0-6º Pav",
    "tipo": "tubos",
    "seg": [
-    1437820,
+    1682132,
     432
    ],
    "raio": [
-    1438252,
+    1682564,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "6º Pav",
    "pav_idx": 5,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-7º Pav",
+   "id": "laje-barras-5,0-7º Pav",
    "tipo": "tubos",
    "seg": [
-    1438324,
+    1682636,
     432
    ],
    "raio": [
-    1438756,
+    1683068,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "7º Pav",
    "pav_idx": 6,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-8º Pav",
+   "id": "laje-barras-5,0-8º Pav",
    "tipo": "tubos",
    "seg": [
-    1438828,
+    1683140,
     432
    ],
    "raio": [
-    1439260,
+    1683572,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "8º Pav",
    "pav_idx": 7,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-9º Pav",
+   "id": "laje-barras-5,0-9º Pav",
    "tipo": "tubos",
    "seg": [
-    1439332,
+    1683644,
     432
    ],
    "raio": [
-    1439764,
+    1684076,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "9º Pav",
    "pav_idx": 8,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-10º Pav",
+   "id": "laje-barras-5,0-10º Pav",
    "tipo": "tubos",
    "seg": [
-    1439836,
+    1684148,
     432
    ],
    "raio": [
-    1440268,
+    1684580,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "10º Pav",
    "pav_idx": 9,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-11º Pav",
+   "id": "laje-barras-5,0-11º Pav",
    "tipo": "tubos",
    "seg": [
-    1440340,
+    1684652,
     432
    ],
    "raio": [
-    1440772,
+    1685084,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "11º Pav",
    "pav_idx": 10,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-12º Pav",
+   "id": "laje-barras-5,0-12º Pav",
    "tipo": "tubos",
    "seg": [
-    1440844,
+    1685156,
     432
    ],
    "raio": [
-    1441276,
+    1685588,
     72
    ],
    "n": 18,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "12º Pav",
    "pav_idx": 11,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   },
   {
-   "id": "laje-barras-Cobertura",
+   "id": "laje-barras-5,0-Cobertura",
    "tipo": "tubos",
    "seg": [
-    1441348,
+    1685660,
     1296
    ],
    "raio": [
-    1442644,
+    1686956,
     216
    ],
    "n": 54,
-   "categoria": "reforço inferior (lajes)",
+   "categoria": "reforço Ø5,0 (lajes)",
+   "grupo": "Lajes",
    "pavimento": "Cobertura",
    "pav_idx": 12,
-   "cor": "#d35400",
-   "raio_min": 0.005,
-   "grupo": "Lajes"
+   "cor": "#e67e22",
+   "raio_min": 0.005
   }
  ],
  "pavimentos": [

@@ -42,7 +42,7 @@ class Pacote:
         self.offset += len(b) + pad
         return ini, len(b)
 
-    def adicionar_malha(self, id_: str, posicoes: np.ndarray, indices: np.ndarray, **meta):
+    def adicionar_malha(self, id_: str, posicoes: np.ndarray, indices: np.ndarray, ids_quad=None, **meta):
         posicoes = np.asarray(posicoes, dtype=float).reshape(-1, 3)
         indices = np.asarray(indices).reshape(-1)
         if len(posicoes) == 0 or len(indices) == 0:
@@ -52,31 +52,41 @@ class Pacote:
         idx = indices.astype(np.uint16 if tipo_idx == "Uint16" else np.uint32)
         po, pl = self._add(q)
         io, il = self._add(idx)
+        if ids_quad is not None:  # um índice por quadrilátero (2 triângulos)
+            self._ids(ids_quad, len(idx) // 6, meta)
         self.camadas.append({
             "id": id_, "tipo": "malha", "min": mn, "max": mx,
             "pos": [po, pl], "idx": [io, il, tipo_idx],
             "nVert": int(len(posicoes)), "nTri": int(len(idx) // 3), **meta,
         })
 
-    def adicionar_tubos(self, id_: str, segmentos: np.ndarray, raios: np.ndarray, **meta):
+    def _ids(self, ids, n: int, meta: dict):
+        """Índice (Uint16) de um grupo por segmento: no visualizador, clicar num fio acha a parede."""
+        if ids is not None and len(ids) == n:
+            io, il = self._add(np.asarray(ids, dtype=np.uint16))
+            meta["ids"] = [io, il]
+
+    def adicionar_tubos(self, id_: str, segmentos: np.ndarray, raios: np.ndarray, ids=None, **meta):
         """Segmentos (N,2,3) em coordenadas de cena e raios (N,) em metros -> Float32."""
         seg = np.asarray(segmentos, dtype=np.float32).reshape(-1, 6)
         if len(seg) == 0:
             return
         so, sl = self._add(seg)
         ro, rl = self._add(np.asarray(raios, dtype=np.float32))
+        self._ids(ids, len(seg), meta)
         self.camadas.append({
             "id": id_, "tipo": "tubos", "seg": [so, sl], "raio": [ro, rl],
             "n": int(len(seg)), **meta,
         })
 
-    def adicionar_linhas(self, id_: str, segmentos: np.ndarray, **meta):
+    def adicionar_linhas(self, id_: str, segmentos: np.ndarray, ids=None, **meta):
         """Segmentos (N,2,3) em coordenadas de cena, desenhados como linhas (fios de tela)."""
         seg = np.asarray(segmentos, dtype=float).reshape(-1, 3)
         if len(seg) == 0:
             return
         q, mn, mx = quantizar(seg)
         po, pl = self._add(q)
+        self._ids(ids, len(seg) // 2, meta)
         self.camadas.append({"id": id_, "tipo": "linhas", "min": mn, "max": mx, "pos": [po, pl],
                              "n": int(len(seg) // 2), **meta})
 
