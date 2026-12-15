@@ -16,6 +16,7 @@ ABA_POR_REGRA = {
     "vao_sem_esquadria": "arquitetura", "vao_diferente": "arquitetura",
     "esquadria_sem_vao": "arquitetura", "parede_arq_x_est": "arquitetura",
     "cruzamento_laje": "eletrica",
+    "furo_x_barra": "armacao", "furo_sem_reforco": "armacao",
 }
 ABA_POR_DISCIPLINA = {"Hidrossanitária": "hidrossanitaria", "Elétrica": "eletrica",
                       "Climatização": "climatizacao", "GLP": "glp", "Arquitetura": "arquitetura"}
@@ -24,14 +25,17 @@ ABA_POR_DISCIPLINA = {"Hidrossanitária": "hidrossanitaria", "Elétrica": "eletr
 NAO_DETECTADO = "não detectado"
 
 
+def _chave_de(regra: str, disciplinas: list[str], tipos: list[str]) -> str:
+    base = regra + "|" + "|".join(sorted(disciplinas)) + "|" + "|".join(sorted(tipos))
+    return hashlib.sha1(base.encode()).hexdigest()[:12]
+
+
 def _chave(i: Interferencia) -> str:
     """Assinatura estável: regra, disciplinas e tipos dos elementos (sem GUID nem posição).
 
     GUIDs mudam quando o projetista reexporta o IFC; a posição entra no casamento por distância.
     """
-    tipos = i.tipos or sorted(i.elementos)
-    base = i.regra + "|" + "|".join(sorted(i.disciplinas)) + "|" + "|".join(sorted(tipos))
-    return hashlib.sha1(base.encode()).hexdigest()[:12]
+    return _chave_de(i.regra, i.disciplinas, i.tipos or sorted(i.elementos))
 
 
 def _casar(chave: str, ponto: list[float], antigos: list[dict], usados: set, raio: float) -> dict | None:
@@ -96,6 +100,21 @@ def montar(interferencias: list[Interferencia], centro, torre_ref: dict | None,
             ids.add(ident)
             prox += 1
             situacao, criado, obs = "aberto", hoje, ""
+        # detecções juntadas a este apontamento (tubo e conexão no mesmo ponto): o apontamento antigo de
+        # cada uma é encerrado com a referência, para a lista não ficar com dois itens do mesmo problema
+        for j in i.juntados:
+            velho = _casar(_chave_de(j["regra"], j["disciplinas"], j["tipos"]), j["ponto"], automaticos, usados_hist, raio)
+            if velho is None or velho["id"] == ident:
+                continue
+            usados_hist.add(velho["id"])
+            if velho.get("juntado_em") == ident:
+                saida.append(velho)
+                continue
+            nota = f"Juntado ao {ident} (mesmo ponto: tubo e conexão da mesma rede) em {hoje}."
+            mexido = velho.get("situacao") not in ("aberto", NAO_DETECTADO) or velho.get("observacao")
+            saida.append({**velho, "situacao": velho.get("situacao") if mexido else "resolvido",
+                          "juntado_em": ident,
+                          "observacao": (velho.get("observacao", "") + " " + nota).strip()})
         saida.append({
             "id": ident, "chave": ch, "regra": i.regra,
             "tipo": "passagem" if i.regra in REGRAS_PASSAGEM else "conflito",
@@ -107,7 +126,7 @@ def montar(interferencias: list[Interferencia], centro, torre_ref: dict | None,
             "aba": aba, "cena": [round(v, 3) for v in cena],
             "ponto_local": [round(v, 3) for v in i.ponto],
             "descricao": i.descricao, "sugestao": i.sugestao, "situacao": situacao,
-            "observacao": obs, "criado_em": criado, "elementos": i.elementos, "tipos": i.tipos, "valor": i.valor,
+            "observacao": obs, "criado_em": criado, "elementos": i.elementos, "tipos": i.tipos, "familias": i.familias, "valor": i.valor,
         })
     # manuais são mantidos; automáticos que não apareceram de novo ficam "não detectado"
     # (a numeração nunca é reaproveitada e a situação "resolvido" dada pela equipe é respeitada).

@@ -147,6 +147,7 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         resumo["disciplinas"]["arquitetura"] = len(arq)
     arq_pdf, plantas_arq = [], []
     quant_armacao: list[dict] = []
+    arm = arm_laje = None
     if emp.config.get("estrutura", {}).get("plantas") and not exemplo:
         from .estrutura import carregar_plantas, elementos_estrutura
         _log("Estrutura: lendo plantas de fôrma (DWG)")
@@ -215,7 +216,9 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         pac.gravar(saida, {"pavimentos": pavs, "relatorio": arm["relatorio"],
                            "fonte": "pranchas de armação das paredes (vistas PAR.NN) posicionadas pelas plantas de fôrma"})
         resumo["disciplinas"]["armacao"] = len(ok)
-        quant_armacao = armacao.quantitativos(arm) + armacao.quantitativos_lajes(arm_laje)
+        cfg_arm = emp.config.get("armacao", {})
+        quant_armacao = (armacao.quantitativos(arm, cfg_arm.get("tabela_aco_paredes"), cfg_arm.get("tabela_aco_pavimentos"))
+                         + armacao.quantitativos_lajes(arm_laje))
         nao = sorted({(Path(r["planta"]).name, r["parede"]) for r in arm["relatorio"] if r["situacao"] != "ok"})
         if nao:
             _log("Armação: paredes não posicionadas: " + ", ".join(f"PAR.{n:02d} ({a})" for a, n in nao))
@@ -288,6 +291,21 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         interf += regras.segmentos_x_segmentos(segs_cli, segs_ele, "Climatização", "Elétrica",
                                                emp.tolerancia("folga_ele_hid", 0.02), "cli_x_ele")
 
+    if arm is not None and (segs_hid or segs_ele or segs_cli or segs_glp):
+        _log("Regras: passagens × armação")
+        por_guid = {e.guid: e for e in segs_hid + segs_ele + segs_cli + segs_glp}
+        cfg_f = emp.tolerancia("furo_reforco", {}) or {}
+        raio_ref = cfg_f.get("raio_reforco", 0.30)
+        todas = lambda d: [s for lst in d.values() for s in lst]
+        furos_par = [i for i in interf if i.regra == "furo_parede"]
+        furos_laj = [i for i in interf if i.regra == "furo_laje"]
+        interf += regras.passagens_x_armacao(furos_par, por_guid, todas(arm["barras"]), todas(arm["telas"]), "parede",
+                                             cfg_f.get("diametro_min_parede_mm", 50), raio_ref)
+        if arm_laje is not None:
+            interf += regras.passagens_x_armacao(furos_laj, por_guid, todas(arm_laje["barras"]),
+                                                 todas(arm_laje["inferior"]) + todas(arm_laje["superior"]), "laje",
+                                                 cfg_f.get("diametro_min_laje_mm", 75), raio_ref)
+
     # ---- implantação ----
     torres = emp.torres
     origem = None
@@ -327,6 +345,9 @@ def processar(codigo: str | Path, exemplo: bool = False, destino_demo: Path | No
         ref = emp.config.get("estrutura", {}).get("tabela_concreto_m3")
         if est and ref:
             quant["estrutura"] += qt.comparar_concreto(est, ref, pavs)
+        ref_forma = emp.config.get("estrutura", {}).get("tabela_forma_m2")
+        if est and ref_forma:
+            quant["estrutura"] += qt.comparar_concreto(est, ref_forma, pavs, medida="forma")
         quant["estrutura"] += quant_armacao
         qt.gravar_xlsx(saida / f"Quantitativos_Estrutura_{sufixo}.xlsx", "Quantitativos de Estrutura", quant["estrutura"], n, nome_emp)
     if quant.get("arquitetura"):

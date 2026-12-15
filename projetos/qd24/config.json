@@ -75,7 +75,13 @@
   "embutido_min_comprimento": 0.3,
   "folga_glp_eletrica": 0.05,
   "folga_glp_outros": 0.03,
-  "_glp": "Afastamentos da tubulação de GLP (m). Conferir com a NBR 15526 e o projetista antes de usar como critério."
+  "_glp": "Afastamentos da tubulação de GLP (m). Conferir com a NBR 15526 e o projetista antes de usar como critério.",
+  "furo_reforco": {
+   "diametro_min_parede_mm": 50,
+   "diametro_min_laje_mm": 75,
+   "raio_reforco": 0.3,
+   "_comentario": "Furo de passagem a partir destes diâmetros sem barra de reforço desenhada a até raio_reforco (m) vira apontamento. Critério a confirmar com o projetista de estrutura (NBR 16055)."
+  }
  },
  "correcoes_cota_dxf": {
   "_comentario": "Erros de digitação de cota no DXF de terraplanagem: valor lido -> valor correto",
@@ -253,6 +259,56 @@
   },
   "pavimento_arquitetura": {
    "Platibanda": "Cobertura"
+  },
+  "tabela_forma_m2": {
+   "_fonte": "Prancha CAR_EST_EX_CONV_V02_P03: área de fôrmas das paredes e das lajes por pavimento (por torre)",
+   "itens": [
+    {
+     "item": "Fôrma paredes térreo",
+     "m2": 829.4,
+     "paredes": "Térreo"
+    },
+    {
+     "item": "Fôrma paredes tipo (cada)",
+     "m2": 829.3,
+     "paredes": "2º Pav (Tipo)"
+    },
+    {
+     "item": "Fôrma paredes 12º (sob a cobertura)",
+     "m2": 833.8,
+     "paredes": "12º Pav"
+    },
+    {
+     "item": "Fôrma paredes platibanda e elevador",
+     "m2": 236.2,
+     "paredes": "Cobertura"
+    },
+    {
+     "item": "Fôrma paredes, total da torre",
+     "m2": 10192.4,
+     "paredes": "*"
+    },
+    {
+     "item": "Fôrma laje do 2º pavimento",
+     "m2": 216.1,
+     "laje": "2º Pav (Tipo)"
+    },
+    {
+     "item": "Fôrma laje tipo (cada)",
+     "m2": 221.5,
+     "laje": "3º Pav"
+    },
+    {
+     "item": "Fôrma laje da cobertura",
+     "m2": 210.9,
+     "laje": "Cobertura"
+    },
+    {
+     "item": "Fôrma lajes, total da torre",
+     "m2": 2646.2,
+     "laje": "*"
+    }
+   ]
   }
  },
  "arquitetura_pdf": {
@@ -388,6 +444,68 @@
     "lajes": [
      "Cobertura"
     ]
+   }
+  ],
+  "tabela_aco_paredes": {
+   "_fonte": "Prancha CAR_EST_EX_CONV_V02_P03, quadro 'TORRES 1 A 7 (VÁLIDO PARA 1 TORRE)', coluna PAREDES. Quantidade de telas em telas inteiras; o tamanho da tela inteira (tela_padrao_m) é o comercial de 2,45 × 6,00 m (a confirmar com o projetista).",
+   "vergalhao_kg": {
+    "5.0": 158.5,
+    "6.3": 329.3,
+    "8.0": 5349.2,
+    "10.0": 813.4
+   },
+   "telas": {
+    "Q113": 566
+   },
+   "tela_padrao_m": [
+    2.45,
+    6.0
+   ]
+  },
+  "tabela_aco_pavimentos": [
+   {
+    "_fonte": "CAR_EST_EX_CORT_V01_P29, Resumo do aço Armaduras Complementares (Térreo)",
+    "nome": "Térreo",
+    "pavimento": "Térreo",
+    "kg": {
+     "5.0": 11.61,
+     "6.3": 0,
+     "8.0": 432.43,
+     "10.0": 15.94
+    }
+   },
+   {
+    "_fonte": "CAR_EST_EX_CORT_V01_P30, Resumo do aço Armaduras Complementares (Tipo)",
+    "nome": "Tipo (cada)",
+    "pavimento": "2º Pav (Tipo)",
+    "kg": {
+     "5.0": 13.89,
+     "6.3": 0,
+     "8.0": 442.84,
+     "10.0": 15.94
+    }
+   },
+   {
+    "_fonte": "CAR_EST_EX_CORT_V01_P31, Resumo do aço Armaduras Complementares (Cobertura = paredes do 12º)",
+    "nome": "12º",
+    "pavimento": "12º Pav",
+    "kg": {
+     "5.0": 13.89,
+     "6.3": 0,
+     "8.0": 571.27,
+     "10.0": 15.94
+    }
+   },
+   {
+    "_fonte": "CAR_EST_EX_CORT_V01_P32, Resumo do aço Armaduras Complementares (Platibanda)",
+    "nome": "Platibanda e elevador",
+    "pavimento": "Cobertura",
+    "kg": {
+     "5.0": 0,
+     "6.3": 329.34,
+     "8.0": 8.72,
+     "10.0": 621.38
+    }
    }
   ]
  }

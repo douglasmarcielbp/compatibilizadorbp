@@ -31,6 +31,14 @@ from .dwg import Desenho, ler_dwg
 RX_TITULO = re.compile(r"PAR\.?\s*(\d+)\s*\((\d+)\s*x\)\s*(FORMAS|DISTRIBUI|ARMADURAS)", re.I)
 RX_TELA = re.compile(r"\bQ\s?(\d{2,3})\b")
 RX_DIAM = re.compile(r"(?:Ø|%%C|ø)\s*(\d+(?:[.,]\d+)?)", re.I)
+# legenda de barra nas vistas: "4 N1 Ø10.0 C=265", "2x65 N10 Ø5.0 C=58" ou "164 N3 Ø6.3 C/10 C=88"
+# (quantidade, posição, bitola, espaçamento opcional, comprimento em cm)
+RX_LEGENDA_BARRA = re.compile(r"^\s*(\d+)\s*(?:x\s*(\d+)\s*)?N\s*(\d+)\s*(?:Ø|%%C|ø)\s*(\d+(?:[.,]\d+)?)"
+                              r"(?:\s*C\s*/\s*\d+(?:[.,]\d+)?)?\s*C\s*=\s*(\d+(?:[.,]\d+)?)", re.I)
+# rótulo de painel de tela: "P1 - Q113 - 2.45x3.00"
+RX_PAINEL = re.compile(r"P\s*\d+\s*-\s*Q\s?(\d{2,3})\s*-\s*(\d+[.,]\d+)\s*x\s*(\d+[.,]\d+)", re.I)
+# massa linear do aço (kg/m) por bitola (NBR 7480)
+KG_M_BARRA = {4.2: 0.109, 5.0: 0.154, 6.3: 0.245, 8.0: 0.395, 10.0: 0.617, 12.5: 0.963, 16.0: 1.578, 20.0: 2.466}
 ESPACAMENTO_TELA = {"Q61": 0.15, "Q75": 0.15, "Q92": 0.15, "Q113": 0.10, "Q138": 0.10, "Q159": 0.10,
                     "Q196": 0.10, "Q246": 0.10, "Q283": 0.10}
 DIAMETRO_TELA_MM = {"Q61": 3.4, "Q75": 3.8, "Q92": 4.2, "Q113": 3.8, "Q138": 4.2, "Q159": 4.5,
@@ -46,6 +54,8 @@ class VistaParede:
     aberturas: list[tuple] = field(default_factory=list)  # (u0, v0, u1, v1) em m
     telas: list[tuple] = field(default_factory=list)  # (u0, v0, u1, v1, tipo)
     barras: list[tuple] = field(default_factory=list)  # ((u, v), (u, v), diam_mm)
+    relacao: list[tuple] = field(default_factory=list)  # (quantidade, posição, diam_mm, comprimento_m) das legendas
+    paineis: list[tuple] = field(default_factory=list)  # (tipo, largura_m, altura_m) dos rótulos dos painéis
     prancha: str = ""
 
 
@@ -160,9 +170,33 @@ def ler_prancha_paredes(des: Desenho, escala: float = 0.01) -> dict[int, VistaPa
                            for b in _retangulos(ab, cx) if (b[2] - b[0]) > 20 and (b[3] - b[1]) > 20]
         elif tipo == "DIST":
             v.telas = _paineis_tela(telas, tx_reg, cx, escala)
+            v.paineis = _rotulos_paineis(tx_reg)
         elif tipo == "ARMA":
             v.barras = _barras(armaduras, tx_reg, cx, escala)
+            # as legendas completas ficam acima e ao lado do contorno: região do título até a próxima vista
+            reg_leg = (tx - 40, ty - 600, reg[2], ty + 5)
+            v.relacao = _legendas_barras([t for t in textos if _dentro(_bbox(t), reg_leg)])
     return vistas
+
+
+def _legendas_barras(textos: list[dict]) -> list[tuple]:
+    """Relação de barras da vista pelas legendas completas ("4 N1 Ø10.0 C=265"). As marcas curtas
+    ("2 N3") só repetem a posição no desenho e não entram."""
+    saida = []
+    for t in textos:
+        m = RX_LEGENDA_BARRA.match(" ".join(t.get("texto", "").split()))
+        if m:
+            q = int(m.group(1)) * (int(m.group(2)) if m.group(2) else 1)
+            saida.append((q, int(m.group(3)), float(m.group(4).replace(",", ".")), float(m.group(5).replace(",", ".")) / 100))
+    return saida
+
+
+def _rotulos_paineis(textos: list[dict]) -> list[tuple]:
+    saida = []
+    for t in textos:
+        for m in RX_PAINEL.finditer(" ".join(t.get("texto", "").split())):
+            saida.append(("Q" + m.group(1), float(m.group(2).replace(",", ".")), float(m.group(3).replace(",", "."))))
+    return saida
 
 
 # ------------------------------------------------------------------ planta: etiquetas PAR.NN
@@ -335,7 +369,8 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
     dz = est.get("cota_estrutura_para_arquitetura", 0.10)
     niveis = {n["nome"]: n["cota"] for n in est.get("niveis", [])}
     por_arquivo = {p["arquivo"]: p for p in plantas}
-    saida = {"telas": {}, "barras": {}, "relatorio": [], "tela_m2": {}, "barra_m": {}}
+    saida = {"telas": {}, "barras": {}, "relatorio": [], "tela_m2": {}, "barra_m": {},
+             "relacao_m": {}, "paineis_m2": {}, "vistas_sem_posicao": {}}
     for grupo in arm.get("paredes", []):
         planta = por_arquivo.get(grupo["planta"])
         if planta is None:
@@ -346,6 +381,15 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
                 # a primeira prancha que traz a parede vale (as revisões repetem paredes de folhas vizinhas)
                 for k, vv in ler_prancha_paredes(ler_dwg(pasta / arq, cache), escala).items():
                     vistas.setdefault(k, vv)
+        # relação de aço e painéis pelas legendas das vistas (não depende de a vista encaixar na planta):
+        # cada vista vale "(Nx)" vezes no pavimento
+        rel_m: dict = {}
+        pain: dict = {}
+        for v in vistas.values():
+            for q, _pos, d, c in v.relacao:
+                rel_m[d] = rel_m.get(d, 0.0) + q * c * v.vezes
+            for tipo, la, al in v.paineis:
+                pain[tipo] = pain.get(tipo, 0.0) + la * al * v.vezes
         des_planta = ler_dwg(pasta / grupo["planta"], cache)
         x0, y0 = planta["origem_desenho"]
 
@@ -395,6 +439,10 @@ def armacao_paredes(cfg: dict, pasta: Path, cache: Path | None, plantas: list[di
             saida["barras"][nome] = [((a[0], a[1], a[2] + z0), (b[0], b[1], b[2] + z0), d) for a, b, d in barras]
             saida["tela_m2"][nome] = area_tela
             saida["barra_m"][nome] = dict(comp_barra)
+            saida["relacao_m"][nome] = dict(rel_m)
+            saida["paineis_m2"][nome] = dict(pain)
+            saida["vistas_sem_posicao"][nome] = sorted({r["parede"] for r in saida["relatorio"]
+                                                        if r["planta"] == grupo["planta"] and r["situacao"] != "ok"})
     return saida
 
 
@@ -408,27 +456,101 @@ def _alinhar_ponto(p, alin: dict):
     return x + alin.get("dx", 0.0), y + alin.get("dy", 0.0)
 
 
-KG_M2_TELA = {"Q113": 1.80}
+# massa por área das telas soldadas padrão (kg/m²)
+KG_M2_TELA = {"Q61": 0.97, "Q75": 1.21, "Q92": 1.48, "Q113": 1.80, "Q138": 2.20, "Q159": 2.52, "Q196": 3.11,
+              "Q246": 3.91, "Q283": 4.48}
+GRUPO_PAREDES = "Armação das paredes (pranchas)"
+GRUPO_CONF_ACO = "Conferência do aço com a tabela do projetista"
 
 
-def quantitativos(arm: dict, pav_por_nivel: dict | None = None) -> list[dict]:
-    """Tela (m²) e barras complementares (m e kg) das paredes, por torre."""
+def _fmt(v: float, casas: int = 1) -> str:
+    return f"{v:,.{casas}f}".replace(",", "§").replace(".", ",").replace("§", ".")
+
+
+def _diam_txt(d: float) -> str:
+    return f"{d:.1f}".replace(".", ",")
+
+
+def quantitativos(arm: dict, tabela: dict | None = None, pavimentos_tabela: list[dict] | None = None) -> list[dict]:
+    """Telas (m², kg) e barras complementares (m, kg) das paredes, por torre, pelas legendas das
+    pranchas (quantidade × comprimento de cada posição, vezes o "(Nx)" da vista e o número de
+    pavimentos), e a conferência com a tabela de aço do projetista (`tabela`, kg por bitola).
+
+    `pavimentos_tabela`: resumos por pavimento das pranchas (ex.: "Resumo do aço — Tipo"), cada um com
+    `pavimento` (um dos pavimentos do grupo) e `kg` por bitola, para achar em que pavimento está a diferença.
+    """
     linhas = []
-    tela = sum(arm["tela_m2"].values())
-    if tela:
-        linhas.append({"grupo": "Armação das paredes (pranchas)", "item": "Tela soldada Q113 (área dos painéis)",
-                       "unidade": "m²", "por_torre": round(tela, 1)})
-        linhas.append({"grupo": "Armação das paredes (pranchas)", "item": "Tela soldada Q113 (1,80 kg/m²)",
-                       "unidade": "kg", "por_torre": round(tela * KG_M2_TELA["Q113"], 1)})
-    tot: dict = {}
-    for por_d in arm["barra_m"].values():
+    g = GRUPO_PAREDES
+    # telas: área dos painéis pelos rótulos (P1 - Q113 - 2.45x3.00) de todas as vistas
+    paineis: dict = {}
+    for por_tipo in arm.get("paineis_m2", {}).values():
+        for tipo, a in por_tipo.items():
+            paineis[tipo] = paineis.get(tipo, 0.0) + a
+    for tipo, a in sorted(paineis.items()):
+        linhas.append({"grupo": g, "item": f"Tela soldada {tipo} (área dos painéis das vistas)", "unidade": "m²",
+                       "por_torre": round(a, 1)})
+        if tipo in KG_M2_TELA:
+            linhas.append({"grupo": g, "item": f"Tela soldada {tipo} ({_fmt(KG_M2_TELA[tipo], 2)} kg/m²)", "unidade": "kg",
+                           "por_torre": round(a * KG_M2_TELA[tipo], 1)})
+    no3d = sum(arm.get("tela_m2", {}).values())
+    if no3d:
+        linhas.append({"grupo": g, "item": "Tela posicionada no 3D (paredes que encaixaram na planta)", "unidade": "m²",
+                       "por_torre": round(no3d, 1)})
+    # barras: relação pelas legendas
+    rel: dict = {}
+    for por_d in arm.get("relacao_m", {}).values():
         for d, m in por_d.items():
-            tot[d] = tot.get(d, 0.0) + m
-    for d, m in sorted(tot.items()):
-        # comprimento das linhas desenhadas nas vistas: "2 N3" desenhado uma vez conta uma barra só,
-        # então é referência de posição, não substitui a relação do aço da prancha
-        nome = f"Barras complementares Ø{d:g} mm (linhas desenhadas nas vistas)"
-        linhas.append({"grupo": "Armação das paredes (pranchas)", "item": nome, "unidade": "m", "por_torre": round(m, 1)})
+            rel[d] = rel.get(d, 0.0) + m
+    for d, m in sorted(rel.items()):
+        linhas.append({"grupo": g, "item": f"Barras complementares Ø{_diam_txt(d)} mm (legendas das vistas)", "unidade": "m",
+                       "por_torre": round(m, 1)})
+        if d in KG_M_BARRA:
+            linhas.append({"grupo": g, "item": f"Barras complementares Ø{_diam_txt(d)} mm ({_fmt(KG_M_BARRA[d], 3)} kg/m)",
+                           "unidade": "kg", "por_torre": round(m * KG_M_BARRA[d], 1)})
+    sem = sum(1 for r in arm.get("relatorio", []) if r.get("situacao") != "ok")
+    tot_pos = len(arm.get("relatorio", []))
+    if sem:
+        linhas.append({"grupo": g, "item": (f"Paredes sem posição no 3D (de {tot_pos} posições; entram na relação de aço, "
+                                            "não no modelo)"), "unidade": "un", "por_torre": sem})
+    if not tabela:
+        return linhas
+    # conferência com a tabela do projetista (kg por bitola, para a torre)
+    kg_modelo = {d: m * KG_M_BARRA.get(d, 0.0) for d, m in rel.items()}
+    ref = {float(k): v for k, v in tabela.get("vergalhao_kg", {}).items()}
+    for d in sorted(set(ref) | set(kg_modelo)):
+        r, mdl = ref.get(d), kg_modelo.get(d, 0.0)
+        if r is None:
+            item = f"Paredes Ø{_diam_txt(d)}: não consta na tabela"
+        else:
+            dif = (mdl - r) / r * 100 if r else 0.0
+            item = f"Paredes Ø{_diam_txt(d)}: tabela {_fmt(r)} kg ({dif:+.0f}%)"
+        linhas.append({"grupo": GRUPO_CONF_ACO, "item": item, "unidade": "kg", "por_torre": round(mdl, 1),
+                       **({"referencia": r} if r is not None else {})})
+    padrao = tabela.get("tela_padrao_m")
+    for tipo, qtde in tabela.get("telas", {}).items():
+        if padrao and tipo in paineis:
+            a_pad = padrao[0] * padrao[1]
+            equiv = paineis[tipo] / a_pad
+            linhas.append({"grupo": GRUPO_CONF_ACO,
+                           "item": (f"Telas {tipo} das paredes: tabela {qtde} telas de {_fmt(padrao[0], 2)}×{_fmt(padrao[1], 2)} m "
+                                    f"({_fmt(qtde * a_pad, 0)} m²); painéis das vistas equivalem a {equiv:.0f} telas "
+                                    f"(sobra de corte e traspasse {(1 - paineis[tipo] / (qtde * a_pad)) * 100:.0f}%)"),
+                           "unidade": "telas", "por_torre": round(equiv, 1), "referencia": qtde})
+    # por pavimento: onde está a diferença
+    for it in pavimentos_tabela or []:
+        pav = it["pavimento"]
+        por_d = arm.get("relacao_m", {}).get(pav)
+        if por_d is None:
+            continue
+        for k, r in it.get("kg", {}).items():
+            d = float(k)
+            mdl = por_d.get(d, 0.0) * KG_M_BARRA.get(d, 0.0)
+            if not r and not mdl:
+                continue
+            dif = f"{(mdl - r) / r * 100:+.0f}%" if r else "não consta"
+            linhas.append({"grupo": GRUPO_CONF_ACO,
+                           "item": f"{it.get('nome', pav)} Ø{_diam_txt(d)}: resumo da prancha {_fmt(r, 2)} kg ({dif})",
+                           "unidade": "kg", "por_torre": round(mdl, 2), "referencia": r, "por_pavimento": True})
     return linhas
 
 

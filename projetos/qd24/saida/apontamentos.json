@@ -34,6 +34,7 @@
   "tipos": [
    "parede só na arquitetura"
   ],
+  "familias": [],
   "valor": 1.86
  },
  {
@@ -71,6 +72,7 @@
   "tipos": [
    "J01"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -108,6 +110,7 @@
   "tipos": [
    "J01"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -145,6 +148,7 @@
   "tipos": [
    "J01"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -182,6 +186,7 @@
   "tipos": [
    "J01"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -219,6 +224,7 @@
   "tipos": [
    "J02"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -256,6 +262,7 @@
   "tipos": [
    "J02"
   ],
+  "familias": [],
   "valor": -0.096
  },
  {
@@ -306,6 +313,10 @@
   ],
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
+   "parede"
+  ],
+  "familias": [
+   "dreno do ar",
    "parede"
   ],
   "valor": 2.6
@@ -360,6 +371,10 @@
    "AF_Tubo Marrom Soldável Ø32",
    "parede"
   ],
+  "familias": [
+   "dreno do ar",
+   "parede"
+  ],
   "valor": 2.6
  },
  {
@@ -401,6 +416,10 @@
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø25",
+   "parede"
+  ],
+  "familias": [
+   "água",
    "parede"
   ],
   "valor": 25.0
@@ -458,6 +477,10 @@
    "AF_Amanco Wavin PEX Curva Ø25",
    "parede"
   ],
+  "familias": [
+   "água",
+   "parede"
+  ],
   "valor": 0.32
  },
  {
@@ -513,6 +536,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
+   "parede"
+  ],
+  "familias": [
+   "sabão",
    "parede"
   ],
   "valor": 50.0
@@ -574,6 +601,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
+   "parede"
+  ],
+  "familias": [
+   "sabão",
    "parede"
   ],
   "valor": 50.0
@@ -640,6 +671,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -719,6 +754,10 @@
    "ESG_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -782,6 +821,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -848,6 +891,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -928,6 +975,10 @@
    "ESG_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -967,6 +1018,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -1010,6 +1065,10 @@
    "ESG_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -1049,6 +1108,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -1117,6 +1180,10 @@
    "ESG_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -1156,6 +1223,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 100.0
@@ -1199,6 +1270,10 @@
    "PLUV_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "pluvial",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -1238,6 +1313,10 @@
   ],
   "tipos": [
    "PLUV_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "pluvial",
    "laje"
   ],
   "valor": 100.0
@@ -1281,6 +1360,10 @@
    "PLUV_Tubo Série Normal Ø100",
    "laje"
   ],
+  "familias": [
+   "pluvial",
+   "laje"
+  ],
   "valor": 100.0
  },
  {
@@ -1320,6 +1403,10 @@
   ],
   "tipos": [
    "PLUV_Tubo Série Normal Ø100",
+   "laje"
+  ],
+  "familias": [
+   "pluvial",
    "laje"
   ],
   "valor": 100.0
@@ -1364,6 +1451,10 @@
    "ESG_Tubo Série Normal Ø75",
    "laje"
   ],
+  "familias": [
+   "gordura",
+   "laje"
+  ],
   "valor": 75.0
  },
  {
@@ -1404,6 +1495,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø75",
+   "laje"
+  ],
+  "familias": [
+   "ventilação",
    "laje"
   ],
   "valor": 75.0
@@ -1448,6 +1543,10 @@
    "ESG_Tubo Série Normal Ø75",
    "laje"
   ],
+  "familias": [
+   "ventilação",
+   "laje"
+  ],
   "valor": 75.0
  },
  {
@@ -1488,6 +1587,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø75",
+   "laje"
+  ],
+  "familias": [
+   "gordura",
    "laje"
   ],
   "valor": 75.0
@@ -1551,6 +1654,10 @@
    "AF_Amanco Wavin PEX Curva Ø25",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 25.0
  },
  {
@@ -1612,6 +1719,10 @@
    "AF_Amanco Wavin PEX Curva Ø25",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 25.0
  },
  {
@@ -1661,6 +1772,10 @@
   ],
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
+   "laje"
+  ],
+  "familias": [
+   "dreno do ar",
    "laje"
   ],
   "valor": 32.0
@@ -1714,6 +1829,10 @@
    "AF_Tubo Marrom Soldável Ø32",
    "laje"
   ],
+  "familias": [
+   "dreno do ar",
+   "laje"
+  ],
   "valor": 32.0
  },
  {
@@ -1763,6 +1882,10 @@
   ],
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
+   "laje"
+  ],
+  "familias": [
+   "dreno do ar",
    "laje"
   ],
   "valor": 32.0
@@ -1816,6 +1939,10 @@
    "AF_Tubo Marrom Soldável Ø32",
    "laje"
   ],
+  "familias": [
+   "dreno do ar",
+   "laje"
+  ],
   "valor": 32.0
  },
  {
@@ -1867,6 +1994,10 @@
    "AF_Tubo Marrom Soldável Ø32",
    "laje"
   ],
+  "familias": [
+   "dreno do ar",
+   "laje"
+  ],
   "valor": 32.0
  },
  {
@@ -1916,6 +2047,10 @@
   ],
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
+   "laje"
+  ],
+  "familias": [
+   "dreno do ar",
    "laje"
   ],
   "valor": 32.0
@@ -1991,6 +2126,10 @@
    "ESG_Tubo Série Normal Ø40",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 40.0
  },
  {
@@ -2051,6 +2190,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø40",
+   "laje"
+  ],
+  "familias": [
+   "sabão",
    "laje"
   ],
   "valor": 40.0
@@ -2126,6 +2269,10 @@
    "ESG_Tubo Série Normal Ø40",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 40.0
  },
  {
@@ -2186,6 +2333,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø40",
+   "laje"
+  ],
+  "familias": [
+   "sabão",
    "laje"
   ],
   "valor": 40.0
@@ -2261,6 +2412,10 @@
    "ESG_Tubo Série Normal Ø40",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 40.0
  },
  {
@@ -2334,6 +2489,10 @@
    "ESG_Tubo Série Normal Ø40",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 40.0
  },
  {
@@ -2395,6 +2554,10 @@
    "ESG_Tubo Série Normal Ø40",
    "laje"
   ],
+  "familias": [
+   "sabão",
+   "laje"
+  ],
   "valor": 40.0
  },
  {
@@ -2454,6 +2617,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø40",
+   "laje"
+  ],
+  "familias": [
+   "sabão",
    "laje"
   ],
   "valor": 40.0
@@ -2518,6 +2685,10 @@
    "ESG_Tubo Série Normal Ø50",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 50.0
  },
  {
@@ -2580,6 +2751,10 @@
    "ESG_Tubo Série Normal Ø50",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 50.0
  },
  {
@@ -2619,6 +2794,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
+   "laje"
+  ],
+  "familias": [
+   "esgoto",
    "laje"
   ],
   "valor": 50.0
@@ -2662,6 +2841,10 @@
    "ESG_Tubo Série Normal Ø50",
    "laje"
   ],
+  "familias": [
+   "esgoto",
+   "laje"
+  ],
   "valor": 50.0
  },
  {
@@ -2701,6 +2884,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
+   "laje"
+  ],
+  "familias": [
+   "ventilação",
    "laje"
   ],
   "valor": 50.0
@@ -2744,6 +2931,10 @@
    "ESG_Tubo Série Normal Ø50",
    "laje"
   ],
+  "familias": [
+   "ventilação",
+   "laje"
+  ],
   "valor": 50.0
  },
  {
@@ -2785,6 +2976,10 @@
    "ESG_Tubo Série Normal Ø50",
    "laje"
   ],
+  "familias": [
+   "ventilação",
+   "laje"
+  ],
   "valor": 50.0
  },
  {
@@ -2824,6 +3019,10 @@
   ],
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
+   "laje"
+  ],
+  "familias": [
+   "ventilação",
    "laje"
   ],
   "valor": 50.0
@@ -2887,6 +3086,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -2946,6 +3149,10 @@
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
+   "laje"
+  ],
+  "familias": [
+   "água",
    "laje"
   ],
   "valor": 16.0
@@ -3009,6 +3216,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -3051,6 +3262,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -3091,6 +3306,10 @@
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
+   "laje"
+  ],
+  "familias": [
+   "água",
    "laje"
   ],
   "valor": 16.0
@@ -3154,6 +3373,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -3215,6 +3438,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -3274,6 +3501,10 @@
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
+   "laje"
+  ],
+  "familias": [
+   "água",
    "laje"
   ],
   "valor": 16.0
@@ -3339,6 +3570,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 2.58
  },
  {
@@ -3400,6 +3635,10 @@
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
+   "laje"
+  ],
+  "familias": [
+   "água",
    "laje"
   ],
   "valor": 0.62
@@ -3465,6 +3704,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 2.58
  },
  {
@@ -3528,6 +3771,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "laje"
   ],
+  "familias": [
+   "água",
+   "laje"
+  ],
   "valor": 0.62
  },
  {
@@ -3562,12 +3809,16 @@
   "observacao": "",
   "criado_em": "2026-12-14",
   "elementos": [
-   "1gTa0nAIP6ahbWw5DpWLlu",
-   "1gTa0nAIP6ahbWw5DpWLlL"
+   "1gTa0nAIP6ahbWw5DpWLlL",
+   "1gTa0nAIP6ahbWw5DpWLlu"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø25",
    "AF_Amanco Wavin PEX Curva Ø25"
+  ],
+  "familias": [
+   "água",
+   "água"
   ],
   "valor": 0.001
  },
@@ -3630,6 +3881,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "laje"
   ],
+  "familias": [
+   "eletroduto",
+   "laje"
+  ],
   "valor": 25.0
  },
  {
@@ -3675,6 +3930,10 @@
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
+   "laje"
+  ],
+  "familias": [
+   "eletroduto",
    "laje"
   ],
   "valor": 25.0
@@ -3726,6 +3985,10 @@
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
+   "laje"
+  ],
+  "familias": [
+   "eletroduto",
    "laje"
   ],
   "valor": 25.0
@@ -3791,6 +4054,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.028
  },
  {
@@ -3853,6 +4120,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.028
  },
@@ -3923,11 +4194,19 @@
    "2Zv5eMOsFrugvOFC29Nmsn",
    "3cThq2sHaTSXS$8t1b6h1k",
    "38x4D$jOtogtloOctfp3WZ",
-   "1bgStsjFNkfBUCy$w7guC0"
+   "1bgStsjFNkfBUCy$w7guC0",
+   "2nWd8wm$MgmR5iMHMugHJV",
+   "226n8mIIEhlAzbK49XtTFf",
+   "3lsYhqI6S_YQkQK7T_avzg",
+   "23SsH7iI7$GjDS6gYi47SC"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.004
  },
@@ -3991,6 +4270,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.004
  },
@@ -4067,6 +4350,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.021
  },
  {
@@ -4124,11 +4411,27 @@
    "1BWbujF$fd4Hx0BF3tW0bz",
    "03YTvEiiiMo4cQNrK0cRRa",
    "25_E$0LbhqMPEOgakrNyx$",
-   "0wnn$D2UMbKSYw$b7iwyng"
+   "0wnn$D2UMbKSYw$b7iwyng",
+   "1H2ml$IthvISkXF6gTh2Q9",
+   "08ZhGJuczOAAbrwUh_vD8K",
+   "0UJ1zA1PQP5s_3Fqwys0za",
+   "1VLCOUoxnUT0Ls_odUDdSb",
+   "1Ym00znmBjgPipi4VikRBx",
+   "1WTWXl1K$XccWbKL9cchJ7",
+   "1x0yjvY4k69$k4ZVFVY3Uu",
+   "1lD9UCHQp1NMcsk8y7WWuG",
+   "3k29bqPKZ1KDzrNA5ABYMH",
+   "0tT3xA3Kpm_fOl5POZsWfI",
+   "0vNAEfqbcgisQvOvGFwJ0O",
+   "1zpFVSmkW7B3DMQl9cC8Ke"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.028
  },
@@ -4187,11 +4490,27 @@
    "0vNAEfqbcgisQvOvGFwJ0O",
    "2x1tpdQVgHJm9ZpG2FoT8N",
    "1zpFVSmkW7B3DMQl9cC8Ke",
-   "38x4D$jOtogtloOctfp3WZ"
+   "38x4D$jOtogtloOctfp3WZ",
+   "3FjAjsjtMPIq7yTn01TP_P",
+   "23pwoA5yvvhOU6vmBQCwox",
+   "2zc8JfRkEUqWIYXr5LxDni",
+   "2T$9XbIY81iYD3BrNZi533",
+   "3ff2MJKyWe8krQ_RWnGT7f",
+   "3RPal_zpJiZnaND0TE9BGA",
+   "2M_Y_Uz93R$ArrfW1YBSxq",
+   "0P4mm1pfGd3NfZDaXkZjVE",
+   "1sszCFOm22Sp7msU2G8KUt",
+   "1MjvGiGwyz9zeh1NBtYXn6",
+   "03YTvEiiiMo4cQNrK0cRRa",
+   "0wnn$D2UMbKSYw$b7iwyng"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.004
  },
@@ -4262,11 +4581,19 @@
    "0DpDxhG4cTNbooVvGVQdsx",
    "28DdXVgPjS657vbcLVQKO7",
    "086tRe2tlHnmvQy_6KFnaT",
-   "3jSen4WJe_Z69g1pN5LnUI"
+   "3jSen4WJe_Z69g1pN5LnUI",
+   "2MMKAqBBFe9xFTHdW$DJfS",
+   "0D8JKIJ48cEzNPYFoTRMpz",
+   "037b_teqUlsg__4S0BHiLm",
+   "2UzUGFrmrRWHpfASUdAiI4"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.003
  },
@@ -4330,6 +4657,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.004
  },
@@ -4406,6 +4737,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.021
  },
  {
@@ -4446,14 +4781,14 @@
    "3bpHpx$LgbtjLKJNLuY$S6",
    "3jFxtNuRByHdka_YdfYPJJ",
    "0dwzGQ8y3JgoFP2CzhQkT0",
-   "0GnaOZcAWFI$cHFoir_$GJ",
    "39ayFfXtGAm8lBJQ6Po0DE",
+   "0GnaOZcAWFI$cHFoir_$GJ",
    "3hnZc_3ISZP1bGPZ3X$K$5",
    "0sfNcTgdTzEyCDV9Wk6O6q",
    "13PUa7vusxKfLIAxFOJYcf",
    "3DRp7xIMZKFVwNpXv6HSFN",
-   "28vMNi5OMIaf2OZ97i3MGT",
    "0ermQSbsbi1LY94L7OfTrR",
+   "28vMNi5OMIaf2OZ97i3MGT",
    "1kFKyoPTd_QyFkfmgNELQf",
    "3ZqloHkNHL2mikPd1VPv2j",
    "1nE8fl9k7$nT7aDo3WWxso",
@@ -4463,11 +4798,27 @@
    "3xp9cFEPd$urp1WvlSM6$C",
    "1XVIcgNgKklWRe0JXeEgga",
    "282ZlEUV_2gvfG0$34Gdcy",
-   "2O5Q7bZ_vW8VS1oIQTFe9o"
+   "2O5Q7bZ_vW8VS1oIQTFe9o",
+   "1JsFEnz7oL0wDUPsWNz6An",
+   "1qy6LyiVcJDtKAb1IoRy3N",
+   "1m6BViJ3VEevsMqAYbrOO7",
+   "0zngF6CCQFaDHrOGJk0zJf",
+   "3xkydT8HsMA1xpIqE9WVnP",
+   "0QiL$D8i0tVhN9Zgn42VgR",
+   "1Ccz5dDLzx0KGc80Nyp0yR",
+   "36zrK8JR2vbqETRpwrYy1p",
+   "02ygN880jRcb1qy4ve0RRs",
+   "3r1jubw8DzIhA7ofoP5VVg",
+   "2HId6oSFxuptN4MO2mXbvZ",
+   "3R3V7h4ffVYLemmnBiQ6l2"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.028
  },
@@ -4526,11 +4877,27 @@
    "2HId6oSFxuptN4MO2mXbvZ",
    "1BM3kAt1YhfkqC918GuG7z",
    "3R3V7h4ffVYLemmnBiQ6l2",
-   "086tRe2tlHnmvQy_6KFnaT"
+   "086tRe2tlHnmvQy_6KFnaT",
+   "19ETrsaP$OeBPzf$WIRydj",
+   "3bpHpx$LgbtjLKJNLuY$S6",
+   "0dwzGQ8y3JgoFP2CzhQkT0",
+   "0GnaOZcAWFI$cHFoir_$GJ",
+   "0sfNcTgdTzEyCDV9Wk6O6q",
+   "3DRp7xIMZKFVwNpXv6HSFN",
+   "28vMNi5OMIaf2OZ97i3MGT",
+   "3ZqloHkNHL2mikPd1VPv2j",
+   "3AQ5OPFtg0izw2tt7kOO5I",
+   "2FQSD5pND67Gt7OZTeWdIr",
+   "1XVIcgNgKklWRe0JXeEgga",
+   "2O5Q7bZ_vW8VS1oIQTFe9o"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.004
  },
@@ -4594,6 +4961,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.025
  },
@@ -4674,6 +5045,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.025
  },
  {
@@ -4737,6 +5112,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.025
  },
  {
@@ -4767,8 +5146,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø25 × PVC Corrugado Laranja Flexivel Reforçado Ø25: 50 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A077 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "0Oz_Lag8jfJxXBQ4wk7m5D",
@@ -4800,7 +5179,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": -0.025
+  "valor": -0.025,
+  "juntado_em": "A077"
  },
  {
   "id": "A088",
@@ -4862,6 +5242,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.025
  },
@@ -4938,6 +5322,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.017
  },
  {
@@ -5001,6 +5389,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.025
  },
  {
@@ -5037,11 +5429,11 @@
   "elementos": [
    "2ltiznaWi3PERSa4QRwo3w",
    "1OtsKvfTVSpPkAHAXH4WJD",
-   "2BGsbaFOyd4dKIuUc1SuFF",
    "36s2PF3U8XPwoG9ja7Nwws",
+   "2BGsbaFOyd4dKIuUc1SuFF",
    "1Ix4vO6zNYZHY3BTsV$Hma",
-   "0WPkJXSf3fa014o$TOB1hZ",
    "37yL516gEHgAE7mGRJKjB2",
+   "0WPkJXSf3fa014o$TOB1hZ",
    "2DFbJrN4IayrTLUWoDb5yx",
    "2qi0uu1D8ipeLVARzrbUIi",
    "2DQ1Hn3B0nBvlexZqH0dsd",
@@ -5071,14 +5463,18 @@
    "3qku4Y6lPZ9RLlRNi38ag1",
    "1lruSoRDzS4uug2LPvJQwm",
    "1rynh8Tdc8DJ0gPI_R5sUR",
-   "02Q0TsSnkLKLtEaDLCDgZs",
-   "12zUcMlI1Pj6UxFdat3_yM",
    "2INhLCkdeQkqXg6KDGadHo",
+   "12zUcMlI1Pj6UxFdat3_yM",
+   "02Q0TsSnkLKLtEaDLCDgZs",
    "1rDSIPX_wTvxk_yv2YZ3Oc"
   ],
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.025
  },
@@ -5143,6 +5539,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.025
  },
  {
@@ -5173,8 +5573,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø25 × PVC Corrugado Laranja Flexivel Reforçado Ø25: 50 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A082 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "35I8lfnlO9s29maPvL57MW",
@@ -5206,7 +5606,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": -0.025
+  "valor": -0.025,
+  "juntado_em": "A082"
  },
  {
   "id": "A094",
@@ -5268,6 +5669,10 @@
   "tipos": [
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
   ],
   "valor": -0.025
  },
@@ -5344,6 +5749,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.017
  },
  {
@@ -5374,8 +5783,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø32 × PVC Corrugado Laranja Flexivel Reforçado Ø32: 64 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A074 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "2nWd8wm$MgmR5iMHMugHJV",
@@ -5407,7 +5816,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
-  "valor": -0.007
+  "valor": -0.007,
+  "juntado_em": "A074"
  },
  {
   "id": "A097",
@@ -5470,6 +5880,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.007
  },
  {
@@ -5500,8 +5914,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø32 × PVC Corrugado Laranja Flexivel Reforçado Ø32: 64 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A078 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "3FjAjsjtMPIq7yTn01TP_P",
@@ -5533,7 +5947,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
-  "valor": -0.007
+  "valor": -0.007,
+  "juntado_em": "A078"
  },
  {
   "id": "A099",
@@ -5563,8 +5978,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø32 × PVC Corrugado Laranja Flexivel Reforçado Ø32: 64 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A079 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "2MMKAqBBFe9xFTHdW$DJfS",
@@ -5596,7 +6011,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
-  "valor": -0.007
+  "valor": -0.007,
+  "juntado_em": "A079"
  },
  {
   "id": "A100",
@@ -5659,6 +6075,10 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "eletroduto"
+  ],
   "valor": -0.007
  },
  {
@@ -5689,8 +6109,8 @@
   ],
   "descricao": "Cruzamento de eletrodutos dentro da laje: PVC Corrugado Laranja Flexivel Reforçado Ø32 × PVC Corrugado Laranja Flexivel Reforçado Ø32: 64 mm sobrepostos numa laje de 10 cm (cabem 70 mm com cobrimento de 15 mm). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Reorganizar o encaminhamento para evitar sobreposição na espessura da laje.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A083 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "19ETrsaP$OeBPzf$WIRydj",
@@ -5722,7 +6142,8 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø32",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
-  "valor": -0.007
+  "valor": -0.007,
+  "juntado_em": "A083"
  },
  {
   "id": "A102",
@@ -5783,6 +6204,10 @@
   ],
   "tipos": [
    "Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5) Ø60",
+   "parede"
+  ],
+  "familias": [
+   "frigorígena",
    "parede"
   ],
   "valor": 60.0
@@ -5848,6 +6273,10 @@
    "Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5) Ø60",
    "parede"
   ],
+  "familias": [
+   "frigorígena",
+   "parede"
+  ],
   "valor": 60.0
  },
  {
@@ -5906,6 +6335,10 @@
   ],
   "tipos": [
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
+   "parede"
+  ],
+  "familias": [
+   "gás",
    "parede"
   ],
   "valor": 0.28
@@ -5968,6 +6401,10 @@
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "parede"
   ],
+  "familias": [
+   "gás",
+   "parede"
+  ],
   "valor": 0.28
  },
  {
@@ -6020,6 +6457,10 @@
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "parede"
   ],
+  "familias": [
+   "gás",
+   "parede"
+  ],
   "valor": 16.0
  },
  {
@@ -6070,6 +6511,10 @@
   ],
   "tipos": [
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
+   "parede"
+  ],
+  "familias": [
+   "gás",
    "parede"
   ],
   "valor": 16.0
@@ -6135,6 +6580,10 @@
    "MAYGAS - Crimpagem Ø16",
    "parede"
   ],
+  "familias": [
+   "gás",
+   "parede"
+  ],
   "valor": 16.0
  },
  {
@@ -6196,6 +6645,10 @@
   ],
   "tipos": [
    "MAYGAS - Crimpagem Ø16",
+   "parede"
+  ],
+  "familias": [
+   "gás",
    "parede"
   ],
   "valor": 16.0
@@ -6260,6 +6713,10 @@
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "laje"
   ],
+  "familias": [
+   "gás",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -6322,6 +6779,10 @@
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "laje"
   ],
+  "familias": [
+   "gás",
+   "laje"
+  ],
   "valor": 16.0
  },
  {
@@ -6366,6 +6827,10 @@
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
    "PEAD Corrugado Flexivel_Kanaflex Ø100"
+  ],
+  "familias": [
+   "dreno do ar",
+   "pead"
   ],
   "valor": -0.058
  },
@@ -6412,6 +6877,10 @@
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
    "PEAD Corrugado Flexivel_Kanaflex Ø100"
+  ],
+  "familias": [
+   "dreno do ar",
+   "pead"
   ],
   "valor": -0.058
  },
@@ -6462,6 +6931,10 @@
    "AF_Amanco Wavin PEX Curva Ø25",
    "PEAD Corrugado Flexivel_Kanaflex Ø100"
   ],
+  "familias": [
+   "pead",
+   "água"
+  ],
   "valor": -0.011
  },
  {
@@ -6511,6 +6984,10 @@
    "AF_Amanco Wavin PEX Curva Ø25",
    "PEAD Corrugado Flexivel_Kanaflex Ø100"
   ],
+  "familias": [
+   "pead",
+   "água"
+  ],
   "valor": -0.011
  },
  {
@@ -6552,6 +7029,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
    "PEAD Corrugado Flexivel_Kanaflex Ø110"
+  ],
+  "familias": [
+   "esgoto",
+   "pead"
   ],
   "valor": -0.016
  },
@@ -6596,6 +7077,10 @@
   "tipos": [
    "AF_Tubo Marrom Soldável Ø32",
    "PEAD Corrugado Flexivel_Kanaflex Ø110"
+  ],
+  "familias": [
+   "dreno do ar",
+   "pead"
   ],
   "valor": -0.01
  },
@@ -6643,6 +7128,10 @@
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø25",
    "PEAD Corrugado Flexivel_Kanaflex Ø110"
+  ],
+  "familias": [
+   "pead",
+   "água"
   ],
   "valor": -0.002
  },
@@ -6695,6 +7184,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "sabão"
   ],
   "valor": -0.038
  },
@@ -6760,6 +7253,10 @@
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
+  ],
   "valor": -0.031
  },
  {
@@ -6811,6 +7308,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "sabão"
   ],
   "valor": -0.03
  },
@@ -6876,6 +7377,10 @@
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
+  ],
   "valor": -0.041
  },
  {
@@ -6937,6 +7442,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "gordura"
   ],
   "valor": 0.012
  },
@@ -7012,6 +7521,10 @@
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "ventilação"
+  ],
   "valor": 0.01
  },
  {
@@ -7073,6 +7586,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "gordura"
   ],
   "valor": 0.0
  },
@@ -7148,6 +7665,10 @@
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "ventilação"
+  ],
   "valor": 0.002
  },
  {
@@ -7220,6 +7741,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.015
  },
  {
@@ -7248,7 +7773,7 @@
    -3.031,
    2.747
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7277,11 +7802,31 @@
    "0tjbM65uzUycR2KLlamoX9",
    "2npe9UWYWdCAJm3PKQ1Fwv",
    "25iYpJYcy81TLQynYTMRa3",
-   "0DADbmVs$IW7Q8UVKluabD"
+   "0DADbmVs$IW7Q8UVKluabD",
+   "0_zq41RddknKXbDDnCzVHI",
+   "17AFq41JGjLx5DqeYq8RcG",
+   "3KdLUREhB5od3yajVscUWM",
+   "09B4OSzODpSfuST3hD$hdz",
+   "3ieXnAKcQwOrqpfCOljeGV",
+   "2a5INa4PZ05ij4g1NPfSYN",
+   "2CVinIjK3tSz5xaXfVZZfB",
+   "31R2uAjHVdpPx0_asjydGX",
+   "01A81YxcAdxo5v6u4d6wWO",
+   "0WYiMSzeq4_xPP6AYOKxWP",
+   "1KIMhttx$QUMpi39ImFdSv",
+   "0Rv6KY5sgXpSwJ7DNV1GeV",
+   "10Szd4Ci2zBq0V77Sn5Fv4",
+   "39X01b06vfwGB1cm3SogAq",
+   "1CMykvvyJoLH7_RAUYCmwP",
+   "0622ObfwIShxupOjzN3J4q"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": 0.001
  },
@@ -7346,6 +7891,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.001
  },
  {
@@ -7374,7 +7923,7 @@
    -1.823,
    2.747
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7415,11 +7964,19 @@
    "2x1tpdQVgHJm9ZpG2FoT8N",
    "0wnn$D2UMbKSYw$b7iwyng",
    "0DADbmVs$IW7Q8UVKluabD",
-   "38x4D$jOtogtloOctfp3WZ"
+   "38x4D$jOtogtloOctfp3WZ",
+   "1H2ml$IthvISkXF6gTh2Q9",
+   "2jO0VAYlDAzyWhEFFSaYPL",
+   "2M3X5e9u1OB4LNViaWd8TB",
+   "08ZhGJuczOAAbrwUh_vD8K"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": 0.001
  },
@@ -7449,7 +8006,7 @@
    -3.696,
    2.76
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7478,11 +8035,31 @@
    "0_s26CAia8i79qeFyHpsyV",
    "07dyzQFR1qs4EQjuqdfyLW",
    "0mmTJLqZC_QbCE7x$mqTke",
-   "0HVA9pNq2JbIlyIC8Medxq"
+   "0HVA9pNq2JbIlyIC8Medxq",
+   "0eAqvtAhCU8AfXJHnFRx0M",
+   "2ELjE$L4TaV6CcZ9YmK$FW",
+   "3VImJuMjTk9C6RWrDGnE9Z",
+   "2sD3jLCzCuD2hTQxlI7Ssx",
+   "0r_tNDEQ_bwfBA$yExDvah",
+   "047WadJWhoGAGcIzj4OUhn",
+   "1Up7OMaa9ThrnlBU3cDlv0",
+   "0aLur$HbikrrCDE_qAYpyX",
+   "3YyL57jeNyCg_FgC5QB5OF",
+   "1EfrQST8JA9kREDAuOFlSo",
+   "0LQYV045lQEpxMzBjesl8H",
+   "1bCRrE9s9N_T2dvTCkQoi2",
+   "3aDKUuebj_s$EktASH51k1",
+   "05JeauVMT9DjaVcRGCmTbd",
+   "2e8YkzzDdIW30zuTN2zgV9",
+   "13k97GfPrC09xzJNGPKtZV"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": -0.024
  },
@@ -7556,6 +8133,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.015
  },
  {
@@ -7584,7 +8165,7 @@
    -3.026,
    2.747
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7613,11 +8194,31 @@
    "3IovByFFKv$nyuJDTEfsEW",
    "2_WBcfqAWhwKaSn5UeQuR_",
    "082IwN7kmOGeu4duj26WaH",
-   "3XIE6nkVYAGLJBmVqzuWc7"
+   "3XIE6nkVYAGLJBmVqzuWc7",
+   "3mE6KYF3owAL7PFoTIBt6V",
+   "1lYCgE3w0zYkcVyGXWkrM9",
+   "39T4QgsU8RUuKnlH27Du4e",
+   "2ktjSGzcDGiURIjiesl8TH",
+   "1TiA1LAerC9JqtvyvK6EdI",
+   "29RWQQm4N4oB93Mo2Fiqlq",
+   "0DtiBZR_gtYhN40Exn1Dk5",
+   "2mWQtPH7o63D9J7F96j$af",
+   "3D1GbkQCzY76xzteJG$f5C",
+   "0_OKCDn8aLhM66dmc1LQxO",
+   "0PKTbpSf_kd5FKcUR6lwMt",
+   "0rC1uwCe_fmKo4orSJ$n5w",
+   "2dYqh4WBaArK_0qXO$KA$g",
+   "30cDSOe0YFZrI1I5rS5P$e",
+   "01HhQyfdZ_y$0QYzn$tZ6C",
+   "0$wBEq7H7yswJxkh$UfWaf"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": 0.001
  },
@@ -7682,6 +8283,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.001
  },
  {
@@ -7710,7 +8315,7 @@
    -1.823,
    2.747
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: folga de 1 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7751,11 +8356,19 @@
    "1BM3kAt1YhfkqC918GuG7z",
    "2O5Q7bZ_vW8VS1oIQTFe9o",
    "3XIE6nkVYAGLJBmVqzuWc7",
-   "086tRe2tlHnmvQy_6KFnaT"
+   "086tRe2tlHnmvQy_6KFnaT",
+   "1JsFEnz7oL0wDUPsWNz6An",
+   "2iINCGvQScncWAtM9XMZAT",
+   "2XoIyzD4x2lPVbbZDgZU$l",
+   "1qy6LyiVcJDtKAb1IoRy3N"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": 0.001
  },
@@ -7785,7 +8398,7 @@
    -3.696,
    2.76
   ],
-  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø32 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura). No mesmo ponto também: PVC Corrugado Laranja Flexivel Reforçado Ø25.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -7814,11 +8427,31 @@
    "2bLH99KUZb9KuZF6rzjW$C",
    "1_xn9OIPXFESpkHTXkAVOy",
    "0v5Bkjy6Hv7OibV3CRBLuO",
-   "1Ju4BhRYXE$MsrPJ3C9ydt"
+   "1Ju4BhRYXE$MsrPJ3C9ydt",
+   "2m856QWqxUCCCYGmz60wM6",
+   "338EhJ2ymWsrJOKPxeJidS",
+   "3txqYtXblJTwrH2tX_N2SG",
+   "0_DwOjZDWAkvXdf2gPlkx9",
+   "2OEkxUqjIjQQ0iSqpORDN7",
+   "0P$t1Kht44Czm4S_a6JB6S",
+   "2zjK$SOYxPqQSNz2LaFHUo",
+   "0zkK9LZtnrmw5vxZDHyroT",
+   "23Bl9S7hOzuuDY1xOGyRef",
+   "2qC5dFGA5nd7mv6fQgaLyo",
+   "3NJSzCj2acSlGQDmNkcUmj",
+   "1qi_$Vk44ycTpNFHd_ldjk",
+   "3cvR9Cy9wok2yWJuDRl6sK",
+   "3zzF3RT4CaOb6_rvrRJU15",
+   "2ivZLvO$vOOnpeN_7k_KxD",
+   "2D$srBGR_8Kq1GUDfoUPsA"
   ],
   "tipos": [
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "água"
   ],
   "valor": -0.024
  },
@@ -7865,6 +8498,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.019
  },
  {
@@ -7895,8 +8532,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: folga de 13 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A130 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "1H2ml$IthvISkXF6gTh2Q9",
@@ -7944,7 +8581,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.013
+  "valor": 0.013,
+  "juntado_em": "A130"
  },
  {
   "id": "A139",
@@ -7974,8 +8612,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: folga de 4 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A128 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "0_zq41RddknKXbDDnCzVHI",
@@ -8019,7 +8657,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.004
+  "valor": 0.004,
+  "juntado_em": "A128"
  },
  {
   "id": "A140",
@@ -8049,8 +8688,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A131 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "0eAqvtAhCU8AfXJHnFRx0M",
@@ -8098,7 +8737,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": -0.003
+  "valor": -0.003,
+  "juntado_em": "A131"
  },
  {
   "id": "A141",
@@ -8159,6 +8799,10 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "água"
+  ],
   "valor": 0.019
  },
  {
@@ -8189,8 +8833,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: folga de 13 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A135 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "1JsFEnz7oL0wDUPsWNz6An",
@@ -8238,7 +8882,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.013
+  "valor": 0.013,
+  "juntado_em": "A135"
  },
  {
   "id": "A143",
@@ -8268,8 +8913,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: folga de 4 mm, abaixo de 20 mm. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A133 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "3mE6KYF3owAL7PFoTIBt6V",
@@ -8313,7 +8958,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.004
+  "valor": 0.004,
+  "juntado_em": "A133"
  },
  {
   "id": "A144",
@@ -8343,8 +8989,8 @@
   ],
   "descricao": "PVC Corrugado Laranja Flexivel Reforçado Ø25 × AF_Amanco Wavin PEX Curva Ø16: colisão física. Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A136 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "2m856QWqxUCCCYGmz60wM6",
@@ -8392,7 +9038,8 @@
    "AF_Amanco Wavin PEX Curva Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": -0.003
+  "valor": -0.003,
+  "juntado_em": "A136"
  },
  {
   "id": "A145",
@@ -8443,6 +9090,10 @@
   "tipos": [
    "PLUV_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "pluvial"
   ],
   "valor": -0.014
  },
@@ -8495,6 +9146,10 @@
   "tipos": [
    "PLUV_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "pluvial"
   ],
   "valor": -0.014
  },
@@ -8558,6 +9213,10 @@
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
+  ],
   "valor": -0.045
  },
  {
@@ -8599,6 +9258,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
   ],
   "valor": 0.007
  },
@@ -8662,6 +9325,10 @@
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
+  ],
   "valor": -0.059
  },
  {
@@ -8703,6 +9370,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø100",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
   ],
   "valor": -0.062
  },
@@ -8755,6 +9426,10 @@
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "gordura"
+  ],
   "valor": -0.02
  },
  {
@@ -8805,6 +9480,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø75",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "gordura"
   ],
   "valor": -0.02
  },
@@ -8867,6 +9546,10 @@
    "ESG_Tubo Série Normal Ø40",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "sabão"
+  ],
   "valor": -0.029
  },
  {
@@ -8928,6 +9611,10 @@
    "ESG_Tubo Série Normal Ø40",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "sabão"
+  ],
   "valor": -0.029
  },
  {
@@ -8970,6 +9657,10 @@
   "tipos": [
    "AF_Tubo Marrom Soldável Ø25",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "dreno do ar",
+   "eletroduto"
   ],
   "valor": 0.02
  },
@@ -9027,6 +9718,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "sabão"
   ],
   "valor": 0.012
  },
@@ -9089,6 +9784,10 @@
    "ESG_Tubo Série Normal Ø50",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
+  "familias": [
+   "eletroduto",
+   "sabão"
+  ],
   "valor": 0.016
  },
  {
@@ -9129,6 +9828,10 @@
   "tipos": [
    "ESG_Tubo Série Normal Ø50",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
+  ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
   ],
   "valor": -0.034
  },
@@ -9171,6 +9874,10 @@
    "ESG_Tubo Série Normal Ø50",
    "PVC Corrugado Laranja Flexivel Reforçado Ø32"
   ],
+  "familias": [
+   "eletroduto",
+   "esgoto"
+  ],
   "valor": -0.034
  },
  {
@@ -9199,7 +9906,7 @@
    1.454,
    0.689
   ],
-  "descricao": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 7 pavimentos (Térreo a 7º Pav).",
+  "descricao": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 7 pavimentos (Térreo a 7º Pav). No mesmo ponto também: MAYGAS - Crimpagem Ø16.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -9218,11 +9925,41 @@
    "0gCDPAZ493YefcqH6mFHyr",
    "08VbECxApqNb0DDt9ia2kl",
    "0gCDPAZ493YefcqH6mFHyG",
-   "0hMeOD3wamPkkWzgdEMVtn"
+   "0hMeOD3wamPkkWzgdEMVtn",
+   "3fyh66lkBOdlzwfJF9IlEx",
+   "0i0R0wV8EMh$XTE8Zfj$GH",
+   "3K$ka$A4vvkz5kTPBHgbnh",
+   "1A__F1WORe_AGEnwyxglRL",
+   "3yga1JnFWZ99TO86ibpXD$",
+   "1PV9gg9iSBZd4LIToemzW_",
+   "2gS6zPdhXL4wOnz84GTIUX",
+   "3J5szrckwVWpUUm4YTuIDW",
+   "0G360o2zDPezDzs5QoKhF7",
+   "2rQme3ozizlr98h$66pBEZ",
+   "2b9BLhUFCKGiYac2q8s_1G",
+   "2AhqQ_qkqBVVX917EUZoZW",
+   "3HaE0dbdBryruese7DMJlb",
+   "1g_CZns5U2pRAId_LYmwyF",
+   "2DD5UxCT1d9iz5c15rk4Fn",
+   "0V83MXTCB5E8zlnXhACYYy",
+   "33hX0PUdOxvRCyjcNLWgQb",
+   "3ZoiPUqkMjWXXJq2OyrPNV",
+   "06ikNGi$9LfrWNGBBqCWCh",
+   "2Ygaqr8uNrERBwCZlP650b",
+   "1qHO31nVoV_WWEjWtE01O8",
+   "32$h6Q2EwhU7UTG8KFpxMq",
+   "2NIz0rTsj0HWi9a_L4UE4e",
+   "1kn0CXIqjiNAKAUhpM9UBv",
+   "2v8iCCcESSdVj8Fc9WM4R2",
+   "35WvXPt3swA1JmaL8UC24q"
   ],
   "tipos": [
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "gás"
   ],
   "valor": 0.025
  },
@@ -9252,7 +9989,7 @@
    1.454,
    0.689
   ],
-  "descricao": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 7 pavimentos (Térreo a 7º Pav).",
+  "descricao": "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 7 pavimentos (Térreo a 7º Pav). No mesmo ponto também: MAYGAS - Crimpagem Ø16.",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
   "situacao": "aberto",
   "observacao": "",
@@ -9271,11 +10008,41 @@
    "2U9KVHjLDC8BGHiBRrM878",
    "3eZfQs0sFMTg3c7BKEmBzx",
    "2U9KVHjLDC8BGHiBRrM80s",
-   "3EWyV4O4ffsKddQM5XKla0"
+   "3EWyV4O4ffsKddQM5XKla0",
+   "2KqTBx06n_qFAUXqVod6Go",
+   "0Lwgc0X2b2OcHD7KLHMp49",
+   "3ChskzvsW6fROFGUbT1HBX",
+   "350QVOF7Ct6hbZ7L3nmEuK",
+   "2ffsqqJufJjZ6y1hYHhw3l",
+   "3iV60MLGW7PC9qK9qwStJ3",
+   "1uywK2UTZg3Kqy7xz2BIe_",
+   "1M2h$La6hdJ0V1brujolO5",
+   "1zqIKEGMhtAuSFQ4o4YHnZ",
+   "1FeyWXKKKg_HL6id9aO5BM",
+   "0i_KmPYqPmwKRq92_IgTI4",
+   "2WJaHLkSsWMwy$O7ep8xKW",
+   "3mByq$Oi8loI5AUuuxPyWv",
+   "34T$z3bR71weD$Pye_d29g",
+   "28LhUu1G5c6_izlZ8oeSF0",
+   "0kzMDRtQw319nSHq7eL2$2",
+   "1dtI89RA8Hut2iLU_k1s0g",
+   "21mKU4bLvOPfTrYh4hWVxw",
+   "17R90OzH43A_0pB0lce7i1",
+   "20s2ui3ttFQceNhQ2ofKUF",
+   "0FxX1xXVe7d3cWDM4rEzFZ",
+   "2XR_qMs_VsS092cOTP__pd",
+   "1Su4VayZ4TmQmEGhTIYlDb",
+   "1vOBgXAuhwYa5CYBPmOvPd",
+   "1cjCcUUcBUXOTIdWXu$IeS",
+   "0qmzxsvXRNPBRjR$$LfNgb"
   ],
   "tipos": [
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
+  ],
+  "familias": [
+   "eletroduto",
+   "gás"
   ],
   "valor": 0.025
  },
@@ -9320,6 +10087,10 @@
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø20",
    "PEAD Corrugado Flexivel_Kanaflex Ø110"
   ],
+  "familias": [
+   "gás",
+   "pead"
+  ],
   "valor": -0.015
  },
  {
@@ -9350,8 +10121,8 @@
   ],
   "descricao": "MAYGAS - Crimpagem Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 12 pavimentos (Térreo a 12º Pav).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A160 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "3fyh66lkBOdlzwfJF9IlEx",
@@ -9395,7 +10166,8 @@
    "MAYGAS - Crimpagem Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.025
+  "valor": 0.025,
+  "juntado_em": "A160"
  },
  {
   "id": "A164",
@@ -9425,8 +10197,8 @@
   ],
   "descricao": "MAYGAS - Crimpagem Ø16 × PVC Corrugado Laranja Flexivel Reforçado Ø25: folga de 25 mm, abaixo de 50 mm. Repete em 12 pavimentos (Térreo a 12º Pav).",
   "sugestao": "Desviar um dos traçados ou ajustar a cota mantendo a folga mínima.",
-  "situacao": "aberto",
-  "observacao": "",
+  "situacao": "resolvido",
+  "observacao": "Juntado ao A161 (mesmo ponto: tubo e conexão da mesma rede) em 2026-12-15.",
   "criado_em": "2026-12-14",
   "elementos": [
    "2KqTBx06n_qFAUXqVod6Go",
@@ -9470,7 +10242,8 @@
    "MAYGAS - Crimpagem Ø16",
    "PVC Corrugado Laranja Flexivel Reforçado Ø25"
   ],
-  "valor": 0.025
+  "valor": 0.025,
+  "juntado_em": "A161"
  },
  {
   "id": "A165",
@@ -9510,6 +10283,10 @@
   "tipos": [
    "AQ_Tubo PPR - PN25 Ø63",
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø26"
+  ],
+  "familias": [
+   "gás",
+   "água"
   ],
   "valor": -0.04
  },
@@ -9551,6 +10328,10 @@
   "tipos": [
    "AQ_Tubo PPR - PN25 Ø63",
    "GASPEX-Tubo de Alumínio Multicamada _ PRENSAR Ø26"
+  ],
+  "familias": [
+   "gás",
+   "água"
   ],
   "valor": -0.04
  },
@@ -9615,6 +10396,1057 @@
    "PVC Corrugado Laranja Flexivel Reforçado Ø25",
    "Rede Frigorígena 12000 BTU/h (Ø1/4''x3/8''+1xPP#3x2,5) Ø60"
   ],
+  "familias": [
+   "eletroduto",
+   "frigorígena"
+  ],
   "valor": 0.009
+ },
+ {
+  "id": "A168",
+  "chave": "69701052464b",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "Térreo",
+  "E": 793326.565,
+  "N": 8255984.32,
+  "cota": 1167.714,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.55,
+   2.614,
+   -1.672
+  ],
+  "ponto_local": [
+   2.427,
+   1.943,
+   2.614
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø50 na parede sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 11 pavimentos (Térreo a 11º Pav).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø50 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "1NymMZ5n6vCs0fX_oxa_ia",
+   "EST-Térreo-PAR011",
+   "1zbvm21fZan26uDidWygF6",
+   "EST-2º Pav (Tipo)-PAR011",
+   "3RH6Fjfxu1GWNcZVs0c2tq",
+   "EST-3º Pav-PAR011",
+   "3oGG1_ngQ6nD1QO_HmBifb",
+   "EST-4º Pav-PAR011",
+   "11iMTOvbflnHRy0q1fuHT2",
+   "EST-5º Pav-PAR011",
+   "1CAQF4aMKNRaT8OV9dXCNf",
+   "EST-6º Pav-PAR011",
+   "3BdYkPQyM6iKLW_nNpD68p",
+   "EST-7º Pav-PAR011",
+   "0PcFW1HnXQdImhwWcQJxKZ",
+   "EST-8º Pav-PAR011",
+   "26MQEIZtVgNEUz2UGmJoAe",
+   "EST-9º Pav-PAR011",
+   "3Q$kJxkm4TZAsmdw2T3Hk2",
+   "EST-10º Pav-PAR011",
+   "2UTsxu1F_D57WF4c5XDBbw",
+   "EST-11º Pav-PAR011"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø50",
+   "armação parede"
+  ],
+  "familias": [
+   "sabão",
+   "armação parede"
+  ],
+  "valor": 50.0
+ },
+ {
+  "id": "A169",
+  "chave": "cab2c0096df8",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793331.205,
+  "N": 8255978.804,
+  "cota": 1167.844,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.657,
+   2.744,
+   -1.791
+  ],
+  "ponto_local": [
+   -4.78,
+   2.062,
+   2.744
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø75 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). (2 ocorrências próximas.)",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2hsaeDIS1A6PPvPnPlm_j9",
+   "EST-2º Pav (Tipo)-LAJE",
+   "1_u8ajbwDEGQjp4$tCenXe"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø75",
+   "armação laje"
+  ],
+  "familias": [
+   "gordura",
+   "armação laje"
+  ],
+  "valor": 75.0
+ },
+ {
+  "id": "A170",
+  "chave": "cab2c0096df8",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793329.262,
+  "N": 8255986.857,
+  "cota": 1167.845,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.695,
+   2.745,
+   2.028
+  ],
+  "ponto_local": [
+   2.572,
+   -1.757,
+   2.745
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø75 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). (2 ocorrências próximas.)",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRS1",
+   "EST-2º Pav (Tipo)-LAJE",
+   "11QrdV$8z8HugU50_qLRFq"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø75",
+   "armação laje"
+  ],
+  "familias": [
+   "gordura",
+   "armação laje"
+  ],
+  "valor": 75.0
+ },
+ {
+  "id": "A171",
+  "chave": "cab2c0096df8",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793334.19,
+  "N": 8255981.369,
+  "cota": 1167.843,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.681,
+   2.743,
+   2.145
+  ],
+  "ponto_local": [
+   -4.804,
+   -1.874,
+   2.743
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø75 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). (2 ocorrências próximas.)",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2hsaeDIS1A6PPvPnPlm_bo",
+   "EST-2º Pav (Tipo)-LAJE",
+   "1_u8ajbwDEGQjp4$tCenuQ"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø75",
+   "armação laje"
+  ],
+  "familias": [
+   "ventilação",
+   "armação laje"
+  ],
+  "valor": 75.0
+ },
+ {
+  "id": "A172",
+  "chave": "cab2c0096df8",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793326.287,
+  "N": 8255984.256,
+  "cota": 1167.85,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.684,
+   2.75,
+   -1.923
+  ],
+  "ponto_local": [
+   2.561,
+   2.195,
+   2.75
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø75 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). (2 ocorrências próximas.)",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRTh",
+   "EST-2º Pav (Tipo)-LAJE",
+   "11QrdV$8z8HugU50_qLRF_"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø75",
+   "armação laje"
+  ],
+  "familias": [
+   "ventilação",
+   "armação laje"
+  ],
+  "valor": 75.0
+ },
+ {
+  "id": "A173",
+  "chave": "1db0f2c74ec4",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793331.398,
+  "N": 8255978.969,
+  "cota": 1167.84,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.659,
+   2.74,
+   -1.537
+  ],
+  "ponto_local": [
+   -4.782,
+   1.809,
+   2.74
+  ],
+  "descricao": "Furo para PLUV_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2hsaeDIS1A6PPvPnPlm_X0",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "PLUV_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "pluvial",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A174",
+  "chave": "1db0f2c74ec4",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793333.964,
+  "N": 8255981.175,
+  "cota": 1167.847,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.679,
+   2.747,
+   1.846
+  ],
+  "ponto_local": [
+   -4.802,
+   -1.575,
+   2.747
+  ],
+  "descricao": "Furo para PLUV_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2hsaeDIS1A6PPvPnPlm_dJ",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "PLUV_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "pluvial",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A175",
+  "chave": "1db0f2c74ec4",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793326.587,
+  "N": 8255984.5,
+  "cota": 1167.847,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.672,
+   2.747,
+   -1.537
+  ],
+  "ponto_local": [
+   2.549,
+   1.809,
+   2.747
+  ],
+  "descricao": "Furo para PLUV_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRFw",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "PLUV_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "pluvial",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A176",
+  "chave": "1db0f2c74ec4",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793329.135,
+  "N": 8255986.726,
+  "cota": 1167.851,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.679,
+   2.751,
+   1.846
+  ],
+  "ponto_local": [
+   2.556,
+   -1.575,
+   2.751
+  ],
+  "descricao": "Furo para PLUV_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRFu",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "PLUV_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "pluvial",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A177",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793330.95,
+  "N": 8255978.57,
+  "cota": 1167.846,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.666,
+   2.746,
+   -2.138
+  ],
+  "ponto_local": [
+   -4.789,
+   2.409,
+   2.746
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 11 pavimentos (2º Pav (Tipo) a 12º Pav).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2$L1nTIUD2QPBxLUeiSwMv",
+   "EST-2º Pav (Tipo)-LAJE",
+   "3BboFy4350zm0zrmIp2y04",
+   "2hsaeDIS1A6PPvPnPlm_YQ",
+   "3ipD8oc25BDAM_zP2t_6dZ",
+   "3WVJNqtWL5YgErw3XZFBic",
+   "3WVJNqtWL5YgErw3XZFBih",
+   "2vMc81$bUgOULoPSjYNT0Y",
+   "EST-3º Pav-LAJE",
+   "3KQX99CaqA10fQ9g94$esj",
+   "EST-4º Pav-LAJE",
+   "24VGhAPa3c82K_Mqfvje7W",
+   "EST-5º Pav-LAJE",
+   "17mvzNZ3yiyAuSd9q$mYQJ",
+   "EST-6º Pav-LAJE",
+   "1I2V9g3wFlNKdGF8AOTMBd",
+   "EST-7º Pav-LAJE",
+   "3GCUsOoGtYVsU1D_GgrOFB",
+   "EST-8º Pav-LAJE",
+   "1rCJbPN0eZgG5YCc8An_J3",
+   "EST-9º Pav-LAJE",
+   "2GiSuEOGbedYo7OEBgCOfv",
+   "EST-10º Pav-LAJE",
+   "0a3l5KcGcm8N6A2f64swZd",
+   "EST-11º Pav-LAJE",
+   "0VKKwLHtHxLCZSHO8cpEgr",
+   "EST-12º Pav-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A178",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793334.352,
+  "N": 8255981.509,
+  "cota": 1167.85,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.681,
+   2.75,
+   2.359
+  ],
+  "ponto_local": [
+   -4.804,
+   -2.087,
+   2.75
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "2YyB2IUkj5IRFGhdzhkbiB",
+   "EST-2º Pav (Tipo)-LAJE",
+   "3OSV$$duRwChwBMM$iEuRv",
+   "2zX52KtmMCbi3hTfz$BXlF",
+   "3ipD8oc25BDAM_zP2t_6iJ",
+   "3WVJNqtWL5YgErw3XZFBjb",
+   "EST-3º Pav-LAJE",
+   "2BymGlhWlBlNRvL9NwWNqg",
+   "3mMHnLVVHePursiMpTkxnm",
+   "EST-4º Pav-LAJE",
+   "0RqxZN5KKC6dH6$2cLahfd",
+   "2SfMN8nYteFuwBqAhqcosH",
+   "EST-5º Pav-LAJE",
+   "3kozWt3oc4CF8PqyX48$ma",
+   "0SPJ16HU8khHT2bvn3zfi0",
+   "EST-6º Pav-LAJE",
+   "0AoX7plgjLu0XkmmsW3THd",
+   "1k$4P6$uHUVavGHUz_Q6Mq",
+   "EST-7º Pav-LAJE",
+   "1rqO_c7qQRK7bIPtXoPGAd",
+   "3zHrrLfbg3FHcSSsMB6x$a",
+   "EST-8º Pav-LAJE",
+   "2SaXR5oHo2FcGtOAvv_4dR",
+   "1nSHvm5ARBJ5$toNMCaJn8",
+   "EST-9º Pav-LAJE",
+   "1a$VW2xOzkqn6USDr_HCrg",
+   "3wTMxBh1hptlknG9BGfqXm",
+   "3r68i_a0Wagz$QcHX3D_jY",
+   "EST-10º Pav-LAJE",
+   "1VuTBlOXQjeju9zCf_sK2L",
+   "28SeWV3qu_FusUmYZDK3ol",
+   "EST-11º Pav-LAJE",
+   "1Ha5sAIqfoFUPhUApc9PIT",
+   "0y0kEgTxUB7$x099DxQQ1g",
+   "EST-12º Pav-LAJE",
+   "0njceJSlsZ6Tez9mzd1hvg",
+   "2hsaeDIS1A6PPvPnPlm_av",
+   "EST-Cobertura-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A179",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793326.126,
+  "N": 8255984.115,
+  "cota": 1167.846,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.684,
+   2.746,
+   -2.138
+  ],
+  "ponto_local": [
+   2.561,
+   2.409,
+   2.746
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 11 pavimentos (2º Pav (Tipo) a 12º Pav).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRE$",
+   "EST-2º Pav (Tipo)-LAJE",
+   "1kDLOHyqa$wFt_KiHG5VJ1",
+   "11QrdV$8z8HugU50_qLRFy",
+   "3ipD8oc25BDAM_zP2t_6eQ",
+   "3WVJNqtWL5YgErw3XZFBiO",
+   "3WVJNqtWL5YgErw3XZFBi3",
+   "314HjsLaWiJ4UV_J4_NoCg",
+   "EST-3º Pav-LAJE",
+   "284pa7tq4zISh7SmqnZi4s",
+   "EST-4º Pav-LAJE",
+   "2c0vlPayW8XSWMe3tkvZLA",
+   "EST-5º Pav-LAJE",
+   "1XR3fA$hrOcujtTIRzytiJ",
+   "EST-6º Pav-LAJE",
+   "24TMyi0mRXbPSclKThMj2W",
+   "EST-7º Pav-LAJE",
+   "0p8YbAN2u8EIw$O5GrQ5$w",
+   "EST-8º Pav-LAJE",
+   "2ljleE8LCeXHezMvHNGrAY",
+   "EST-9º Pav-LAJE",
+   "3VOc6VXCmV4klGvT8NjwPv",
+   "EST-10º Pav-LAJE",
+   "0MlMxpwusekoVekduAjxpv",
+   "EST-11º Pav-LAJE",
+   "3p9LtzOi07BfFHwiJEM7CN",
+   "EST-12º Pav-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A180",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793329.513,
+  "N": 8255987.071,
+  "cota": 1167.852,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.691,
+   2.752,
+   2.359
+  ],
+  "ponto_local": [
+   2.568,
+   -2.087,
+   2.752
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 12 pavimentos (2º Pav (Tipo) a Cobertura).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "11QrdV$8z8HugU50_qLRSb",
+   "EST-2º Pav (Tipo)-LAJE",
+   "3jg9ysGgs$5gKMYnn4uYnA",
+   "1J6HzgML6p60l81ZQe7sts",
+   "0wp7o9Q7L2rhnfP7iBJ6NU",
+   "3WVJNqtWL5YgErw3XZFBjm",
+   "EST-3º Pav-LAJE",
+   "08ijfgFS6Bgr9biSlfT6tg",
+   "0aDH33x$MpKVv1_E$oJmqz",
+   "EST-4º Pav-LAJE",
+   "0GVmkUCiVFl6tEyPhkm1cx",
+   "3ZU8PUJBR$Wqqbs1bUUWDx",
+   "EST-5º Pav-LAJE",
+   "3QkyGUeM_Si4_P31w9aPzF",
+   "2eC3HkbPvJmhHivckHeav$",
+   "EST-6º Pav-LAJE",
+   "3zsaaG$R1Wa23syyALU1kq",
+   "3vDBsLud7XUvYv7dx6PCgU",
+   "EST-7º Pav-LAJE",
+   "0VJ_RgHacdz334wGrhlBJ5",
+   "1uSQ2q3ddaejJxQzPLKlxv",
+   "EST-8º Pav-LAJE",
+   "0mW2hiHiQczaH$i1CJXjy7",
+   "3EBkXBuBRRL2_XKdPvkZCV",
+   "EST-9º Pav-LAJE",
+   "1_xLkXkwHwUBKDW0dkC_5A",
+   "1DYzKZYZqyo_XvV81RiB8t",
+   "EST-10º Pav-LAJE",
+   "2DoNnXmAJSs1KVoT00BfnG",
+   "2pkG17gTxtW7EkndvC_M$1",
+   "3jpmBFIXFb1e2sQFeEEB7Z",
+   "EST-11º Pav-LAJE",
+   "0$d1glMSMYXMldXQfxju2k",
+   "28F4$$LEwATbn20mxOSmEd",
+   "EST-12º Pav-LAJE",
+   "0Tbnwf86MvfGf0nfIrqe_0",
+   "11QrdV$8z8HugU50_qLRSs",
+   "11QrdV$8z8HugU50_qLRFs",
+   "EST-Cobertura-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A181",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793334.042,
+  "N": 8255984.806,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -0.991,
+   2.759,
+   4.289
+  ],
+  "ponto_local": [
+   -2.114,
+   -4.017,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 11 pavimentos (2º Pav (Tipo) a 12º Pav).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6f1",
+   "EST-2º Pav (Tipo)-LAJE",
+   "3l60o02RKQ6LTZ5j$OcB70",
+   "0ddLhOq$X8IAHrhJSmVi7D",
+   "EST-3º Pav-LAJE",
+   "1GijZ841_$Oj0VTZxE9Vbd",
+   "EST-4º Pav-LAJE",
+   "04xIf2adDTCV1Yk0i2ZqKs",
+   "EST-5º Pav-LAJE",
+   "25S30KL1hzXBGHR5B6MbJA",
+   "EST-6º Pav-LAJE",
+   "0ANRtAtGs1PS5pDLGesHnL",
+   "EST-7º Pav-LAJE",
+   "3AAwgyKkSs0fVwnrCRTdrP",
+   "EST-8º Pav-LAJE",
+   "2okVn6CKRwsb3Z982TuJrF",
+   "EST-9º Pav-LAJE",
+   "2xCBGMB8oX1PGBBdeEGq3l",
+   "EST-10º Pav-LAJE",
+   "3nhQN8nOIANGpqsNDFtMce",
+   "EST-11º Pav-LAJE",
+   "1lJFXN0pmmXt7WsHJBEzal",
+   "EST-12º Pav-LAJE",
+   "0xGZCDoe3I3OJ6BhNk$4fX"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A182",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793331.853,
+  "N": 8255979.824,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.313,
+   2.759,
+   -0.633
+  ],
+  "ponto_local": [
+   -4.436,
+   0.904,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6ey",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A183",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793327.496,
+  "N": 8255984.833,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.327,
+   2.759,
+   -0.633
+  ],
+  "ponto_local": [
+   2.204,
+   0.904,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6eD",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A184",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793328.891,
+  "N": 8255986.927,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   3.99,
+   2.759,
+   1.794
+  ],
+  "ponto_local": [
+   2.867,
+   -1.523,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6fb",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A185",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793332.733,
+  "N": 8255986.311,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   1.004,
+   2.759,
+   4.289
+  ],
+  "ponto_local": [
+   -0.118,
+   -4.018,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela). Repete em 11 pavimentos (2º Pav (Tipo) a 12º Pav).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6fo",
+   "EST-2º Pav (Tipo)-LAJE",
+   "3ipD8oc25BDAM_zP2t_6j2",
+   "0sHZXcO8GnyIq7Ba4ITXfp",
+   "2cclHKDuj3pukY78lPAtYi",
+   "EST-3º Pav-LAJE",
+   "3tlrNrzQkBfOfYSIAS24ZE",
+   "EST-4º Pav-LAJE",
+   "0$fKs3o3J8sv1pAYvtXhwd",
+   "EST-5º Pav-LAJE",
+   "1O2a6tTtjRo__8fBO18gHA",
+   "EST-6º Pav-LAJE",
+   "0vNOS_PArvzemg8QWgJYOx",
+   "EST-7º Pav-LAJE",
+   "2jJkzaytMPyUCBjT42nC2b",
+   "EST-8º Pav-LAJE",
+   "0xsvaofVdFn2iJ5Z70KMEH",
+   "EST-9º Pav-LAJE",
+   "1MnEuJzov$gVsDebC0x2Nw",
+   "EST-10º Pav-LAJE",
+   "2KsY470QUzWyuPUgPK4g9M",
+   "EST-11º Pav-LAJE",
+   "2zUSYO_1k8BVsWoOFx2XBu",
+   "EST-12º Pav-LAJE",
+   "198AIZdZn$9jCW0ZJ3xZyJ"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
+ },
+ {
+  "id": "A186",
+  "chave": "d736ee9eaeba",
+  "regra": "furo_sem_reforco",
+  "tipo": "conflito",
+  "disciplinas": [
+   "Hidrossanitária",
+   "Estrutura"
+  ],
+  "gravidade": "média",
+  "pavimento": "2º Pav (Tipo)",
+  "E": 793334.12,
+  "N": 8255980.917,
+  "cota": 1167.859,
+  "torre": "01 (bloco tipo, repete nas 7)",
+  "aba": "armacao",
+  "cena": [
+   -3.976,
+   2.759,
+   1.794
+  ],
+  "ponto_local": [
+   -5.099,
+   -1.523,
+   2.759
+  ],
+  "descricao": "Furo para ESG_Tubo Série Normal Ø100 na laje sem barra de reforço desenhada a até 30 cm na prancha de armação (só a tela).",
+  "sugestao": "Confirmar com o projetista de estrutura se furos a partir de Ø75 precisam de reforço (NBR 16055) e incluir o detalhe na prancha.",
+  "situacao": "aberto",
+  "observacao": "",
+  "criado_em": "2026-12-15",
+  "elementos": [
+   "3ipD8oc25BDAM_zP2t_6iY",
+   "EST-2º Pav (Tipo)-LAJE"
+  ],
+  "tipos": [
+   "ESG_Tubo Série Normal Ø100",
+   "armação laje"
+  ],
+  "familias": [
+   "esgoto",
+   "armação laje"
+  ],
+  "valor": 100.0
  }
 ]
